@@ -1,0 +1,25 @@
+{
+  "run": "2026-11-29",
+  "swept": "hn (48h), github; reddit failed (404/429 on every sub); inbox: one builder question, two directory blasts",
+  "raw_hits": 256,
+  "triaged": 14,
+  "candidates": [],
+  "dropped": [
+    "Brushkin, DecksMD, docx-to-pdf-converter, SoundEtch, grok-x-mcp, Grasmere, Peerdeck, TextFix: already turned down on earlier runs, nothing changed",
+    "Nerdbot, Lelvo: already listed",
+    "TyshaClip: 'no Gold or Diamond plans' is a feature list, no sentence on why it was built instead of paying (gate 1)",
+    "hitori-cut: lists what it lacks (no subscription, no watermark), no grudge in the builder's words (gate 1)",
+    "market-heatmap: 'Finviz-style', no subscription, but no grudge sentence (gate 1)",
+    "Swiper, MyPairPlay, vscode-xlsx-editor, Atlas, Orcah Studio: 'no subscription' in the description, no grudge (gate 1)",
+    "Folio: needs a Google sign-in before you can try it (automatic reject)",
+    "FloxoLab interview assistant: an SEO agency's tutorial post, not a builder's grudge (gate 1)",
+    "Semantic Zoom: 3-day trial then $3.49/mo (gate 2)",
+    "Slash Anywhere: Pro plan $5/mo (gate 2)",
+    "Bloque: hosted paid MCP gateway (gate 2)",
+    "Woodada: built because the builder loved RunCat and wanted more, not against a price (gate 1)",
+    "Kana Dash: Tofugu's quiz was too slow, not a price (gate 1)",
+    "HIIT Builder: grudge is against YouTube workout music, not a paid tool (gate 1)",
+    "Blur, Cowl, Glossbeam, Oho, Rivulet, Coinsole, Locus, Tidewall, AutumnDeck, WebBrain, oscura-atti, pdf table extractor, Liora Tools, 3D editor: no grudge found in the post, README or site (gate 1)",
+    "ecomagents.ai, ads.brevo.com (inbox): directory-blast submissions of paid SaaS (spam)"
+  ]
+}

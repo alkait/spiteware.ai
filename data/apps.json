@@ -9601,5 +9601,68 @@
     "repo": "NalinDalal/nerdbot",
     "spite_score": 5,
     "added": "2026-11-28"
+  },
+  {
+    "slug": "open-view",
+    "name": "OPEN-VIEW",
+    "url": "https://github.com/VYLUXTECH/open-view",
+    "icon": "📈",
+    "tagline": "TradingView rents you bar replay by the month. This one hands over replay, unlimited alerts and a Pine-style scripting language, and sends nobody an invoice.",
+    "replaces": {
+      "name": "TradingView Premium",
+      "product": "TradingView",
+      "price": "$59.95/mo",
+      "source": "https://www.tradingview.com/pricing/"
+    },
+    "grudge": {
+      "quote": "TradingView locks its best features behind $12–60/mo tiers (indicator limits, alert limits, bar replay, volume profile, AI screener).",
+      "source": "https://github.com/VYLUXTECH/open-view"
+    },
+    "builder": {
+      "name": "VYLUX TECH",
+      "handle": "VYLUXTECH",
+      "url": "https://github.com/VYLUXTECH"
+    },
+    "tags": [
+      "self-hosted",
+      "finance"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "VYLUXTECH/open-view",
+    "spite_score": 8,
+    "added": "2026-11-29"
+  },
+  {
+    "slug": "opennotetaker",
+    "name": "OpenNotetaker",
+    "url": "https://github.com/rxberto/OpenNotetaker",
+    "icon": "🎙️",
+    "tagline": "Your AI voice recorder came with a monthly bill and a minute cap. This is the software half, on your own server, with no meter running.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "AI voice recorders are great hardware, but the software behind them usually means a monthly subscription, minute caps and your conversations on someone else's servers.",
+      "source": "https://github.com/rxberto/OpenNotetaker"
+    },
+    "builder": {
+      "name": "Roberto",
+      "handle": "rxberto",
+      "url": "https://github.com/rxberto"
+    },
+    "tags": [
+      "self-hosted",
+      "byo-key",
+      "ai"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "rxberto/OpenNotetaker",
+    "spite_score": 7,
+    "added": "2026-11-29"
   }
 ]

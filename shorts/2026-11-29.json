@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-29",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "thumb": "open-view",
+  "post": {
+    "title": "TradingView Premium is $59.95 a month. OPEN-VIEW is free.",
+    "caption": "Two fresh grudges: a charting terminal with no paid tiers, and the software half of an AI voice recorder, both built by people who would not pay the monthly toll.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "trading", "selfhosted"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "November 29th.", "say": "November twenty-ninth.", "step": "date"},
+      {"cap": "Two new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "open-view",
+     "quote": "TradingView locks its best features behind $12–60/mo tiers",
+     "cut": true,
+     "cues": [
+      {"cap": "TradingView Premium wants $59.95 a month", "say": "TradingView Premium wants fifty-nine ninety-five a month", "step": "badge"},
+      {"cap": "for bar replay and alerts.", "step": "badge"},
+      {"cap": "VYLUX TECH:", "say": "[matter-of-fact] Vylux Tech:", "step": "quote"},
+      {"cap": "“TradingView locks its best features", "say": "[sarcastic] TradingView locks its best features", "step": "quote"},
+      {"cap": "behind $12–60/mo tiers…”", "say": "behind twelve to sixty dollar a month tiers.", "step": "quote"},
+      {"cap": "So: OPEN-VIEW. Unlimited everything.", "say": "[quick] So: Open View. Unlimited everything.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "opennotetaker",
+     "gripe": "AI recorders: buy the gadget, rent the brain.",
+     "quote": "AI voice recorders are great hardware, but the software behind them usually means a monthly subscription, minute caps",
+     "cut": true,
+     "cues": [
+      {"cap": "AI recorders: buy the gadget, rent the brain.", "say": "A I recorders: buy the gadget, rent the brain.", "step": "gripe"},
+      {"cap": "Roberto:", "say": "[matter-of-fact] Roberto:", "step": "quote"},
+      {"cap": "“AI voice recorders are great hardware,", "say": "[sarcastic] A I voice recorders are great hardware,", "step": "quote"},
+      {"cap": "but the software behind them usually means", "step": "quote"},
+      {"cap": "a monthly subscription, minute caps…”", "say": "a monthly subscription, minute caps.", "step": "quote"},
+      {"cap": "So: OpenNotetaker. Your server.", "say": "[quick] So: Open Note-taker. Your server.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}
