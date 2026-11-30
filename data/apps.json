@@ -9664,5 +9664,100 @@
     "repo": "rxberto/OpenNotetaker",
     "spite_score": 7,
     "added": "2026-11-29"
+  },
+  {
+    "slug": "open-liveview",
+    "name": "Open Liveview",
+    "url": "https://github.com/xChipics2/Open-Liveview",
+    "icon": "📷",
+    "tagline": "Your camera already shoots live view. Tethering it to a laptop shouldn't come with a subscription, so here it is, free.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Using your camera tethered to a computer (live view, remote control, webcam) usually means paid apps or subscriptions.",
+      "source": "https://github.com/xChipics2/Open-Liveview#-why"
+    },
+    "builder": {
+      "name": "xChipics2",
+      "handle": "xChipics2",
+      "url": "https://github.com/xChipics2"
+    },
+    "tags": [
+      "desktop",
+      "images"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "xChipics2/Open-Liveview",
+    "spite_score": 5,
+    "added": "2026-11-30"
+  },
+  {
+    "slug": "avoxado",
+    "name": "Avoxado",
+    "url": "https://github.com/6BProductions/avoxado",
+    "icon": "🥑",
+    "tagline": "Dictation apps bill you monthly to turn your voice into text. This one does it on your own machine and never sends an invoice.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Your voice never leaves your machine and you don't need expensive subscriptions.",
+      "source": "https://github.com/6BProductions/avoxado"
+    },
+    "builder": {
+      "name": "6B Productions",
+      "handle": "6BProductions",
+      "url": "https://github.com/6BProductions"
+    },
+    "tags": [
+      "desktop",
+      "local-first",
+      "dictation"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "6BProductions/avoxado",
+    "spite_score": 5,
+    "added": "2026-11-30"
+  },
+  {
+    "slug": "img-free-toolkit",
+    "name": "IMG Free Toolkit",
+    "url": "https://www.imgfreetoolkit.com",
+    "icon": "🖼️",
+    "tagline": "Compressing one photo shouldn't need an account, a watermark and a monthly plan. These tools run in your browser and ask for nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Too many “free” image sites push accounts, subscriptions, watermarks, or uploads before you can finish a simple compress or convert.",
+      "source": "https://www.imgfreetoolkit.com/about"
+    },
+    "builder": {
+      "name": "Muhammad Sulaiman",
+      "handle": "sulaiman21",
+      "url": "https://news.ycombinator.com/user?id=sulaiman21"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "images"
+    ],
+    "open_source": false,
+    "vibe_coded": false,
+    "repo": "",
+    "spite_score": 3,
+    "added": "2026-11-30"
   }
 ]

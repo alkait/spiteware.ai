@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-30",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "thumb": "avoxado",
+  "post": {
+    "title": "Dictation apps want a subscription. Avoxado wants nothing.",
+    "caption": "Three fresh grudges: voice dictation, camera tethering and image tools, each rebuilt free by someone tired of paying monthly for it.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "opensource", "photography"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "November 30th.", "say": "November thirtieth.", "step": "date"},
+      {"cap": "Three new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "avoxado", "score": false,
+     "gripe": "Talking is free. Typing it up costs monthly.",
+     "quote": "Your voice never leaves your machine and you don't need expensive subscriptions.",
+     "cues": [
+      {"cap": "Talking is free. Typing it up costs monthly.", "step": "gripe"},
+      {"cap": "6B Productions:", "say": "[matter-of-fact] Six B Productions:", "step": "quote"},
+      {"cap": "“Your voice never leaves your machine", "say": "[sarcastic] Your voice never leaves your machine", "step": "quote"},
+      {"cap": "and you don't need expensive subscriptions.”", "step": "quote"},
+      {"cap": "So: Avoxado. On your machine.", "say": "[quick] So: Avo-kah-doe. On your machine.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "open-liveview", "score": false,
+     "gripe": "Your camera, your laptop, their subscription.",
+     "quote": "Using your camera tethered to a computer (live view, remote control, webcam) usually means paid apps or subscriptions.",
+     "cues": [
+      {"cap": "Your camera, your laptop, their subscription.", "step": "gripe"},
+      {"cap": "xChipics2:", "say": "[matter-of-fact] Ex Chip-icks Two:", "step": "quote"},
+      {"cap": "“Using your camera tethered to a computer", "say": "[sarcastic] Using your camera tethered to a computer", "step": "quote"},
+      {"cap": "(live view, remote control, webcam)", "say": "live view, remote control, webcam,", "step": "quote"},
+      {"cap": "usually means paid apps or subscriptions.”", "step": "quote"},
+      {"cap": "So: Open Liveview.", "say": "[quick] So: Open Live-view.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "img-free-toolkit", "score": false,
+     "gripe": "Shrinking one photo shouldn't need an account.",
+     "quote": "Too many “free” image sites push accounts, subscriptions, watermarks",
+     "cut": true,
+     "cues": [
+      {"cap": "Shrinking one photo shouldn't need an account.", "step": "gripe"},
+      {"cap": "Muhammad Sulaiman:", "say": "[matter-of-fact] Muhammad Sulaiman:", "step": "quote"},
+      {"cap": "“Too many “free” image sites push accounts,", "say": "[sarcastic] Too many free image sites push accounts,", "step": "quote"},
+      {"cap": "subscriptions, watermarks…”", "say": "subscriptions, watermarks.", "step": "quote"},
+      {"cap": "So: IMG Free Toolkit. In your browser.", "say": "[quick] So: Image Free Toolkit. In your browser.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

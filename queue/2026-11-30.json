@@ -1,0 +1,22 @@
+{
+  "run": "2026-11-30",
+  "swept": "hn (48h), github; reddit failed (404/429 on every sub); inbox: two directory blasts",
+  "raw_hits": 255,
+  "triaged": 27,
+  "candidates": [],
+  "dropped": [
+    "Atlas, Hush, Cowl, DecksMD, Semantic Zoom, floxolab interview assistant, Oho, Rivulet, Folio, KeyLayers, Coinsole, Tidewall: already turned down on earlier runs, nothing changed",
+    "Magic Control: $4.99 lifetime licence via Paddle, fails gate 2",
+    "PDF Bop: paid crowned tools, 10 MB free cap and a $9.99 desktop app, fails gate 2",
+    "Shotbox: 14-day trial then a paid licence, fails gate 2",
+    "OnClip: Pro $9.99 with a 7-day trial, fails gate 2",
+    "Perch: Pro $24 on up to 3 Macs, fails gate 2",
+    "Orion game launcher: Orion+ subscription add-on, fails gate 2",
+    "Chess Legends: grudge names Chess.com, but the repo is a single binary zip with no source, site or store page to verify; dropped as unverifiable",
+    "home-routine: Tody alternative, but only 'no subscriptions' as a feature, no grudge in the builder's words",
+    "Lexora, Steadfast, Exam-Mode, free-qr-code-generator: 'no subscription' is a feature list, not a grudge",
+    "Look (Spotlight replacement): a comparison table with Raycast/Alfred prices, no sentence saying why it was built",
+    "Kapsül, SonoHush, VimCommander, PhotoMate, word-sys PDF editor, cookieless-analytics, pdf-to-csv extractor, 3d-editor, banner maker, Lilotab: no grudge anywhere the builder wrote",
+    "Figma plugin video: a YouTube link, no app page and no grudge"
+  ]
+}
