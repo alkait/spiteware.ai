@@ -1,0 +1,574 @@
+{
+ "month": "2026-11",
+ "tempo": 1.06,
+ "wall": "Wispr Flow",
+ "site_tips": [
+  "sort-price"
+ ],
+ "post": {
+  "title": "95 free apps built out of pure spite · November 2026",
+  "caption": "November's best free apps from people who read a pricing page and built the thing themselves: what each one replaces, what that costs, and who stopped renting their own treadmill.",
+  "tags": [
+   "freesoftware",
+   "opensource",
+   "indiedev",
+   "subscriptions",
+   "localfirst"
+  ]
+ },
+ "shots": {},
+ "say": [
+  [
+   "$2,665",
+   "two thousand six hundred and sixty-five dollars"
+  ],
+  [
+   "$249.99",
+   "two hundred and forty-nine ninety-nine"
+  ],
+  [
+   "$235",
+   "two hundred and thirty-five dollars"
+  ],
+  [
+   "€667",
+   "six hundred and sixty-seven euros"
+  ],
+  [
+   "$49.99",
+   "forty-nine ninety-nine"
+  ],
+  [
+   "$24.99",
+   "twenty-four ninety-nine"
+  ],
+  [
+   "$22.99",
+   "twenty-two ninety-nine"
+  ],
+  [
+   "$16.99",
+   "sixteen ninety-nine"
+  ],
+  [
+   "$12.99",
+   "twelve ninety-nine"
+  ],
+  [
+   "$5.49",
+   "five forty-nine"
+  ],
+  [
+   "€48",
+   "forty-eight euros"
+  ],
+  [
+   "$36",
+   "thirty-six dollars"
+  ],
+  [
+   "$29",
+   "twenty-nine dollars"
+  ],
+  [
+   "$18",
+   "eighteen dollars"
+  ],
+  [
+   "$15",
+   "fifteen dollars"
+  ],
+  [
+   "$12",
+   "twelve dollars"
+  ],
+  [
+   "$11",
+   "eleven dollars"
+  ],
+  [
+   "iFIT",
+   "eye fit"
+  ],
+  [
+   "Crawler757",
+   "Crawler seven five seven"
+  ],
+  [
+   "Andrew Jacon",
+   "Andrew Jay-con"
+  ],
+  [
+   "Airzone",
+   "Air zone"
+  ],
+  [
+   "letherman255",
+   "Leather-man two five five"
+  ],
+  [
+   "Listune",
+   "List-tune"
+  ],
+  [
+   "Suleman",
+   "Soo-lay-mahn"
+  ],
+  [
+   "Clockoli",
+   "Clock-oh-lee"
+  ],
+  [
+   "Clockify",
+   "Clock-ih-fy"
+  ],
+  [
+   "Sergey Nikolaev",
+   "Sergey Nee-ko-lah-yev"
+  ],
+  [
+   "Wispr Flow",
+   "Whisper Flow"
+  ],
+  [
+   "Saylark",
+   "Say-lark"
+  ],
+  [
+   "ElevenReader",
+   "Eleven Reader"
+  ],
+  [
+   "Storytella",
+   "Story-teller"
+  ],
+  [
+   "hallh",
+   "hall H"
+  ],
+  [
+   "Speechify",
+   "Speech-ih-fy"
+  ],
+  [
+   "Ishaan Singh",
+   "Ee-shaan Singh"
+  ],
+  [
+   "Grammable",
+   "Gram-able"
+  ],
+  [
+   "Lakmal Rathnasiri",
+   "Luck-mal Rath-na-see-ree"
+  ],
+  [
+   "HoneyBook",
+   "Honey Book"
+  ],
+  [
+   "Unsubbed",
+   "Un-subbed"
+  ],
+  [
+   "Zabir Mahmud",
+   "Zah-beer Mah-mood"
+  ],
+  [
+   "Retouch",
+   "Ree-touch"
+  ],
+  [
+   "BetterTouchTool",
+   "Better Touch Tool"
+  ],
+  [
+   "TripleClick",
+   "Triple Click"
+  ],
+  [
+   "wilu222",
+   "wee-loo two two two"
+  ],
+  [
+   "Dato",
+   "Dah-toe"
+  ],
+  [
+   "FedrBodrLain",
+   "Feder Boder Lane"
+  ],
+  [
+   "MetricBridge",
+   "Metric Bridge"
+  ],
+  [
+   "HealthSync",
+   "Health Sync"
+  ],
+  [
+   "Hannes Suhr",
+   "Hah-nes Zoor"
+  ],
+  [
+   "OpenBloom",
+   "Open Bloom"
+  ],
+  [
+   "Akshay Jadhav",
+   "Ak-shay Jaad-hav"
+  ],
+  [
+   "n8n",
+   "n eight n"
+  ],
+  [
+   "AnvilCAD",
+   "Anvil CAD"
+  ],
+  [
+   "SOLIDWORKS",
+   "Solidworks"
+  ],
+  [
+   "Proloquo2Go",
+   "Pro-lo-kwo to go"
+  ]
+ ],
+ "segments": [
+  {
+   "title": "here we go",
+   "turns": [
+    [
+     "V",
+     "<eq>Okay. Coffee in hand? Let's start."
+    ],
+    [
+     "V",
+     "<title><sfx whoosh>This is Spiteware Monthly. Welcome, everybody. I hope December bills you less than November did. I'm Vera."
+    ],
+    [
+     "G",
+     "I'm Gus. Same as last time."
+    ],
+    [
+     "V",
+     "<stats>Somebody reads a pricing page, builds the thing, and gives it away. We listed {LIVE} of those in November. Here are the best."
+    ],
+    [
+     "V",
+     "<eq>Also, news. My brother Sami started something."
+    ],
+    [
+     "G",
+     "<fx 🔧 pop>In a weekend?"
+    ],
+    [
+     "V",
+     "Three, so far. I'll tell you at the end."
+    ]
+   ]
+  },
+  {
+   "title": "you bought the machine",
+   "turns": [
+    [
+     "V",
+     "<gap 0.6>First pattern. You bought the machine. The screen is still rented."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill treadmill-home>iFIT wants $15 a month before your treadmill will show you the Netflix you already pay for. <app treadmill-home>Crawler757 built Treadmill Home."
+    ],
+    [
+     "G",
+     "<fx 🏃 pop>So you run toward a paywall."
+    ],
+    [
+     "V",
+     "<gap 0.6><eq>Same idea, two wheels."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill peloton-hud>Peloton is $49.99 a month before the bike you paid for shows you a class. <app peloton-hud>Andrew Jacon built Peloton HUD."
+    ],
+    [
+     "G",
+     "<fx 🚲 pop tl>My bike has no screen. It has weather."
+    ],
+    [
+     "V",
+     "<gap 0.6><eq>And then the house itself."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill open-airzone-gateway>Airzone now wants €48 a year to control your own heating from your phone. <app open-airzone-gateway>letherman255 built Open Airzone Gateway."
+    ],
+    [
+     "G",
+     "<fx 💬 pop br>What does your stuff lock behind a membership? Tell us. I want to feel better."
+    ]
+   ]
+  },
+  {
+   "title": "free, in smaller pieces",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><eq>Next pattern. Still free. Just less of it."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill listune>Spotify cut free listening to six skips an hour. Premium is $12.99 a month. <app listune>Suleman built Listune. It plays the music files you already own. Skips, unlimited."
+    ],
+    [
+     "G",
+     "<fx ⏭️ pop>Six. I use those in one song."
+    ],
+    [
+     "G",
+     "<gap 0.5><eq>Who else did the math on free?"
+    ],
+    [
+     "V",
+     "<bill clockoli>Clockify capped its free plan at five users. After that it's $5.49 a person, a month. <app clockoli>Sergey Nikolaev's team built Clockoli and kept the stopwatch in a GitHub repo."
+    ],
+    [
+     "G",
+     "<fx ⏱️ pop br>Five users. I have seven."
+    ],
+    [
+     "V",
+     "So two of your mechanics are the paid tier."
+    ]
+   ]
+  },
+  {
+   "title": "wall of shame",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><bill saylark><sfx drumroll>Wall of shame. Here's the strange part. In November, nobody got replaced twice."
+    ],
+    [
+     "G",
+     "Ninety-five apps, and no repeats?"
+    ],
+    [
+     "V",
+     "So the wall goes to the all-time leader. Wispr Flow. Thirteen replacements on the site, and $15 a month."
+    ],
+    [
+     "G",
+     "<fx 🎤 trombone>Thirteen people built their own microphone."
+    ],
+    [
+     "V",
+     "<wall all>This month's is Saylark, by Bilal. It listens on your Mac and sends when you hit Return."
+    ]
+   ]
+  },
+  {
+   "title": "read it to me",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><eq>Okay. A whole cluster this month. Paying somebody to read."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill storytella>ElevenReader wants an account and $11 a month to read an article out loud. <app storytella>hallh built Storytella. It reads inside your browser tab."
+    ],
+    [
+     "G",
+     "<gap 0.5><eq>And for the long documents?"
+    ],
+    [
+     "V",
+     "<bill hark>Speechify is $29 a month, and your files go up to its servers. <app hark>Ishaan Singh built Hark. Your PDFs stay put."
+    ],
+    [
+     "G",
+     "<fx 💬 pop tl>Is anyone paying to be read to right now? No judgment. A little judgment."
+    ]
+   ]
+  },
+  {
+   "title": "a freelancer's month",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><eq>This next one is personal. I'm a freelancer."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill unsubbed-clients>HoneyBook is $36 a month so a freelancer can send an invoice. <app unsubbed-clients>Zabir Mahmud built Unsubbed Clients, one of three free apps from the same person this month."
+    ],
+    [
+     "V",
+     "<eq>I send my own invoices. One of them got paid forty-three days late."
+    ],
+    [
+     "G",
+     "<fx 🧾 buzzer>It was one invoice. Five years ago."
+    ],
+    [
+     "G",
+     "<gap 0.5><eq>And the design side?"
+    ],
+    [
+     "V",
+     "<bill retouch>Photoshop. $22.99 a month. <app retouch>Matthew Clapp read the logs, found about five percent of it in use, and built Retouch. Just the five percent."
+    ],
+    [
+     "G",
+     "<fx 💬 pop br>Freelancers. What do you pay just to send a bill? Tell us."
+    ]
+   ]
+  },
+  {
+   "title": "the one thing",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><eq>Now the people who only wanted one thing."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill tripleclick>wilu222 paid for BetterTouchTool for years and used exactly one gesture. <app tripleclick>So TripleClick is that gesture, and nothing else."
+    ],
+    [
+     "G",
+     "<fx 🖱️ pop>That's a very honest customer."
+    ],
+    [
+     "V",
+     "<gap 0.6><eq>One thing, part two. Your time and their time."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill multiclock-free>Dato is $18. <app multiclock-free>FedrBodrLain built MultiClock Free. Two time zones in the menu bar. That's the app."
+    ]
+   ]
+  },
+  {
+   "title": "on the site",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><site apps Bloomberg>Quick site tip. On the apps page you can sort by the price of what got replaced. Most expensive grudge first."
+    ],
+    [
+     "G",
+     "What's on top?"
+    ],
+    [
+     "V",
+     "The Bloomberg Terminal. And right under it, also the Bloomberg Terminal."
+    ],
+    [
+     "G",
+     "<fx 🏦 gong>Two separate people got that angry."
+    ]
+   ]
+  },
+  {
+   "title": "the expensive end",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><bill openbloom>Bloomberg Terminal, $2,665 a month. <app openbloom>Akshay Jadhav built OpenBloom, for the students it locks out."
+    ],
+    [
+     "G",
+     "<eq>I'd want the keyboard to be gold."
+    ],
+    [
+     "V",
+     "<gap 0.6><eq>Engineers next."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill anvilcad>SOLIDWORKS, $235 a month, ten-year-old bugs included. <app anvilcad>Jay Proctor built AnvilCAD."
+    ],
+    [
+     "V",
+     "<gap 0.6><eq>And one that isn't a joke."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill hopes-voice>Proloquo2Go is $249.99, for a talking board for a child who needs one. <app hopes-voice>David Hope built Hope's Voice, so nobody has to wait on a license."
+    ],
+    [
+     "G",
+     "<fx 🗣️ ding>That one I won't defend."
+    ]
+   ]
+  },
+  {
+   "title": "spite of the month",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><eq>Before we go. Sami."
+    ],
+    [
+     "G",
+     "The weekend project."
+    ],
+    [
+     "V",
+     "It's a to-do list. It doesn't work yet."
+    ],
+    [
+     "V",
+     "<fx 📝 squeak>It already has a Pro tier."
+    ],
+    [
+     "G",
+     "So it can't go on the site."
+    ],
+    [
+     "V",
+     "He asked if he could pay to be on it."
+    ],
+    [
+     "G",
+     "<fx 🤝 pop>I like him. Spite of the month."
+    ],
+    [
+     "G",
+     "<spite retouch><sfx fanfare>Retouch. Most people complain about the bill. This one checked the logs first."
+    ],
+    [
+     "G",
+     "<eq>Software should still cost money. Maybe five percent of it."
+    ],
+    [
+     "V",
+     "<outro>Everything we mentioned is linked below, and there are {MORE} more from November at spiteware.ai."
+    ],
+    [
+     "G",
+     "Which one goes on your machine first? Tell us. Built something out of spite? Send it in."
+    ],
+    [
+     "V",
+     "<outro sub><fx 🔔 ding br>Subscribe and hit the bell, and December's grudges show up on their own."
+    ],
+    [
+     "G",
+     "No seats. One per person."
+    ],
+    [
+     "V",
+     "See you in January. Read your logs."
+    ],
+    [
+     "G",
+     "<fx 🔧 pop>Tell Sami no Pro tier."
+    ]
+   ]
+  }
+ ]
+}

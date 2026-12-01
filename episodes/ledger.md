@@ -18,7 +18,7 @@ One per episode, never repeated. The name goes in the script's `"site_tips"`.
 | `submit` | One box, one link: send in what you built. | |
 | `contact` | Fixes, takedowns, feedback: there is a form, and a person reads it. | |
 | `tags` | Filter the catalog by where it runs, how it's free, what it does. | |
-| `sort-price` | Sort the catalog by the price of what was replaced: most expensive grudge first. | |
+| `sort-price` | Sort the catalog by the price of what was replaced: most expensive grudge first. | 2026-11 |
 | `counter` | The visit counter in the footer is real, and it links to the site's own numbers. | |
 | `ticker` | The line of slogans across the top of every page. | |
 | `about` | Found, checked and scored by an agent every morning, not picked by hand. | |
@@ -69,3 +69,35 @@ One per episode, never repeated. The name goes in the script's `"site_tips"`.
   annual. The bike shop and its seven seats are on air. Sami is on air and has built nothing.
 - **Left out for time:** Recly, Probe, Snapback (its victim name overflows the card badge).
   Papercut Studio, SoulKey, Cardsmith and Deadpan were left out for DEAD links.
+
+## 2026-11
+
+- **Published:** 2026-12-01, https://youtube.com/watch?v=W0zbfSy5mRg
+- **Length:** 5:27, 802 words, 15 apps named, tempo 1.06.
+- **Segments:** here we go · you bought the machine · free, in smaller pieces · wall of shame ·
+  read it to me · a freelancer's month · the one thing · on the site · the expensive end · spite of
+  the month.
+- **Wall of shame:** Wispr Flow. Nothing was replaced twice in November (95 apps, every product
+  once), so the script says so and gives the wall to the all-time leader (13 on the site); this
+  month's one is Saylark. The frame reads 1/1.
+- **Spite of the month:** Retouch (Gus's pick: "This one checked the logs first").
+- **Site tips:** `sort-price` (top two are both the Bloomberg Terminal; the frame is a search for
+  Bloomberg, since the site shot only takes `?q=`).
+- **Running bit:** Sami's weekend project. Set up after the welcome (three weekends so far), paid
+  off in the outro: a to-do list that doesn't work yet and already has a Pro tier; he asked if he
+  could pay to be on the site. Gus likes him.
+- **Side stories:** Gus's 43-days-late invoice (now on air); two of Gus's mechanics are the paid
+  tier of a five-user free plan.
+- **Sign-off:** "See you in January. Read your logs." / "Tell Sami no Pro tier."
+- **Settle-in line:** "Okay. Coffee in hand? Let's start."
+- **Welcome wish:** "I hope December bills you less than November did."
+- **Viewer prompts:** what does your stuff lock behind a membership; is anyone paying to be read
+  to; freelancers, what do you pay to send a bill; which one goes on your machine first.
+- **Subscribe line:** "…and December's grudges show up on their own." / "No seats. One per person."
+- **Stickers:** 🔧 🏃 🚲 💬 ⏭️ ⏱️ 🎤 🧾 🖱️ 🏦 🗣️ 📝 🤝 🔔
+- **Storylines after this episode:** Sami has started something: a to-do list, not working, with a
+  Pro tier. Vera's invoice to Gus (43 days late, five years ago) is on air. Gus's count is not
+  mentioned, still eleven. Gus's bike has no screen.
+- **Left out for time:** HealthSync, Grammable, Purple Flow, Unsubbed Script (cut to land near 5:00).
+  Screenshot X, Lumen Care, Avoxado and Instability Control were left out
+  for DEAD links.

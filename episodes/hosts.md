@@ -11,7 +11,8 @@ episode moves it up in the same change.
 ## The pair
 
 Vera designed the logo for Gus's bike shop five years ago. He paid her invoice 43 days late. They
-have been friends ever since, and she has never let it go. *(Background.)*
+have been friends ever since, and she has never let it go. *(On air 2026-11: "One of them got paid
+forty-three days late." / "It was one invoice. Five years ago.")*
 
 **The argument.** Gus believes people who make software should be paid, and that subscriptions are
 an honest way to do it. Vera agrees about being paid. What she can't stand is being ambushed: the
@@ -28,6 +29,9 @@ she presents the apps. Never swears.
 - Has a cat called Kerning, who "has never paid for anything". *(2026-09)*
 - Knows about Gus's card statement and told him to go through it. *(2026-09)*
 - Has a brother, Sami, who says he could build anything in a weekend. "He has a lot of weekends." *(2026-10)*
+- Is a freelancer and sends her own invoices. *(2026-11)*
+- Sami started a weekend project, three weekends in: a to-do list that doesn't work yet and
+  already has a Pro tier. He asked if he could pay to be on the site. *(2026-11)*
 
 **Background**
 - Freelance graphic designer, some video and illustration. Six years at an agency, four on her
@@ -63,6 +67,8 @@ sounded that way; keep him the calm one.
 - Owns a bike shop: seven people, seven seats on everything. He sold seats and now buys them.
   Rides on Saturdays, in the rain. *(2026-10)*
 - Sent cold email in his sales years. Asked what a boosted spot on the site would cost. *(2026-10)*
+- His bike has no screen ("It has weather"). The shop's time tracking would be two seats over a
+  five-user free plan. Likes Sami. *(2026-11)*
 
 **Background**
 - The shop is a neighbourhood one, Second Gear. Pays per seat for the till, the rota, bookings,
@@ -90,7 +96,7 @@ Each episode moves one or two of these a step. The state after the latest episod
 | The meditation app | He tried it and took the annual plan. Does he ever open it again? When does it renew? |
 | The shop's bill | Seven seats on everything; the team chat renews in January. Principle against invoice. |
 | What Dani owes | A total that changes. One day Dani pays. |
-| Sami's weekend | On air, has built nothing. He starts something. Months later it works. Does it belong on the site? |
+| Sami's weekend | Started a to-do list (2026-11): doesn't work, already has a Pro tier. Months later it works. Does it belong on the site? |
 | Leo's channel | Every paywall he hits is a segment. |
 | Vera's laptop | Each month something drops support for it. |
 | Kerning | Interrupts. Has opinions. |
