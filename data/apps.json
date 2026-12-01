@@ -9759,5 +9759,99 @@
     "repo": "",
     "spite_score": 3,
     "added": "2026-11-30"
+  },
+  {
+    "slug": "piano-practice",
+    "name": "Piano Practice",
+    "url": "https://piano.alexitc.com",
+    "icon": "🎹",
+    "tagline": "Piano apps want a monthly fee to rent you forty songs. This one plays any MIDI file you own, loops the hard bar, and bills nobody.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "This is fun but most apps have subscriptions involved with a limited song list + inconsistent features.",
+      "source": "https://news.ycombinator.com/item?id=50699112"
+    },
+    "builder": {
+      "name": "Alexis Hernandez",
+      "handle": "AlexITC",
+      "url": "https://github.com/AlexITC"
+    },
+    "tags": [
+      "web",
+      "learning"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "AlexITC/piano-practice-app",
+    "spite_score": 7,
+    "added": "2026-12-01"
+  },
+  {
+    "slug": "404me",
+    "name": "404ME",
+    "url": "https://github.com/DamienDrash/404me",
+    "icon": "🕵️",
+    "tagline": "Data removal services charge every year to send the same GDPR letters. 404ME sends them from your own mailbox, to 48 brokers, for nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Commercial removal services charge a yearly subscription for the same job.",
+      "source": "https://github.com/DamienDrash/404me"
+    },
+    "builder": {
+      "name": "Damien Frigewski",
+      "handle": "DamienDrash",
+      "url": "https://github.com/DamienDrash"
+    },
+    "tags": [
+      "desktop",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "DamienDrash/404me",
+    "spite_score": 5,
+    "added": "2026-12-01"
+  },
+  {
+    "slug": "pdf-studio",
+    "name": "PDF Studio",
+    "url": "https://github.com/NatanProtector/pdf-editor",
+    "icon": "📄",
+    "tagline": "Every PDF editor wants a subscription to draw a box on a page. PDF Studio highlights, comments and annotates on your desktop for free.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Im tired of paying for pdf editors and looking for free editors so i decided to make my own.",
+      "source": "https://github.com/NatanProtector/pdf-editor"
+    },
+    "builder": {
+      "name": "Natan",
+      "handle": "NatanProtector",
+      "url": "https://github.com/NatanProtector"
+    },
+    "tags": [
+      "desktop",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "NatanProtector/pdf-editor",
+    "spite_score": 5,
+    "added": "2026-12-01"
   }
 ]

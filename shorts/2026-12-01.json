@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-01",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "Piano apps rent you songs monthly. Piano Practice plays yours free.",
+    "caption": "Three fresh grudges: piano practice, data broker removal and PDF editing, each rebuilt free by someone tired of paying a subscription for it.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "piano", "privacy"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 1st.", "say": "December first.", "step": "date"},
+      {"cap": "Three new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "piano-practice",
+     "gripe": "Piano apps rent you songs by the month.",
+     "quote": "This is fun but most apps have subscriptions involved with a limited song list + inconsistent features.",
+     "cues": [
+      {"cap": "Piano apps rent you songs by the month.", "step": "gripe"},
+      {"cap": "Alexis Hernandez:", "say": "[matter-of-fact] Alexis Hernandez:", "step": "quote"},
+      {"cap": "“This is fun but most apps have subscriptions", "say": "[sarcastic] This is fun, but most apps have subscriptions", "step": "quote"},
+      {"cap": "involved with a limited song list", "step": "quote"},
+      {"cap": "+ inconsistent features.”", "say": "plus inconsistent features.", "step": "quote"},
+      {"cap": "So: Piano Practice. Any MIDI file.", "say": "[quick] So: Piano Practice. Any midi file.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "404me", "score": false,
+     "gripe": "Deleting your data, billed yearly.",
+     "quote": "Commercial removal services charge a yearly subscription for the same job.",
+     "cues": [
+      {"cap": "Deleting your data, billed yearly.", "step": "gripe"},
+      {"cap": "Damien Frigewski:", "say": "[matter-of-fact] Damien Frig-ev-ski:", "step": "quote"},
+      {"cap": "“Commercial removal services charge", "say": "[sarcastic] Commercial removal services charge", "step": "quote"},
+      {"cap": "a yearly subscription for the same job.”", "step": "quote"},
+      {"cap": "So: 404ME. Your own mailbox.", "say": "[quick] So: Four-oh-four Me. Your own mailbox.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "pdf-studio", "score": false,
+     "gripe": "Highlighting a PDF shouldn't be a bill.",
+     "quote": "Im tired of paying for pdf editors",
+     "cut": true,
+     "cues": [
+      {"cap": "Highlighting a PDF shouldn't be a bill.", "step": "gripe"},
+      {"cap": "Natan:", "say": "[matter-of-fact] Nah-tahn:", "step": "quote"},
+      {"cap": "“Im tired of paying for pdf editors…”", "say": "[sarcastic] I'm tired of paying for P D F editors.", "step": "quote"},
+      {"cap": "So: PDF Studio. On your desktop.", "say": "[quick] So: P D F Studio. On your desktop.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}
