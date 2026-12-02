@@ -9853,5 +9853,131 @@
     "repo": "NatanProtector/pdf-editor",
     "spite_score": 5,
     "added": "2026-12-01"
+  },
+  {
+    "slug": "opennotch",
+    "name": "OpenNotch",
+    "url": "https://github.com/xinjiav2/OpenNotch",
+    "icon": "🏝️",
+    "tagline": "NotchPixel wants $9.99 for a Dynamic Island on Windows. OpenNotch built the whole island and kept the ten bucks.",
+    "replaces": {
+      "name": "NotchPixel",
+      "product": "NotchPixel",
+      "price": "$9.99 one-time",
+      "source": "https://notchpixel.com/"
+    },
+    "grudge": {
+      "quote": "NotchPixel is too expensive for me",
+      "source": "https://github.com/xinjiav2/OpenNotch"
+    },
+    "builder": {
+      "name": "Zhengji Li",
+      "handle": "xinjiav2",
+      "url": "https://github.com/xinjiav2"
+    },
+    "tags": [
+      "windows",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "xinjiav2/OpenNotch",
+    "spite_score": 8,
+    "added": "2026-12-02"
+  },
+  {
+    "slug": "legroom",
+    "name": "Legroom",
+    "url": "https://rafabittt.github.io/legroom/",
+    "icon": "🧳",
+    "tagline": "Mac cleaners sell you a scary red junk score and a subscription to make it go away. Legroom shows you the disk and charges nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Most Mac \"cleaners\" are subscriptions wrapped in scare tactics: red warnings, a \"junk\" score, a big button that deletes things you never looked at.",
+      "source": "https://github.com/rafabittt/legroom"
+    },
+    "builder": {
+      "name": "Rafael Bittencourt",
+      "handle": "rafabittt",
+      "url": "https://github.com/rafabittt"
+    },
+    "tags": [
+      "macos",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "rafabittt/legroom",
+    "spite_score": 7,
+    "added": "2026-12-02"
+  },
+  {
+    "slug": "crossfade",
+    "name": "Crossfade",
+    "url": "https://teambrainstorm.github.io/crossfade/",
+    "icon": "🎧",
+    "tagline": "The big DJ platforms bill you monthly to open your own crates. Crossfade gives you four decks, stems and no rent.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "I wrote Crossfade because I hate paying every month just to open my own DJ software.",
+      "source": "https://teambrainstorm.github.io/crossfade/"
+    },
+    "builder": {
+      "name": "TeamBrainStorm",
+      "handle": "TeamBrainStorm",
+      "url": "https://github.com/TeamBrainStorm"
+    },
+    "tags": [
+      "desktop",
+      "productivity"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "TeamBrainStorm/crossfade",
+    "spite_score": 5,
+    "added": "2026-12-02"
+  },
+  {
+    "slug": "epubtodocx",
+    "name": "EpubToDocX",
+    "url": "https://github.com/janekfed/EpubToDocX",
+    "icon": "📚",
+    "tagline": "Online converters meter your ebooks by the day and the megabyte. EpubToDocX turns EPUB into Word on your own PC, as many as you like.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Document conversion should be a simple operation, not another subscription service.",
+      "source": "https://github.com/janekfed/EpubToDocX"
+    },
+    "builder": {
+      "name": "Jan",
+      "handle": "janekfed",
+      "url": "https://github.com/janekfed"
+    },
+    "tags": [
+      "windows",
+      "local-first",
+      "writing"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "janekfed/EpubToDocX",
+    "spite_score": 5,
+    "added": "2026-12-02"
   }
 ]

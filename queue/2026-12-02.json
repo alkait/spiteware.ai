@@ -1,0 +1,26 @@
+{
+  "run": "2026-12-02",
+  "swept": "hn (48h), github; reddit failed (404/429); inbox: nothing new",
+  "raw_hits": 441,
+  "triaged": 45,
+  "candidates": [],
+  "dropped": [
+    "Subscriber.dev: cloud version with a Pricing page past 1000 subscribers (gate 2, open-core)",
+    "removebg.so: grudge is remove.bg merging into Canva, not a price; reads as an SEO clone (gate 1)",
+    "ChargeSurf: compares itself fairly with AlDente Pro, never says it was built against the price (gate 1)",
+    "FreeKeeper: 'No subscription. No ads. No upgrade to Pro.' is a feature line; the CCleaner jab names no price (gate 1, unsure)",
+    "Device (DAW), Lumen worship slides, MotionPing, ruterm, WordCop, pulsr-android, Theo Notes, WaveTinker, variation.app: 'no subscription' or 'no pro plans' as a feature line, no grudge (gate 1)",
+    "Materio: 'instead of buying texture packs', but no public release yet",
+    "OpenSplit: $20 receipt credit packs (gate 2)",
+    "ToHD: credit packs from $5.99 (gate 2)",
+    "Screen Pause, Leapdeck Pro, LocalInbox, DayWheel, peeknext, AlmondPass sync: paid (gate 2)",
+    "Wafflenote: paid Cloud plan; built after a layoff, not a price grudge (gate 2)",
+    "OpenTodo, Patchkit, restoreoldphotos.org: paid hosting or pricing page (gate 2)",
+    "Bg-be-gone: 'freemium BG removal tools' is a quality complaint, not why it was built (gate 1)",
+    "Dictate: privacy against cloud dictation, not price (gate 1, as yesterday)",
+    "dimcontrol, HP Smart Alternative: no grudge sentence; HP Smart is free (gate 1)",
+    "miidii-clock-unlocked, mac-tools: unlocks or cracks someone else's paid app, not spiteware",
+    "GA4 alternative (sensaro.ai): paid product against a free tool",
+    "Reddit: every subreddit returned 404 or 429, not swept"
+  ]
+}
