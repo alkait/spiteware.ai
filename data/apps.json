@@ -9979,5 +9979,68 @@
     "repo": "janekfed/EpubToDocX",
     "spite_score": 5,
     "added": "2026-12-02"
+  },
+  {
+    "slug": "offsight",
+    "name": "OffSight",
+    "url": "https://github.com/StoriInnovations/OffSight",
+    "icon": "📷",
+    "tagline": "The notch ate your webcam cover and the shutter apps want paying for. OffSight is a software lens cap for free, every feature included.",
+    "replaces": {
+      "name": "CoverMyCamera",
+      "product": "CoverMyCamera",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "There were a few paid ones (like CoverMyCamera) and mine is an open source, free version with nothing held back as a premium feature.",
+      "source": "https://news.ycombinator.com/item?id=50728467"
+    },
+    "builder": {
+      "name": "Arun",
+      "handle": "StoriInnovations",
+      "url": "https://github.com/StoriInnovations"
+    },
+    "tags": [
+      "macos",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "StoriInnovations/OffSight",
+    "spite_score": 7,
+    "added": "2026-12-03"
+  },
+  {
+    "slug": "lune-launcher",
+    "name": "Lune Launcher",
+    "url": "https://github.com/mis1nput/Lune-Launcher",
+    "icon": "🌙",
+    "tagline": "Niagara Launcher wants a subscription to arrange your app list. Lune is the plain list-style home screen, minus the Pro upsell.",
+    "replaces": {
+      "name": "Niagara Pro",
+      "product": "Niagara Launcher",
+      "price": "",
+      "source": "https://niagaralauncher.com/"
+    },
+    "grudge": {
+      "quote": "I had gotten tired of paying for premiums.",
+      "source": "https://github.com/mis1nput/Lune-Launcher"
+    },
+    "builder": {
+      "name": "mis1nput",
+      "handle": "mis1nput",
+      "url": "https://github.com/mis1nput"
+    },
+    "tags": [
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "mis1nput/Lune-Launcher",
+    "spite_score": 9,
+    "added": "2026-12-03"
   }
 ]

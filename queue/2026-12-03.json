@@ -1,0 +1,23 @@
+{
+  "run": "2026-12-03",
+  "swept": "hn (48h), github; reddit failed (404/429)",
+  "raw_hits": 486,
+  "triaged": 38,
+  "candidates": [],
+  "dropped": [
+    "Tina Staff: $4.99 unlock after chapter 4 (gate 2)",
+    "BenchPDF: £4/mo subscription (gate 2)",
+    "CCToolify: 7-day trial, $19.99 licence (gate 2)",
+    "KeyTone: free only during beta (gate 2)",
+    "SnapBolt: Pricing page, 'free forever core' (gate 2, open-core)",
+    "FOSS Wispr Flow alternative (antfly example): built for privacy, demo of a company's AI gateway (gate 1)",
+    "free-local-dictation, Scribely, NOOP (WHOOP), OpenFrameSync, shopify-bulk-editor, KoiFlame Frames: 'no subscription' as a feature line, no grudge (gate 1)",
+    "FreeKeeper: as yesterday, feature line and a CCleaner jab with no price (gate 1, unsure)",
+    "Glowbeat: 'free alternative to iBaila' with no reason given (gate 1)",
+    "Platen Reader: Apple Books is free; built for a viewer workflow, not price (gate 1)",
+    "RapidRAW: video update, no grudge in the post (gate 1)",
+    "MiniMail, Spidey, imgtosvg, nosleeplab, Make an Audiobook, Pule, Fitrail, Ripple, planyourlayout, sselmo: no grudge sentence anywhere (gate 1)",
+    "Bg-be-gone, removebg.so, Theo Notes, WaveTinker, Patchkit, OpenTodo, Wafflenote, AlmondPass, ToHD, Screen Pause, DayWheel, sensaro.ai: decided yesterday",
+    "Reddit: every subreddit returned 404 or 429, not swept"
+  ]
+}

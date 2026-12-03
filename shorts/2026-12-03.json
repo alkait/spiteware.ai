@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-03",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "Niagara Launcher sells Pro. Lune is the free launcher.",
+    "caption": "Two fresh grudges: an Android home screen without the Pro upsell, and a webcam shutter for notched Macs with nothing held back.",
+    "tags": [
+      "freesoftware",
+      "indiedev",
+      "subscriptions",
+      "opensource",
+      "android"
+    ]
+  },
+  "segments": [
+    {
+      "scene": "hook",
+      "cues": [
+        {
+          "cap": "Fresh spite.",
+          "step": "stamp"
+        },
+        {
+          "cap": "December 3rd.",
+          "say": "December third.",
+          "step": "date"
+        },
+        {
+          "cap": "Two new grudges.",
+          "step": "count"
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "lune-launcher",
+      "gripe": "Niagara Launcher sells the good bits as Pro.",
+      "quote": "I had gotten tired of paying for premiums.",
+      "cues": [
+        {
+          "cap": "Niagara Launcher sells the good bits as Pro.",
+          "say": "Nye-agra Launcher sells the good bits as Pro.",
+          "step": "gripe"
+        },
+        {
+          "cap": "The Lune developer:",
+          "say": "[matter-of-fact] The Loon developer:",
+          "step": "quote"
+        },
+        {
+          "cap": "“I had gotten tired of paying for premiums.”",
+          "say": "[sarcastic] I had gotten tired of paying for premiums.",
+          "step": "quote"
+        },
+        {
+          "cap": "So: Lune. Just the list.",
+          "say": "[quick] So: Loon. Just the list.",
+          "step": "app"
+        },
+        {
+          "cap": "Free.",
+          "say": "[smug] Free.",
+          "step": "free"
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "offsight",
+      "gripe": "Notched Macs, paid webcam shutters.",
+      "quote": "There were a few paid ones",
+      "cut": true,
+      "cues": [
+        {
+          "cap": "Notched Macs, paid webcam shutters.",
+          "say": "Notched Macs. Paid webcam shutters.",
+          "step": "gripe"
+        },
+        {
+          "cap": "Arun:",
+          "say": "[matter-of-fact] Ah-roon:",
+          "step": "quote"
+        },
+        {
+          "cap": "“There were a few paid ones…”",
+          "say": "[sarcastic] There were a few paid ones.",
+          "step": "quote"
+        },
+        {
+          "cap": "So: OffSight. A lens cap in software.",
+          "say": "[quick] So: Off Sight. A lens cap in software.",
+          "step": "app"
+        },
+        {
+          "cap": "Free.",
+          "say": "[smug] Free.",
+          "step": "free"
+        }
+      ]
+    },
+    {
+      "scene": "outro",
+      "cues": [
+        {
+          "cap": "All free.",
+          "step": "free"
+        },
+        {
+          "cap": "All built out of pure spite.",
+          "step": "spite"
+        },
+        {
+          "cap": "More grudges daily",
+          "say": "[upbeat] More grudges daily,",
+          "step": "url"
+        },
+        {
+          "cap": "at spiteware.ai",
+          "say": "at spiteware dot A I.",
+          "step": "url"
+        }
+      ]
+    }
+  ]
+}
