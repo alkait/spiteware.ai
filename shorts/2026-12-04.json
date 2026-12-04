@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-04",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "CAD software costs a fortune. Rodeo is free in a browser tab.",
+    "caption": "One fresh grudge: a full CAD editor that opens Vectorworks, DWG and Revit files in the browser, for everyone tired of paying to open their own drawings.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "cad", "opensource"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 4th.", "say": "December fourth.", "step": "date"},
+      {"cap": "One new grudge.", "step": "count"}]},
+    {"scene": "app", "slug": "rodeo", "score": false,
+     "gripe": "Your drawings, locked in a paid CAD app.",
+     "quote": "people around me (architects, engineers, landscapers, set designers etc) pay a shit ton for cad software",
+     "cut": true,
+     "cues": [
+      {"cap": "Your drawings, locked in a paid CAD app.", "step": "gripe"},
+      {"cap": "callydev:", "say": "[matter-of-fact] Callie dev:", "step": "quote"},
+      {"cap": "“people around me (architects, engineers,", "say": "[sarcastic] people around me, architects, engineers,", "step": "quote"},
+      {"cap": "landscapers, set designers etc)", "say": "landscapers, set designers, etcetera,", "step": "quote"},
+      {"cap": "pay a shit ton for cad software…”", "say": "pay a shit ton for CAD software.", "step": "quote"},
+      {"cap": "So: Rodeo. CAD in a browser tab.", "say": "[quick] So: Rodeo. CAD in a browser tab.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

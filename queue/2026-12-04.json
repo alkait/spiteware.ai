@@ -1,0 +1,28 @@
+{
+  "run": "2026-12-04",
+  "swept": "hn (48h), github (partly rate-limited); reddit 404/429, not swept",
+  "raw_hits": 428,
+  "triaged": 14,
+  "candidates": [],
+  "dropped": [
+    "local-agent-gateway: 'instead of paying for cloud sandboxes' is positioning copy, no victim, repo a day old (gate 1, unsure)",
+    "Rowel: left 1Password for privacy, not price; free for personal use only (gate 1)",
+    "Pryzmera: built for CAD PDF speed, not price (gate 1)",
+    "Picky: paid pickers got bloated, not a price grudge (gate 1)",
+    "guitarist.tools: tab software quality, not price (gate 1)",
+    "Screen Time History: against Apple's four-week limit, not a price (gate 1)",
+    "Offband: WHOOP reader, 'no subscription' as a feature line (gate 1)",
+    "campaign-studio, Liquid Dark, undersign, velorbit, Mono-Task, chatvault, Just Dashboard, Ebb, Pick-a-Lot: 'no subscription/no ads' as a feature line, no grudge (gate 1)",
+    "Plux, Hup, Spectrum, Blur Photo, VoiceHz, Faro, DevCatz, deskcam, EvenThen, advent calendars, Get Bingo Card, resflows: no grudge sentence anywhere (gate 1)",
+    "RivetCards: Pro $14.99 (gate 2)",
+    "StatementFlow: $29 lifetime unlock (gate 2)",
+    "ModelTab: Pricing page (gate 2)",
+    "Rocky.ai: $39 paid download (gate 2)",
+    "Translator (Stage5): paid credits (gate 2)",
+    "Coneshare: company with a pricing page (open-core)",
+    "Orbeo: 'How much does it cost' and a companies plan (gate 2)",
+    "tailscale-mullvad-configuration: a list of commands, not an app",
+    "Tina Staff, BenchPDF, CCToolify, KeyTone, Glowbeat, Platen Reader, nosleeplab, imgtosvg, planyourlayout, sselmo, Wispr Flow alternative (antfly): decided yesterday",
+    "Reddit: every subreddit returned 404 or 429, not swept"
+  ]
+}

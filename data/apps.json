@@ -10042,5 +10042,37 @@
     "repo": "mis1nput/Lune-Launcher",
     "spite_score": 9,
     "added": "2026-12-03"
+  },
+  {
+    "slug": "rodeo",
+    "name": "Rodeo",
+    "url": "https://rodeo.build/",
+    "icon": "📐",
+    "tagline": "CAD seats cost a fortune and lock your drawings in their own format. Rodeo opens Vectorworks, DWG and Revit files in a browser tab for nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "people around me (architects, engineers, landscapers, set designers etc) pay a shit ton for cad software, and getting a file from one program or version into another is painful.",
+      "source": "https://news.ycombinator.com/item?id=50729258"
+    },
+    "builder": {
+      "name": "callydev",
+      "handle": "callydev",
+      "url": "https://news.ycombinator.com/user?id=callydev"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "rodeobuild/rodeo",
+    "spite_score": 5,
+    "added": "2026-12-04"
   }
 ]
