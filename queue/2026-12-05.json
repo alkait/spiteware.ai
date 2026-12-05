@@ -1,0 +1,23 @@
+{
+  "run": "2026-12-05",
+  "swept": "hn (48h), github; reddit 404/429, not swept",
+  "raw_hits": 377,
+  "triaged": 14,
+  "candidates": [],
+  "dropped": [
+    "KeyControl: 'Why KeyControl over Raycast' is comparison copy, no grudge sentence; made by an IT services company (gate 1, unsure)",
+    "MonnyClip: 'free, self-hosted alternative to Opus Clip' is positioning, no grudge sentence (gate 1)",
+    "Vaani: 'Like Speechify, but no subscription' as a feature line (gate 1)",
+    "Japr: calls Wispr Flow 'a polished hosted service', no grudge (gate 1)",
+    "Shirmail: mail apps want 'an account, your cloud, a monthly fee, or your attention': privacy first, price one of four (gate 1, unsure)",
+    "construct-communist: 'you won't need a subscription plan' as a feature line; one HTML file (gate 1)",
+    "recupero, SpecSpark, Hammelleon, Poxture: 'no subscription' or 'alternative to' as a feature line, no grudge (gate 1)",
+    "OfflaneAI: built for slow ship internet, not price; closed source (gate 1)",
+    "Lossless (losslesslocker): grudge against Spotify payouts, but a hosted storage service (gate 2, unsure)",
+    "Fliks: built to stop switching apps, not price (gate 1)",
+    "Everglow: free quotas then a hosted paid LLM (gate 2); journal apps 'missing something', not price (gate 1)",
+    "pdflines, Invio, iFloat, NiceScribe, InClipp, daytoolkit, BPM Finder, Pocket Jam key finder, Tmpmail, Linedesk, InstantTally, MacBlaze, Kapoof, Nutation, electrician toolbox: no grudge sentence anywhere (gate 1)",
+    "Plux, Coneshare, Screen Time History, Picky, Spectrum, Faro, Hup, Wrap, Tunefuse, Mochi, Blur Photo, Bridge, deskcam, folio-pdf-studio, Natively, Get Bingo Card: decided on an earlier day",
+    "Reddit: every subreddit returned 404 or 429, not swept"
+  ]
+}

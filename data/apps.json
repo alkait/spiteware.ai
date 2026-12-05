@@ -10074,5 +10074,36 @@
     "repo": "rodeobuild/rodeo",
     "spite_score": 5,
     "added": "2026-12-04"
+  },
+  {
+    "slug": "wp-openspeed",
+    "name": "WP OpenSpeed",
+    "url": "https://github.com/gaetaniarthur/WPOpenSpeed",
+    "icon": "🏎️",
+    "tagline": "Premium WordPress speed plugins bill you yearly, and the security fix waits behind the renewal. This one has no renewal date.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Your speed should not depend on a renewal date, and your security should never depend on a credit card.",
+      "source": "https://github.com/gaetaniarthur/WPOpenSpeed"
+    },
+    "builder": {
+      "name": "gaetaniarthur",
+      "handle": "gaetaniarthur",
+      "url": "https://github.com/gaetaniarthur"
+    },
+    "tags": [
+      "self-hosted",
+      "dev-tools"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "gaetaniarthur/WPOpenSpeed",
+    "spite_score": 5,
+    "added": "2026-12-05"
   }
 ]

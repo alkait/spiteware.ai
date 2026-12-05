@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "WordPress speed shouldn't need a renewal. WP OpenSpeed is free.",
+    "caption": "One fresh grudge: a WordPress speed plugin with no licence key, no pro tier and no renewal date, for everyone whose security patch sat behind a lapsed subscription.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "wordpress", "opensource"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 5th.", "say": "December fifth.", "step": "date"},
+      {"cap": "One new grudge.", "step": "count"}]},
+    {"scene": "app", "slug": "wp-openspeed", "score": false,
+     "gripe": "A yearly bill to keep WordPress fast.",
+     "quote": "Your speed should not depend on a renewal date, and your security should never depend on a credit card.",
+     "cues": [
+      {"cap": "A yearly bill to keep WordPress fast.", "step": "gripe"},
+      {"cap": "gaetaniarthur:", "say": "[matter-of-fact] Gaetan Yarthur:", "step": "quote"},
+      {"cap": "“Your speed should not depend on a renewal date,", "say": "[sarcastic] Your speed should not depend on a renewal date,", "step": "quote"},
+      {"cap": "and your security should never depend on a credit card.”", "step": "quote"},
+      {"cap": "So: WP OpenSpeed. No licence key.", "say": "[quick] So: W P Open Speed. No licence key.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}
