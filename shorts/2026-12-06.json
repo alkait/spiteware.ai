@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-06",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "UptimeRobot wants $10 a month. Nightbell rings for free.",
+    "caption": "Two fresh grudges: an uptime monitor that rings your own phone instead of billing you to text, and a TikTok sound saver with no playlist subscription.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "opensource", "android"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 6th.", "say": "December sixth.", "step": "date"},
+      {"cap": "Two new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "nightbell",
+     "quote": "The services I tried either wanted a subscription before they would text me", "cut": true,
+     "cues": [
+      {"cap": "UptimeRobot wants $10 a month", "say": "Uptime Robot wants ten dollars a month", "step": "badge"},
+      {"cap": "to watch your site.", "step": "badge"},
+      {"cap": "riveerxd:", "say": "[matter-of-fact] River X D:", "step": "quote"},
+      {"cap": "“The services I tried either wanted a subscription", "say": "[sarcastic] The services I tried either wanted a subscription", "step": "quote"},
+      {"cap": "before they would text me…”", "say": "before they would text me.", "step": "quote"},
+      {"cap": "So: Nightbell. It rings like a call.", "say": "[quick] So: Nightbell. It rings like a call.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "wavo", "score": false,
+     "gripe": "Sound apps rent your playlists back to you.",
+     "quote": "Other sound apps put ads between your sounds, lock playlists behind a subscription", "cut": true,
+     "cues": [
+      {"cap": "Sound apps rent your playlists back to you.", "step": "gripe"},
+      {"cap": "Kiwi-6464:", "say": "[matter-of-fact] Kiwi sixty-four sixty-four:", "step": "quote"},
+      {"cap": "“Other sound apps put ads between your sounds,", "say": "[sarcastic] Other sound apps put ads between your sounds,", "step": "quote"},
+      {"cap": "lock playlists behind a subscription…”", "say": "lock playlists behind a subscription.", "step": "quote"},
+      {"cap": "Enter Wavo. Sounds stay on your phone.", "say": "[quick] Enter Wavo. Sounds stay on your phone.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

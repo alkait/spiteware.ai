@@ -10105,5 +10105,67 @@
     "repo": "gaetaniarthur/WPOpenSpeed",
     "spite_score": 5,
     "added": "2026-12-05"
+  },
+  {
+    "slug": "nightbell",
+    "name": "Nightbell",
+    "url": "https://nightbell.app",
+    "icon": "🔔",
+    "tagline": "Uptime monitors want a monthly plan before they'll text you that prod is down. This one rings your own phone like a call, for nothing.",
+    "replaces": {
+      "name": "UptimeRobot Solo",
+      "product": "UptimeRobot",
+      "price": "$10/mo",
+      "source": "https://uptimerobot.com/pricing/"
+    },
+    "grudge": {
+      "quote": "The services I tried either wanted a subscription before they would text me, or sent something that looked exactly like a marketing email and got swiped away with one.",
+      "source": "https://nightbell.app"
+    },
+    "builder": {
+      "name": "riveerxd",
+      "handle": "riveerxd",
+      "url": "https://github.com/riveerxd"
+    },
+    "tags": [
+      "local-first",
+      "dev-tools"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "riveerxd/nightbell",
+    "spite_score": 8,
+    "added": "2026-12-06"
+  },
+  {
+    "slug": "wavo",
+    "name": "Wavo",
+    "url": "https://github.com/Kiwi-6464/wavo",
+    "icon": "🎵",
+    "tagline": "Sound apps rent your own playlists back to you by the month. Wavo keeps the TikTok sounds on your phone and sends no invoice.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Other sound apps put ads between your sounds, lock playlists behind a subscription, or send your library to their servers.",
+      "source": "https://github.com/Kiwi-6464/wavo"
+    },
+    "builder": {
+      "name": "Kiwi-6464",
+      "handle": "Kiwi-6464",
+      "url": "https://github.com/Kiwi-6464"
+    },
+    "tags": [
+      "local-first",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Kiwi-6464/wavo",
+    "spite_score": 5,
+    "added": "2026-12-06"
   }
 ]

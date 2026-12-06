@@ -1,0 +1,24 @@
+{
+  "run": "2026-12-06",
+  "swept": "hn (48h), github; reddit failed (404/429)",
+  "raw_hits": 276,
+  "triaged": 14,
+  "candidates": [],
+  "dropped": [
+    "Goose Automations: grudge is there, but a day-old dev build with no release and 'the first physical-device test is still pending'",
+    "Self Home Security: real price grudge, but started today; recorder, detection and dashboard still in progress, mostly a Scrypted setup (unsure)",
+    "FreeFall VPN: a list of shared proxy configs, not an app",
+    "Recipe-Master: 'free alternative to Recipe Keeper' with no subscriptions as a feature line, no grudge (gate 1)",
+    "code-scanner: saves AI tokens, not built against a paid tool (gate 1)",
+    "Zyvix, sabi-app, dslr-webcam, lerio, give-my-space-back: 'no subscription' or 'alternative to' as a feature line, no grudge (gate 1)",
+    "Skipper: $4.99 (gate 2)",
+    "Yapped: $2.99 deep cards (gate 2)",
+    "FolioSort: Pro €29.99 / Elite €39.99 (gate 2)",
+    "Pushq: Pricing page and hosted plans (gate 2, open-core)",
+    "KiwiBasil: grudge is against MangoMint's exports, not its price (gate 1)",
+    "Catpad: paid cats (gate 2)",
+    "Mead, Polylute, SiftLater, Giraffe, Earth Now, mp3-tag-editor, Corvus, Weavon, tapesplit, PhotoBlur, SlowedLab, FileLens, Keyvo: no grudge sentence anywhere (gate 1)",
+    "OfflaneAI, recupero, Poxture, Japr, Lossless, Fliks, Everglow, pdflines, Invio, iFloat, Tmpmail, MacBlaze, Bridge, Tunefuse, Wrap: decided on an earlier day",
+    "Reddit: every subreddit returned 404 or 429, not swept"
+  ]
+}
