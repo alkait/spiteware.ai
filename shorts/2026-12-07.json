@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-07",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "Wispr Flow wants $15 a month. OpenStream types for free.",
+    "caption": "Three fresh grudges: Mac dictation without the Wispr Flow subscription, meeting transcripts without the endless free trials, and a file shredder nobody has to pay for.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "opensource", "macos"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 7th.", "say": "December seventh.", "step": "date"},
+      {"cap": "Three new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "openstream",
+     "quote": "Wispr Flow is good, but it wants a subscription and an account", "cut": true,
+     "cues": [
+      {"cap": "Wispr Flow wants $15 a month", "say": "Whisper Flow wants fifteen dollars a month", "step": "badge"},
+      {"cap": "to type what you say.", "step": "badge"},
+      {"cap": "zazai:", "say": "[matter-of-fact] Zah-zye:", "step": "quote"},
+      {"cap": "“Wispr Flow is good,", "say": "[sarcastic] Whisper Flow is good,", "step": "quote"},
+      {"cap": "but it wants a subscription and an account…”", "say": "but it wants a subscription and an account.", "step": "quote"},
+      {"cap": "So: OpenStream. Your voice stays on your Mac.", "say": "[quick] So: Open Stream. Your voice stays on your Mac.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "transummary", "score": false,
+     "gripe": "Transcription tools live on free trials.",
+     "quote": "I was tired of using free trials of transcription tools, so I built my own.",
+     "cues": [
+      {"cap": "Transcription tools live on free trials.", "step": "gripe"},
+      {"cap": "Harsh Meshram:", "say": "[matter-of-fact] Harsh Mesh-rum:", "step": "quote"},
+      {"cap": "“I was tired of using free trials", "say": "[sarcastic] I was tired of using free trials", "step": "quote"},
+      {"cap": "of transcription tools, so I built my own.”", "say": "of transcription tools, so I built my own.", "step": "quote"},
+      {"cap": "Enter Transummary. Recordings in, summaries out.", "say": "[quick] Enter Tran-summary. Recordings in, summaries out.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "file-shredder", "score": false,
+     "gripe": "The old Mac shredder went stale. And cost money.",
+     "quote": "I didn't want to pay for it.",
+     "cues": [
+      {"cap": "The old Mac shredder went stale.", "step": "gripe"},
+      {"cap": "And cost money.", "step": "gripe"},
+      {"cap": "Guillaume:", "say": "[matter-of-fact] Ghee-yome:", "step": "quote"},
+      {"cap": "“I didn't want to pay for it.”", "say": "[sarcastic] I didn't want to pay for it.", "step": "quote"},
+      {"cap": "So: File Shredder. Up to 35 passes.", "say": "[quick] So: File Shredder. Up to thirty-five passes.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

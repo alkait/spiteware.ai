@@ -10167,5 +10167,101 @@
     "repo": "Kiwi-6464/wavo",
     "spite_score": 5,
     "added": "2026-12-06"
+  },
+  {
+    "slug": "openstream",
+    "name": "OpenStream",
+    "url": "https://zazai.dev/openstream/",
+    "icon": "🎙️",
+    "tagline": "Hold a key, talk, and keep the $15 a month Wispr Flow wanted. Your voice never leaves the Mac.",
+    "replaces": {
+      "name": "Wispr Flow Pro",
+      "product": "Wispr Flow",
+      "price": "$15/mo",
+      "source": "https://wisprflow.ai/pricing"
+    },
+    "grudge": {
+      "quote": "Wispr Flow is good, but it wants a subscription and an account, and your voice goes to their servers.",
+      "source": "https://github.com/Zazai840/openstream"
+    },
+    "builder": {
+      "name": "zazai",
+      "handle": "Zazai840",
+      "url": "https://github.com/Zazai840"
+    },
+    "tags": [
+      "macos",
+      "local-first",
+      "dictation"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Zazai840/openstream",
+    "spite_score": 8,
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "file-shredder",
+    "name": "File Shredder",
+    "url": "https://www.fileshredder.io/",
+    "icon": "🗑️",
+    "tagline": "The paid Mac shredder stopped getting updates. This one overwrites your files for free, 35 passes if you're feeling petty.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "I built File Shredder because the one I used hasn't been updated in 5+ years and wouldn't work after the next macOS 28 update, plus I didn't want to pay for it.",
+      "source": "https://news.ycombinator.com/item?id=50786908"
+    },
+    "builder": {
+      "name": "Guillaume",
+      "handle": "gdemers",
+      "url": "https://news.ycombinator.com/user?id=gdemers"
+    },
+    "tags": [
+      "macos",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": false,
+    "vibe_coded": false,
+    "repo": "",
+    "spite_score": 3,
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "transummary",
+    "name": "Transummary",
+    "url": "https://github.com/HarshOsome/Transummary",
+    "icon": "📝",
+    "tagline": "Ran out of free trials? Drop the meeting recording in a folder and get the transcript and summary back, no card on file.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "I was tired of using free trials of transcription tools, so I built my own.",
+      "source": "https://github.com/HarshOsome/Transummary"
+    },
+    "builder": {
+      "name": "Harsh Meshram",
+      "handle": "HarshOsome",
+      "url": "https://github.com/HarshOsome"
+    },
+    "tags": [
+      "desktop",
+      "byo-key",
+      "productivity"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "HarshOsome/Transummary",
+    "spite_score": 5,
+    "added": "2026-12-07"
   }
 ]

@@ -1,0 +1,25 @@
+{
+  "run": "2026-12-07",
+  "swept": "hn (48h), github; reddit failed (404/429)",
+  "raw_hits": 272,
+  "triaged": 16,
+  "candidates": [],
+  "dropped": [
+    "WaveformQL: free and GPL, but the only 'pay' is the Apple Developer Program fee, no grudge against a tool (gate 1)",
+    "Skipper: $4.99 app (gate 2)",
+    "QRForever: Pro plan at $5/mo or $29/yr in its own README (gate 2)",
+    "Becomio: sold on the App Store as a one-time purchase (gate 2)",
+    "Mead: free Homebrew GUI with a comparison table, but no grudge in the builder's words (gate 1)",
+    "Openfile: free file sharing, no grudge stated (gate 1)",
+    "Self Home Security: README says 'drop the cloud camera subscription' but it's a pitch line, not why the builder built it; dropped 2026-12-06 too (unsure)",
+    "Splid (Markst00): 'Free Alternative to Splid' and an empty README, no grudge (gate 1)",
+    "Snowdrift: 'free alternative to snowfall' with no grudge sentence (gate 1)",
+    "dslr-webcam: 'no vendor utility, no subscription' is a feature line, no grudge (gate 1)",
+    "cxrefine.nvim: 'no subscription, no license' feature line, no grudge (gate 1)",
+    "Kritado: free to-do app, 'hundreds of alternatives', no grudge (gate 1)",
+    "FileForge: built to stop uploading files to converter sites, a privacy reason not a price grudge (gate 1)",
+    "Elytra, Atmos Weather, clMusic, MarkVault: 'no subscriptions' as a feature, no grudge (gate 1)",
+    "Microsoft Visio/Clipchamp/Visual Studio 'lifetime license free' repos: piracy bait, not apps",
+    "Free VPN repos (Velvet, FreeNet, NordFree, OpenAir, HypeVPN): spam repos, not apps"
+  ]
+}
