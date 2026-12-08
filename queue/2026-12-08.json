@@ -1,0 +1,21 @@
+{
+  "run": "2026-12-08",
+  "swept": "hn (48h), github; reddit not swept (every subreddit 404 or 429); inbox: email, reddit, tiktok (x behind a security check)",
+  "raw_hits": 341, "triaged": 22,
+  "candidates": [],
+  "dropped": [
+    "Venture News: real grudge ('Crunchbase ... became paywalled so I gave up'), but the site sells sponsor slots with a Founding Sponsor rate card on /advertise and pushes the builder's paid SmallDocs; a business, not a free replacement, as with Better Remote Jobs (gate 2, unsure)",
+    "Widget Remote for Roku: 'overpriced' grudge, but it is $5.99 on the App Store (gate 2)",
+    "Fikata: fed up with paying an advisor, but it has a Pricing page and paid plans after the beta (gate 2)",
+    "Isoboard: license required for commercial use, 14-day trial, seats (gate 2)",
+    "SeeEveryTing: Pro at $49 per developer per year (gate 2)",
+    "UnReposter: Premium weekly and lifetime plans (gate 2)",
+    "Bruma: pay what you want, EUR 1 minimum (gate 2)",
+    "MiniVidCut: fully free and MIT, but the builder's reason is scrubbing timelines, no price grudge (gate 1)",
+    "Lumina: 'free alternative to Lumn (a paid $9.99 app)' is a positioning line, and the README says it has never been compiled or tested on a Mac (gate 1, unsure)",
+    "openvoice, LUMORA, Textify, Cryptext x64, editing-tool, DottyPop: 'no subscription' as a feature line, no grudge (gate 1)",
+    "Postbird, PipRank, Exeunt, NativeTerm, Rootbar, Pocket Tools, Qiyi, PDFCraft, Bruma, TinyDVD, Mac-ops, Song Mashup Maker, artifact-server, git-hours-2, Messages search: no grudge in the builder's words (gate 1)",
+    "WaveformQL, Kritado, Openfile, FileForge, word-sys PDF editor: decided on an earlier day, nothing changed",
+    "Reddit: every subreddit returned 404 or 429, not swept"
+  ]
+}
