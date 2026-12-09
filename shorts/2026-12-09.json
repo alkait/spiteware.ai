@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-09",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 1,
+  "post": {
+    "title": "Spark wants $10 a month for AI. Minimail is free.",
+    "caption": "Four fresh grudges: a Gmail client without the AI upsell, a WHOOP strap that outlives its membership, a proofreader that stays on your machine, and Reels captions with no monthly bill.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "opensource", "localfirst"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 9th.", "say": "December ninth.", "step": "date"},
+      {"cap": "Four new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "minimail",
+     "quote": "I have multiple Gmail accounts and got tired of Spark upselling me AI features.",
+     "cues": [
+      {"cap": "Spark wants $10 a month", "say": "Spark wants ten dollars a month", "step": "badge"},
+      {"cap": "for its AI.", "say": "for its A I.", "step": "badge"},
+      {"cap": "Nikita Kryzhanouski:", "say": "[matter-of-fact] Nikita Kree-zhah-noo-skee:", "step": "quote"},
+      {"cap": "“I have multiple Gmail accounts", "say": "[sarcastic] I have multiple Gmail accounts", "step": "quote"},
+      {"cap": "and got tired of Spark upselling me AI features.”", "say": "and got tired of Spark upselling me A I features.", "step": "quote"},
+      {"cap": "So: Minimail. Every inbox, one window.", "say": "[quick] So: Mini-mail. Every inbox, one window.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "offbeat",
+     "quote": "Keep using your WHOOP 5.0 / MG strap after the membership ends.",
+     "cues": [
+      {"cap": "WHOOP wants $199 a year", "say": "Whoop wants a hundred and ninety-nine dollars a year", "step": "badge"},
+      {"cap": "to show you your own heartbeat.", "step": "badge"},
+      {"cap": "Kayne Lee:", "say": "[matter-of-fact] Kane Lee:", "step": "quote"},
+      {"cap": "“Keep using your WHOOP 5.0 / MG strap", "say": "[sarcastic] Keep using your Whoop five point oh, M G strap", "step": "quote"},
+      {"cap": "after the membership ends.”", "step": "quote"},
+      {"cap": "Enter Offbeat. The data stays on your Mac.", "say": "[quick] Enter Offbeat. The data stays on your Mac.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "relecture", "score": false,
+     "gripe": "Proofreaders got pricier. And nosier.",
+     "quote": "Since the popular proofreading apps are moving to the cloud, turning into keyloggers, and getting more expensive", "cut": true,
+     "cues": [
+      {"cap": "Proofreaders got pricier. And nosier.", "step": "gripe"},
+      {"cap": "Arnaud de Saint Meloir:", "say": "[matter-of-fact] Ar-no duh San Mel-wahr:", "step": "quote"},
+      {"cap": "“Since the popular proofreading apps are moving to the cloud,", "say": "[sarcastic] Since the popular proofreading apps are moving to the cloud,", "step": "quote"},
+      {"cap": "turning into keyloggers,", "step": "quote"},
+      {"cap": "and getting more expensive…”", "say": "and getting more expensive.", "step": "quote"},
+      {"cap": "So: Relecture. Grammar, on your own machine.", "say": "[quick] So: Re-lek-toor. Grammar, on your own machine.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "Plus one more", "say": "[upbeat] Plus one more,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

@@ -10263,5 +10263,132 @@
     "repo": "HarshOsome/Transummary",
     "spite_score": 5,
     "added": "2026-12-07"
+  },
+  {
+    "slug": "minimail",
+    "name": "Minimail",
+    "url": "https://github.com/riseandignite/minimail",
+    "icon": "📬",
+    "tagline": "Spark wants $10 a month for its AI. Minimail puts every Gmail account in one inbox and borrows the Claude you already have.",
+    "replaces": {
+      "name": "Spark Plus",
+      "product": "Spark",
+      "price": "$10/mo",
+      "source": "https://sparkmailapp.com/pricing"
+    },
+    "grudge": {
+      "quote": "I have multiple Gmail accounts and got tired of Spark upselling me AI features.",
+      "source": "https://news.ycombinator.com/item?id=50807502"
+    },
+    "builder": {
+      "name": "Nikita Kryzhanouski",
+      "handle": "riseandignite",
+      "url": "https://github.com/riseandignite"
+    },
+    "tags": [
+      "macos",
+      "local-first",
+      "productivity"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "riseandignite/minimail",
+    "spite_score": 8,
+    "added": "2026-12-09"
+  },
+  {
+    "slug": "relecture",
+    "name": "Relecture",
+    "url": "https://arnaud.at/relecture/",
+    "icon": "🧐",
+    "tagline": "Proofreaders got pricier and started reading over your shoulder from the cloud. This one fixes your grammar on your own machine, for nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Since the popular proofreading apps are moving to the cloud, turning into keyloggers, and getting more expensive, I decided to build my own on-device alternative.",
+      "source": "https://github.com/arnaudsm/Relecture"
+    },
+    "builder": {
+      "name": "Arnaud de Saint Meloir",
+      "handle": "arnaudsm",
+      "url": "https://github.com/arnaudsm"
+    },
+    "tags": [
+      "desktop",
+      "local-first",
+      "writing"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "arnaudsm/Relecture",
+    "spite_score": 5,
+    "added": "2026-12-09"
+  },
+  {
+    "slug": "reelkit",
+    "name": "ReelKit",
+    "url": "https://github.com/shreyanshdadheech/reelkit",
+    "icon": "🎬",
+    "tagline": "Caption apps charge monthly to put words on your Reels. ReelKit burns them in offline and bills you nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Most tools for this are paid, cloud based, or both. Captions alone commonly cost a monthly subscription.",
+      "source": "https://github.com/shreyanshdadheech/reelkit"
+    },
+    "builder": {
+      "name": "Shreyansh Dadheech",
+      "handle": "shreyanshdadheech",
+      "url": "https://github.com/shreyanshdadheech"
+    },
+    "tags": [
+      "local-first",
+      "video"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "shreyanshdadheech/reelkit",
+    "spite_score": 5,
+    "added": "2026-12-09"
+  },
+  {
+    "slug": "offbeat",
+    "name": "Offbeat",
+    "url": "https://getoffbeat.vercel.app",
+    "icon": "💓",
+    "tagline": "WHOOP wants $199 a year to show you your own heartbeat. Offbeat reads the strap over Bluetooth and keeps it all on your Mac.",
+    "replaces": {
+      "name": "WHOOP One membership",
+      "product": "WHOOP",
+      "price": "$199/yr",
+      "source": "https://trackervs.com/pricing/whoop-pricing/"
+    },
+    "grudge": {
+      "quote": "Keep using your WHOOP 5.0 / MG strap after the membership ends.",
+      "source": "https://github.com/kayne-lee/offbeat"
+    },
+    "builder": {
+      "name": "Kayne Lee",
+      "handle": "kayne-lee",
+      "url": "https://github.com/kayne-lee"
+    },
+    "tags": [
+      "macos",
+      "local-first",
+      "health"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "kayne-lee/offbeat",
+    "spite_score": 8,
+    "added": "2026-12-09"
   }
 ]

@@ -1,0 +1,23 @@
+{
+  "run": "2026-12-09",
+  "swept": "hn (48h), github; reddit failed (404/429)",
+  "raw_hits": 465,
+  "triaged": 30,
+  "candidates": [],
+  "dropped": [
+    "Venture News, Widget Remote for Roku, Fikata, Isoboard, SeeEveryTing, UnReposter, Bruma, MiniVidCut, DottyPop, Postbird, Exeunt, NativeTerm, Mac-ops, artifact-server, Qiyi, PDFCraft: decided on 2026-12-08, nothing changed",
+    "Procedia: 'monthly per-seat subscriptions' sits under a marketing 'Why Procedia Studio?' pitch, not the builder's reason (gate 1, unsure)",
+    "EdSimz Recorder: SEO FAQ and comparison table against Camtasia, no grudge in the builder's own words (gate 1)",
+    "Cloudflare R2 Vault Sync: 'without paying for a sync service' is a who-it's-for bullet, no grudge (gate 1, unsure)",
+    "OpenWhisper, Ayo, Xevli, AutoStorage, Clockrot, MyXterm, Roga, OpenPython-VSCode: 'no subscription' or 'free forever' as a feature line, no grudge (gate 1)",
+    "Slatebox: Slatebox Pro and an enterprise/ directory (gate 2)",
+    "Frostbyte: free plan with paid tiers (gate 2)",
+    "Revey: free tier with a soft paywall (gate 2)",
+    "Clipsight: one-time licence unlocks Pro (gate 2)",
+    "Utter: $3 once on the App Store (gate 2)",
+    "DuoMAXXX: unlocks Duolingo's paid features, a cheat not an app",
+    "CALLDO-PR0: remake repo with no source of the grudge beyond the title, unclear what it is (unsure)",
+    "Free-Vocabulary-Trainer: decided on an earlier day",
+    "Reddit: every subreddit returned 404 or 429, not swept"
+  ]
+}
