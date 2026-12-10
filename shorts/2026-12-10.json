@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "The V380 camera app shows ads. Wattchdog is free.",
+    "caption": "Two fresh grudges: a security camera app without the ads and the Premium nag, and a database client with no paid edition waiting at the export button.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "selfhosted", "opensource"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 10th.", "say": "December tenth.", "step": "date"},
+      {"cap": "Two new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "wattchdog",
+     "gripe": "Your camera app shows you ads.",
+     "quote": "Then I opened the official app. It showed me an ad.",
+     "cues": [
+      {"cap": "Your camera app shows you ads.", "step": "gripe"},
+      {"cap": "Amod Kumar:", "say": "[matter-of-fact] Ah-mode Koo-mar:", "step": "quote"},
+      {"cap": "“Then I opened the official app.", "say": "[sarcastic] Then I opened the official app.", "step": "quote"},
+      {"cap": "It showed me an ad.”", "step": "quote"},
+      {"cap": "So: Wattchdog. Your camera, your computer.", "say": "[quick] So: Watchdog. Your camera, your computer.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "navidog", "score": false,
+     "gripe": "Free database clients, until you need them.",
+     "quote": "The free edition of the tools available had limits that showed up exactly when you needed them", "cut": true,
+     "cues": [
+      {"cap": "Free database clients, until you need them.", "step": "gripe"},
+      {"cap": "ando-it:", "say": "[matter-of-fact] Ando-it:", "step": "quote"},
+      {"cap": "“The free edition of the tools available had limits", "say": "[sarcastic] The free edition of the tools available had limits", "step": "quote"},
+      {"cap": "that showed up exactly when you needed them…”", "say": "that showed up exactly when you needed them.", "step": "quote"},
+      {"cap": "Enter Navidog. No pro edition.", "say": "[quick] Enter Navvy-dog. No pro edition.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

@@ -10390,5 +10390,69 @@
     "repo": "kayne-lee/offbeat",
     "spite_score": 8,
     "added": "2026-12-09"
+  },
+  {
+    "slug": "wattchdog",
+    "name": "Wattchdog",
+    "url": "https://github.com/h0p316/wattchdog",
+    "icon": "📹",
+    "tagline": "The V380 app answers every reconnect with another ad and wants Premium to show you yesterday. Wattchdog runs your bulb camera from your own computer, ads not included.",
+    "replaces": {
+      "name": "V380 Pro",
+      "product": "V380 Pro",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Then I opened the official app. It showed me an ad.",
+      "source": "https://github.com/h0p316/wattchdog"
+    },
+    "builder": {
+      "name": "Amod Kumar",
+      "handle": "h0p316",
+      "url": "https://github.com/h0p316"
+    },
+    "tags": [
+      "self-hosted",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "h0p316/wattchdog",
+    "spite_score": 7,
+    "added": "2026-12-10"
+  },
+  {
+    "slug": "navidog",
+    "name": "Navidog",
+    "url": "https://navidog.pro/",
+    "icon": "🗄️",
+    "tagline": "Free database clients stay free right up to the export button. Navidog is the whole client, on a tablet or a desktop, with no pro edition waiting behind it.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "The free edition of the tools available had limits that showed up exactly when you needed them: export options, filters, structure changes.",
+      "source": "https://navidog.pro/"
+    },
+    "builder": {
+      "name": "ando-it",
+      "handle": "ando-it",
+      "url": "https://news.ycombinator.com/user?id=ando-it"
+    },
+    "tags": [
+      "desktop",
+      "privacy",
+      "dev-tools"
+    ],
+    "open_source": false,
+    "vibe_coded": false,
+    "repo": "",
+    "spite_score": 3,
+    "added": "2026-12-10"
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "run": "2026-12-10",
+  "swept": "hn (48h), github; reddit failed (404/429)",
+  "raw_hits": 497,
+  "triaged": 44,
+  "candidates": [],
+  "dropped": [
+    "Mumble: real Wispr Flow subscription line, but a day-old rebrand of Amical with no installer yet, build it yourself (unsure)",
+    "Sprint: 'Hosted assistants bill you every month' is a mission line with no tool named, repo a day old (gate 1, unsure)",
+    "EmailHelper: grudge is against its own v1 cloud bill, not a paid tool, and it calls a paid model (gate 1)",
+    "Tutki: $8 pro tier (gate 2)",
+    "GovFoto: US$7.99 per photo (gate 2)",
+    "Spin the Wheel: Plus subscription on a pricing page (gate 2)",
+    "TalkBelow: Pro at $20 a month (gate 2)",
+    "GrammarFix: US$1.99 on the Mac App Store (gate 2)",
+    "Brume: Basic and Pro plans (gate 2)",
+    "Voltius: Pro with a 14-day trial and Teams (gate 2)",
+    "Shotnamer: Pro $19.99 once or $9.99 a year (gate 2)",
+    "Ledgerdove: Pro $29 once, free capped at 150 transactions (gate 2)",
+    "Stackdues: optional Pro $3.99 (gate 2)",
+    "KleanStack: paid team features planned, no grudge (gate 2, gate 1)",
+    "WakeDeck: paid packs planned in its own README (gate 2)",
+    "Modeloop: a founder's startup Simulink alternative, no grudge (gate 1)",
+    "Dictate: alternative to Wispr Flow for privacy, not price (gate 1)",
+    "Rave: Gmail dropped fetching, a removed feature not a price (gate 1)",
+    "LibreS3Lite, gneh3: built against dead or nagging clouds, not a price (gate 1)",
+    "aru, somiva, OpenStrain, scanner-queen, pc-anywhere, MarconiX, Kudzu, Notes, Saathi, Sundown, MintUI, hark, CastBay, ProfiCalc, Cliq, Brevier, Yikes: 'no subscription' as a feature line or no grudge at all (gate 1)",
+    "SpendRoast, Lumbni: no text on the post or a readable site, no grudge found (gate 1)",
+    "Clockrot, MyXterm, Slatebox, Utter, FileForge, Roga: decided on an earlier day",
+    "Game cheat, IPTV and piracy repos: spam, not apps",
+    "Reddit: every subreddit returned 404 or 429, not swept"
+  ]
+}
