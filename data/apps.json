@@ -10454,5 +10454,67 @@
     "repo": "",
     "spite_score": 3,
     "added": "2026-12-10"
+  },
+  {
+    "slug": "crewtavo",
+    "name": "Crewtavo",
+    "url": "https://crewtavo.com/",
+    "icon": "🌱",
+    "tagline": "Jobber wants $49 a month for one user, and more as the crew grows. Crewtavo quotes, schedules and invoices for nothing, whether you're 2 people or 50.",
+    "replaces": {
+      "name": "Jobber Core",
+      "product": "Jobber",
+      "price": "$49/mo",
+      "source": "https://www.getjobber.com/pricing/"
+    },
+    "grudge": {
+      "quote": "I own a lawn care company, but quickly learned how expensive (no more per-seat pricing!) the field service software can get, so I made my own and open-sourced it (AGPL-3.0) for anyone to use or build off of.",
+      "source": "https://news.ycombinator.com/item?id=50825833"
+    },
+    "builder": {
+      "name": "jviars",
+      "handle": "jviars",
+      "url": "https://github.com/jviars"
+    },
+    "tags": [
+      "self-hosted",
+      "productivity"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "jviars/crewtavo",
+    "spite_score": 8,
+    "added": "2026-12-11"
+  },
+  {
+    "slug": "chreviq",
+    "name": "CHREVIQ",
+    "url": "https://chreviq.vercel.app",
+    "icon": "🔳",
+    "tagline": "QR sites rent you your own link and kill every printed code the day you stop paying. CHREVIQ writes the link straight into the code, so the poster outlives the subscription.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Stop paying, or let the site shut down, and every code you printed stops working.",
+      "source": "https://github.com/Levi-crown/CHREVIQ"
+    },
+    "builder": {
+      "name": "Levi Crown",
+      "handle": "Levi-crown",
+      "url": "https://github.com/Levi-crown"
+    },
+    "tags": [
+      "web",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Levi-crown/CHREVIQ",
+    "spite_score": 5,
+    "added": "2026-12-11"
   }
 ]

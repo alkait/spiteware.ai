@@ -1,0 +1,22 @@
+{
+  "run": "2026-12-11",
+  "swept": "hn (48h), github; reddit failed (404/429)",
+  "raw_hits": 439,
+  "triaged": 36,
+  "candidates": [],
+  "dropped": [
+    "Texthyper: real Instapaper grudge, but sign-up required and 'free for the first 1,000 accounts' (gate 2)",
+    "Haven: rug-pull grudge, but its own site sells hosting at $5 a month (gate 2)",
+    "Aurral: Aurral Connect is a paid add-on (open-core)",
+    "Slatebox: Slatebox Pro and paid balance (gate 2)",
+    "TableClip: $29 lifetime Pro (gate 2)",
+    "Backclip: $9 to buy (gate 2)",
+    "VHS Effect: a paid app (gate 2)",
+    "ihateaudio: grudge is against ad-stuffed free tools, and the site pushes a paid video editor (unsure, gate 2)",
+    "KrewBot: a Muse price table but no sentence on why it was built (gate 1)",
+    "Doorstep NVR: 'no Ring Protect subscription' as a feature line, no grudge (gate 1)",
+    "Faster Fixes, Detour, Git Graph Plus, AI Slope, SentiaVMS, tukems-editor, nicplayer, fretfree-tuner, SynergyTouchpadScroll, CatchTheCreep, Clipalio: no grudge in the builder's words (gate 1)",
+    "Kudzu, Saathi, hark, CastBay, Cliq, Utter, FileForge, Brume, GrammarFix, KleanStack, SpendRoast, Lumbni, Slatebox: decided on an earlier day",
+    "Reddit: subreddits returned 404 or 429, not swept"
+  ]
+}

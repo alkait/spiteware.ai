@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-11",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "Jobber wants $49 a month. Crewtavo is free.",
+    "caption": "Two fresh grudges: field service software for lawn crews with no per-seat bill, and a QR code maker whose printed codes keep working when nobody pays.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "selfhosted", "opensource"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 11th.", "say": "December eleventh.", "step": "date"},
+      {"cap": "Two new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "crewtavo",
+     "quote": "I own a lawn care company, but quickly learned how expensive (no more per-seat pricing!) the field service software can get", "cut": true,
+     "cues": [
+      {"cap": "Jobber wants $49 a month", "say": "Jobber wants forty-nine dollars a month", "step": "badge"},
+      {"cap": "for one user.", "step": "badge"},
+      {"cap": "jviars:", "say": "[matter-of-fact] J. Viars:", "step": "quote"},
+      {"cap": "“I own a lawn care company,", "say": "[sarcastic] I own a lawn care company,", "step": "quote"},
+      {"cap": "but quickly learned how expensive", "step": "quote"},
+      {"cap": "(no more per-seat pricing!)", "say": "[exasperated] no more per-seat pricing!", "step": "quote"},
+      {"cap": "the field service software can get…”", "say": "the field service software can get.", "step": "quote"},
+      {"cap": "So: Crewtavo. Any size crew.", "say": "[quick] So: Crew-tah-vo. Any size crew.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "chreviq", "score": false,
+     "gripe": "QR codes that die when you stop paying.",
+     "quote": "Stop paying, or let the site shut down, and every code you printed stops working.",
+     "cues": [
+      {"cap": "QR codes that die when you stop paying.", "step": "gripe"},
+      {"cap": "Levi Crown:", "say": "[matter-of-fact] Levi Crown:", "step": "quote"},
+      {"cap": "“Stop paying, or let the site shut down,", "say": "[sarcastic] Stop paying, or let the site shut down,", "step": "quote"},
+      {"cap": "and every code you printed stops working.”", "step": "quote"},
+      {"cap": "Enter CHREVIQ. The link lives in the code.", "say": "[quick] Enter Kreh-veek. The link lives in the code.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}
