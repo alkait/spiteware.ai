@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-12",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "Calorie apps want a subscription. Grano is free.",
+    "caption": "One fresh grudge: a calorie counter with no subscription, no account and no ads, where the diary stays on your own phone.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "opensource", "privacy"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 12th.", "say": "December twelfth.", "step": "date"},
+      {"cap": "One new grudge.", "step": "count"}]},
+    {"scene": "app", "slug": "grano", "score": false,
+     "gripe": "Calorie apps that bill you monthly.",
+     "quote": "Counting calories shouldn't cost you money, your privacy or your patience.",
+     "cues": [
+      {"cap": "Calorie apps that bill you monthly.", "step": "gripe"},
+      {"cap": "Grano's maker:", "say": "[matter-of-fact] Grah-no's maker:", "step": "quote"},
+      {"cap": "“Counting calories shouldn't cost you money,", "say": "[sarcastic] Counting calories shouldn't cost you money,", "step": "quote"},
+      {"cap": "your privacy or your patience.”", "step": "quote"},
+      {"cap": "So: Grano. Your diary stays on your phone.", "say": "[quick] So: Grah-no. Your diary stays on your phone.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

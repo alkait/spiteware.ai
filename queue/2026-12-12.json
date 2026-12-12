@@ -1,0 +1,31 @@
+{
+  "run": "2026-12-12",
+  "swept": "hn (48h), github; reddit failed (404/429)",
+  "raw_hits": 393,
+  "triaged": 23,
+  "candidates": [],
+  "dropped": [
+    "ihateaudio: turned down yesterday (site pushes a paid video editor, gate 2); grudge is against freemium caps, not a named tool",
+    "unbadge: a CSS snippet to hide Netlify's badge, and its own README says that may break Netlify's terms; not an app",
+    "FED Dictate: grudge written by an autonomous build bot that mass-produces repos, parent business unreachable",
+    "CatchTheCreep: Lifetime Pro $29 unlocks the findings (gate 2)",
+    "Faster Fixes: Pro $20/mo and Agency $99/mo from the maker; motive is bad QA feedback (gates 1 and 2)",
+    "Krewbot: motive is privacy; 'KrewBot for Business' talk-to-us (gates 1 and 2)",
+    "Aurral: Aurral Connect is a paid add-on (open-core)",
+    "Haven: its own site sells hosting at $5 a month (gate 2)",
+    "TableClip: $9 lifetime Pro unlocks rows and Notion sync (gate 2)",
+    "VHS Effect: a paid app (gate 2)",
+    "CommunityDesk: free, but only an audience line, no reason in the builder's words (gate 1)",
+    "AI Slope: motive is plan limits, not a price (gate 1)",
+    "Detour: built out of team need, no price grudge (gate 1)",
+    "FileFerret: no motive anywhere; benchmarks against free Everything (gate 1)",
+    "Markdown Tools Online: no motive, AdSense on the page (gates 1 and 2)",
+    "OrbitPost: 'no subscriptions' is a feature line, not a reason (gate 1)",
+    "AdvancedMetaTrader5: 'no subscriptions' is a feature line, not a reason (gate 1)",
+    "MySoundpad: empty repo, account a day old, nothing to verify",
+    "FrameTek: description line only, Patreon plea, unclear licence (gate 1)",
+    "Lilt: feature list, no reason (gate 1)",
+    "Savepoint: audience line, no reason or named tool (gate 1)",
+    "Twinly: tagline only, no reason (gate 1)"
+  ]
+}

@@ -10516,5 +10516,37 @@
     "repo": "Levi-crown/CHREVIQ",
     "spite_score": 5,
     "added": "2026-12-11"
+  },
+  {
+    "slug": "grano",
+    "name": "Grano",
+    "url": "https://grano.website",
+    "icon": "🌾",
+    "tagline": "Calorie apps want a monthly subscription to tell you a fried egg has calories. Grano counts them from public nutrition data for nothing, and the diary never leaves your phone.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Counting calories shouldn't cost you money, your privacy or your patience.",
+      "source": "https://github.com/GranoApp/grano"
+    },
+    "builder": {
+      "name": "Grano",
+      "handle": "GranoApp",
+      "url": "https://github.com/GranoApp"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "health"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "GranoApp/grano",
+    "spite_score": 5,
+    "added": "2026-12-12"
   }
 ]
