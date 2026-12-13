@@ -1,0 +1,29 @@
+{
+  "run": "2026-12-13",
+  "swept": "hn (48h), inbox; reddit and github search rate-limited",
+  "raw_hits": 272,
+  "triaged": 19,
+  "candidates": [],
+  "dropped": [
+    "Egron: real Little Snitch grudge ('$59 can be a week's living expenses'), but an optional Pro pack sold by the maker (open-core, gate 2)",
+    "Notes+ (Apple Notes for Linux): no price grudge, and the builder says future versions might not be free (gates 1 and 2)",
+    "Offidia: 'no subscription' as a feature line, built to combine Obsidian and Notion, no price named (gate 1)",
+    "Runlight: 'Stop renting your website analytics' is a headline, rival prices only on a compare page, no builder reason (gate 1, unsure)",
+    "Whisper (remskill): $12 a month after a 7-day trial (gate 2)",
+    "Listenjar: paid Local YouTube and Cloud plans (gate 2)",
+    "CardFromAll: $5.99 per card past 5 signatures (gate 2)",
+    "Anypush: Plus pass EUR 3.99 (gate 2)",
+    "Whsp: Pro EUR 3 a month, account required (gate 2)",
+    "Denarika: Denarika Family subscription (gate 2)",
+    "Local Table and CSV Cleaner: upsells a $19 Pro extension (gate 2)",
+    "OpenDM: hosted free tier plus paid plans from the maker (open-core)",
+    "Formhint: account required for an API key, no grudge (gate 1, reject)",
+    "Snipmill: Premium listed, not on sale yet, no grudge (gates 1 and 2)",
+    "SoundBench: ads and affiliate links, reason is uploads and watermarks, not a price (gates 1 and 2)",
+    "WealthCone: showcase only, future paid release (gate 2)",
+    "Chat Awards, Qul Rayak, Allez, ImageStash, Allhands, Sumi, Wall Duel, Binny: no grudge in the builder's words (gate 1)",
+    "fixmint.cc (inbox): a 447-tool SEO site sent with a relaunch campaign tag, directory blast",
+    "CommunityDesk, FileFerret, Markdown Tools Online, Brevier: decided on an earlier day",
+    "Reddit: subreddits returned 404 or 429; GitHub search rate-limited, not swept"
+  ]
+}
