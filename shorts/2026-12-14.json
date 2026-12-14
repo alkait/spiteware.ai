@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-14",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "SignalRGB wants $5.99 a month for fan curves. AuraCool is free.",
+    "caption": "Three fresh grudges: fan curves without a subscription, dictation on Android without a monthly bill, and YouTube keyword research without paying per search.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "opensource", "windows"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 14th.", "say": "December fourteenth.", "step": "date"},
+      {"cap": "Three new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "auracool",
+     "quote": "Paid subscriptions for custom fan curves (SignalRGB Pro)",
+     "cues": [
+      {"cap": "SignalRGB wants $5.99 a month", "say": "Signal R G B wants five ninety-nine a month", "step": "badge"},
+      {"cap": "to let your fans follow a curve.", "step": "badge"},
+      {"cap": "AuraCool's maker:", "say": "[matter-of-fact] Aura Cool's maker:", "step": "quote"},
+      {"cap": "“Paid subscriptions for custom fan curves", "say": "[sarcastic] Paid subscriptions for custom fan curves", "step": "quote"},
+      {"cap": "(SignalRGB Pro)”", "say": "Signal R G B Pro.", "step": "quote"},
+      {"cap": "So: AuraCool. Fans and RGB.", "say": "[quick] So: Aura Cool. Fans and R G B.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "fxckflow",
+     "quote": "Tired of paying monthly subscriptions just to dictate text with your voice?",
+     "cues": [
+      {"cap": "Wispr Flow wants $15 a month", "say": "Whisper Flow wants fifteen dollars a month", "step": "badge"},
+      {"cap": "to type what you say.", "step": "badge"},
+      {"cap": "Akshat Kumar Singh:", "say": "[matter-of-fact] Ahk-shut Koo-mar Sing:", "step": "quote"},
+      {"cap": "“Tired of paying monthly subscriptions", "say": "[sarcastic] Tired of paying monthly subscriptions", "step": "quote"},
+      {"cap": "just to dictate text with your voice?”", "step": "quote"},
+      {"cap": "So: FxckFlow. On Android.", "say": "[quick] So: F X C K Flow. On Android.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "free-vidiq", "cut": true,
+     "quote": "Other \"free VidIQ alternatives\" quietly depend on paid third-party APIs",
+     "cues": [
+      {"cap": "vidIQ wants $19 a month.", "say": "Vid I Q wants nineteen dollars a month.", "step": "badge"},
+      {"cap": "Abuhena Rony:", "say": "[matter-of-fact] Abu-hay-na Rony:", "step": "quote"},
+      {"cap": "“Other \"free VidIQ alternatives\"", "say": "[sarcastic] Other free Vid I Q alternatives", "step": "quote"},
+      {"cap": "quietly depend on paid third-party APIs”", "say": "quietly depend on paid third-party A P I's", "step": "quote"},
+      {"cap": "So: Free-VidIQ.", "say": "[quick] So: Free Vid I Q.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

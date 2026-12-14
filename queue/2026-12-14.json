@@ -1,0 +1,19 @@
+{
+  "run": "2026-12-14",
+  "swept": "hn (48h), github; reddit failed (404/429)",
+  "raw_hits": 309,
+  "triaged": 15,
+  "candidates": [],
+  "dropped": [
+    "Forkrail: real Vercel bill grudge, but the maker sells Forkrail Cloud paid plans (open-core)",
+    "RustyPad: price comparison table only; the stated reason is Sidecar's missing portrait mode (gate 1)",
+    "Petal Learn: 'no subscription for the good stuff' is a repo description, not a stated reason, and the app has no build to open (gate 1)",
+    "Gild: Screen Studio alternative with no price grudge, source-available licence (gate 1)",
+    "Evens: built to skip logins and data collection, not a price (gate 1)",
+    "Open Noice Canceling, VoxDeck, LapDesk, Utility404, mcrender, scandisk, netscout, Desktop-ULTRA: 'free' / 'no subscription' / 'free alternative to X' as a feature line, no stated reason (gate 1)",
+    "MermaidStudio: one-time Pro purchase (gate 2)",
+    "Shumok: no price in the builder's reason (gate 1)",
+    "Egron, Notes+, Offidia, Listenjar, Whisper (remskill), Binny, Formhint, Runlight, Wall Duel, Sumi, Local Table and CSV Cleaner, WealthCone, Anypush, Brevier: decided on an earlier day",
+    "Reddit: subreddits returned 404 or 429, not swept"
+  ]
+}

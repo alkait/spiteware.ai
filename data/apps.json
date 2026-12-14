@@ -10548,5 +10548,98 @@
     "repo": "GranoApp/grano",
     "spite_score": 5,
     "added": "2026-12-12"
+  },
+  {
+    "slug": "fxckflow",
+    "name": "FxckFlow",
+    "url": "https://github.com/zackruce/fxckflow",
+    "icon": "🎙️",
+    "tagline": "Wispr Flow charges $15 a month to type what you say. FxckFlow does it on Android for nothing, offline or on a free Gemini key.",
+    "replaces": {
+      "name": "Wispr Flow Pro",
+      "product": "Wispr Flow",
+      "price": "$15/mo",
+      "source": "https://wisprflow.ai/pricing"
+    },
+    "grudge": {
+      "quote": "Tired of paying monthly subscriptions just to dictate text with your voice?",
+      "source": "https://github.com/zackruce/fxckflow"
+    },
+    "builder": {
+      "name": "Akshat Kumar Singh",
+      "handle": "zackruce",
+      "url": "https://github.com/zackruce"
+    },
+    "tags": [
+      "byo-key",
+      "local-first",
+      "dictation"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "zackruce/fxckflow",
+    "spite_score": 8,
+    "added": "2026-12-14"
+  },
+  {
+    "slug": "auracool",
+    "name": "AuraCool",
+    "url": "https://github.com/gyfiggen-source/AuraCool",
+    "icon": "🌀",
+    "tagline": "SignalRGB wants $5.99 a month before your fans can follow a curve. AuraCool runs the fans and the rainbow on Windows for free.",
+    "replaces": {
+      "name": "SignalRGB Pro",
+      "product": "SignalRGB",
+      "price": "$5.99/mo",
+      "source": "https://signalrgb.com/pro/"
+    },
+    "grudge": {
+      "quote": "Paid subscriptions for custom fan curves (SignalRGB Pro)",
+      "source": "https://github.com/gyfiggen-source/AuraCool"
+    },
+    "builder": {
+      "name": "gyfiggen-source",
+      "handle": "gyfiggen-source",
+      "url": "https://github.com/gyfiggen-source"
+    },
+    "tags": [
+      "windows",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "gyfiggen-source/AuraCool",
+    "spite_score": 8,
+    "added": "2026-12-14"
+  },
+  {
+    "slug": "free-vidiq",
+    "name": "Free-VidIQ",
+    "url": "https://github.com/EngrAbuhena/free-vidiq",
+    "icon": "📈",
+    "tagline": "vidIQ starts at $19 a month, and the 'free' clones bill you per search. This one does YouTube keyword research for exactly nothing.",
+    "replaces": {
+      "name": "vidIQ Boost",
+      "product": "vidIQ",
+      "price": "$19/mo",
+      "source": "https://vidiq.com/pricing/"
+    },
+    "grudge": {
+      "quote": "Other \"free VidIQ alternatives\" quietly depend on paid third-party APIs (for example MuAPI) that charge per query.",
+      "source": "https://github.com/EngrAbuhena/free-vidiq"
+    },
+    "builder": {
+      "name": "Abuhena Rony",
+      "handle": "EngrAbuhena",
+      "url": "https://github.com/EngrAbuhena"
+    },
+    "tags": [
+      "marketing"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "EngrAbuhena/free-vidiq",
+    "spite_score": 8,
+    "added": "2026-12-14"
   }
 ]
