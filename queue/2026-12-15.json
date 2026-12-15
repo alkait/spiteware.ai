@@ -1,0 +1,20 @@
+{
+  "run": "2026-12-15",
+  "swept": "hn (48h), github; reddit failed (404/429)",
+  "raw_hits": 371,
+  "triaged": 21,
+  "candidates": [],
+  "dropped": [
+    "Actually Free Health Data: no public build; installing it needs a paid Apple developer account (gate 2)",
+    "SwatCast: AI features are a $19 one-time payment after a 30-day trial (gate 2)",
+    "Transcript Lib: one-day trial, then a one-time purchase (gate 2)",
+    "PostMine: hosted app has its own pricing page, open-core (automatic reject)",
+    "Gripto: built against ads and bloat, not a price (gate 1)",
+    "OpenWall Calendar, PitchSeal, Afterbeat, Free TV, Solitaire (jonmusick-tech), steadier, NOOP: 'no subscription' / 'alternative to X' is a feature line, never a stated reason for building (gate 1)",
+    "Transcribber: reuses a paid Claude/Codex login, no grudge against a price (gate 1)",
+    "ChalkPair, PlexCast, Supermessage, Ginnel, Arklet, Army of Tools, BassLab, Elliue, Unfollower checker: no price grudge in post or README (gate 1)",
+    "Cutout, Earshot, VoiceType, Shumok: already dropped on an earlier run",
+    "Lila AI: pay-as-you-go (gate 2)",
+    "Oneclicklaunch (inbox submission): directory blast with utm_campaign=launch, spam"
+  ]
+}

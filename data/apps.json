@@ -10641,5 +10641,69 @@
     "repo": "EngrAbuhena/free-vidiq",
     "spite_score": 8,
     "added": "2026-12-14"
+  },
+  {
+    "slug": "gegen",
+    "name": "Gegen",
+    "url": "https://github.com/fattymango/gegen",
+    "icon": "⚽",
+    "tagline": "Veo bills by the month to turn your own match video into a heatmap. Gegen does the heatmaps, passes and shots on your own PC for nothing.",
+    "replaces": {
+      "name": "Veo Analytics 2",
+      "product": "Veo",
+      "price": "",
+      "source": "https://www.veo.com/pricing"
+    },
+    "grudge": {
+      "quote": "Lots of amateur teams film with a Veo now, but the stats (heatmaps, passes, tracking) cost an extra 57 euros a month.",
+      "source": "https://news.ycombinator.com/item?id=50888578"
+    },
+    "builder": {
+      "name": "fattymango",
+      "handle": "fattymango",
+      "url": "https://github.com/fattymango"
+    },
+    "tags": [
+      "desktop",
+      "local-first",
+      "video"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "fattymango/gegen",
+    "spite_score": 7,
+    "added": "2026-12-15"
+  },
+  {
+    "slug": "glazecode",
+    "name": "Glazecode",
+    "url": "https://alexoftheforest.github.io/glazecode/",
+    "icon": "💻",
+    "tagline": "AI code editors moved the good parts behind Pro tiers and usage limits. Glazecode brings your own model and charges you nothing at all.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Then, bit by bit, corporate greed took it away: the good parts moved behind subscriptions, \"Pro\" tiers and usage limits.",
+      "source": "https://github.com/AlexOfTheForest/glazecode"
+    },
+    "builder": {
+      "name": "AlexOfTheForest",
+      "handle": "AlexOfTheForest",
+      "url": "https://github.com/AlexOfTheForest"
+    },
+    "tags": [
+      "desktop",
+      "byo-key",
+      "dev-tools"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "AlexOfTheForest/glazecode",
+    "spite_score": 5,
+    "added": "2026-12-15"
   }
 ]

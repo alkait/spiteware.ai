@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-15",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "Veo charges monthly for stats on your own match video. Gegen is free.",
+    "caption": "Two fresh grudges: football match stats without a monthly add-on, and an AI code editor without Pro tiers or usage limits.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "football", "opensource"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 15th.", "say": "December fifteenth.", "step": "date"},
+      {"cap": "Two new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "gegen",
+     "gripe": "Veo charges extra every month for the stats.",
+     "quote": "Lots of amateur teams film with a Veo now, but the stats (heatmaps, passes, tracking) cost an extra 57 euros a month.",
+     "cues": [
+      {"cap": "You filmed the match yourself.", "step": "gripe"},
+      {"cap": "The stats cost extra. Monthly.", "step": "gripe"},
+      {"cap": "Gegen's maker:", "say": "[matter-of-fact] Gay-gen's maker:", "step": "quote"},
+      {"cap": "“Lots of amateur teams film with a Veo now,", "say": "[sarcastic] Lots of amateur teams film with a Vay-oh now,", "step": "quote"},
+      {"cap": "but the stats (heatmaps, passes, tracking)", "say": "but the stats, heatmaps, passes, tracking,", "step": "quote"},
+      {"cap": "cost an extra 57 euros a month.”", "say": "cost an extra fifty-seven euros a month.", "step": "quote"},
+      {"cap": "So: Gegen. On your own PC.", "say": "[quick] So: Gay-gen. On your own P C.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "glazecode", "score": false,
+     "gripe": "AI code editors moved the good parts behind Pro tiers.",
+     "quote": "Then, bit by bit, corporate greed took it away: the good parts moved behind subscriptions, \"Pro\" tiers and usage limits.",
+     "cues": [
+      {"cap": "AI code editors used to be good.", "step": "gripe"},
+      {"cap": "AlexOfTheForest:", "say": "[matter-of-fact] Alex of the Forest:", "step": "quote"},
+      {"cap": "“Then, bit by bit, corporate greed took it away:", "say": "[sarcastic] Then, bit by bit, corporate greed took it away:", "step": "quote"},
+      {"cap": "the good parts moved behind subscriptions,", "step": "quote"},
+      {"cap": "\"Pro\" tiers and usage limits.”", "say": "Pro tiers and usage limits.", "step": "quote"},
+      {"cap": "So: Glazecode. Your own model.", "say": "[quick] So: Glaze Code. Your own model.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}
