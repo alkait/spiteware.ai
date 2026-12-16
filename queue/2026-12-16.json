@@ -1,0 +1,27 @@
+{
+  "run": "2026-12-16",
+  "swept": "hn (48h), github; reddit failed (404/429 on every sub)",
+  "raw_hits": 443,
+  "triaged": 20,
+  "candidates": [],
+  "dropped": [
+    "LedaChat: ledachat.com sells a hosted Pro plan at $25/mo, free tier capped at 3 automations (open-core)",
+    "Horavell: paid Horavell Pro one-time purchase unlocks more jobs and sync (open-core); no grudge from the builder",
+    "Transcribber: no price grudge; runs on a paid Claude or ChatGPT login (already dropped 2026-12-15)",
+    "PitchSeal: feature line only, no stated reason for building it (already dropped 2026-12-15)",
+    "belegbar: 'Buchhaltung ohne Abo' is a tagline, no reason given and no rival named",
+    "Solitaire (jonmusick-tech): tagline only, no grudge",
+    "nakata: nakata.app/pricing sells image packs and hosted credits",
+    "FrostCap Recorder: tagline only, company product, unsigned exe with no source",
+    "PDFKit (Suraj1812): tagline only, no grudge",
+    "dbcraft: no README, no grudge beyond naming DataGrip",
+    "2erp: empty repo, nothing to list",
+    "Epotli: no grudge, about ads and attention spans, not paying",
+    "Hubnx Video: company product, marketing comparison pages, no builder grudge",
+    "Cenno: optional Pro subscription or lifetime purchase gates features",
+    "DeskDive: lock-in pitch rather than a stated reason to build instead of paying; no verifiable victim price",
+    "OpenDive: 'inspired by OpenAI's Skydive', no grudge",
+    "Nutriterm: no grudge stated",
+    "OpenTodoFamily: no grudge in the title or post"
+  ]
+}

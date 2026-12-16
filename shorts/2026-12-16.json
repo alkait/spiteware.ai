@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-16",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "Gmail drops Send mail as. Pay for Workspace? ehlo says no.",
+    "caption": "Two fresh grudges: your own domain back in Gmail's From line without a paid Workspace, and your own Apple Health data out without a subscription.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "gmail", "opensource"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 16th.", "say": "December sixteenth.", "step": "date"},
+      {"cap": "Two new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "ehlo",
+     "gripe": "Gmail is dropping Send mail as for your own domain.",
+     "quote": "Since I only occasionally use my custom domains to send emails, I do not want to pay for the paid workspace.",
+     "cues": [
+      {"cap": "Gmail is dropping “Send mail as”.", "say": "Gmail is dropping Send mail as.", "step": "gripe"},
+      {"cap": "Your own domain? Get a workspace.", "step": "gripe"},
+      {"cap": "momentmaker:", "say": "[matter-of-fact] Moment maker:", "step": "quote"},
+      {"cap": "“Since I only occasionally use my custom domains", "say": "[sarcastic] Since I only occasionally use my custom domains", "step": "quote"},
+      {"cap": "to send emails,", "step": "quote"},
+      {"cap": "I do not want to pay", "step": "quote"},
+      {"cap": "for the paid workspace.”", "step": "quote"},
+      {"cap": "So: ehlo. Your From line, back.", "say": "[quick] So: Eh-low. Your From line, back.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "actually-free-health-data", "score": false,
+     "gripe": "Health exporters want a subscription for your own data.",
+     "quote": "Every exporter wanted a subscription to hand me back my own heart rate.",
+     "cues": [
+      {"cap": "Your heart. Your phone. Your data.", "step": "gripe"},
+      {"cap": "Getting it out? Subscribe.", "step": "gripe"},
+      {"cap": "Elijah Murray:", "say": "[matter-of-fact] Elijah Murray:", "step": "quote"},
+      {"cap": "“Every exporter wanted a subscription", "say": "[sarcastic] Every exporter wanted a subscription", "step": "quote"},
+      {"cap": "to hand me back my own heart rate.”", "say": "to hand me back my own heart rate.", "step": "quote"},
+      {"cap": "So: Actually Free Health Data.", "say": "[quick] So: Actually Free Health Data.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

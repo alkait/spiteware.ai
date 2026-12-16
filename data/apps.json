@@ -10705,5 +10705,69 @@
     "repo": "AlexOfTheForest/glazecode",
     "spite_score": 5,
     "added": "2026-12-15"
+  },
+  {
+    "slug": "ehlo",
+    "name": "ehlo",
+    "url": "https://ehlo.orchurate.com",
+    "icon": "📧",
+    "tagline": "Google is pulling Gmail's \"Send mail as\" and pointing at a paid Workspace seat. ehlo puts your own domain back in the From line for nothing.",
+    "replaces": {
+      "name": "Google Workspace",
+      "product": "Google Workspace",
+      "price": "",
+      "source": "https://workspace.google.com/pricing"
+    },
+    "grudge": {
+      "quote": "Since I only occasionally use my custom domains to send emails, I do not want to pay for the paid workspace.",
+      "source": "https://news.ycombinator.com/item?id=50903734"
+    },
+    "builder": {
+      "name": "momentmaker",
+      "handle": "momentmaker",
+      "url": "https://github.com/momentmaker"
+    },
+    "tags": [
+      "browser-extension",
+      "byo-key",
+      "productivity"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "momentmaker/ehlo",
+    "spite_score": 7,
+    "added": "2026-12-16"
+  },
+  {
+    "slug": "actually-free-health-data",
+    "name": "Actually Free Health Data",
+    "url": "https://github.com/elijahmurray/actually-free-health-data",
+    "icon": "❤️",
+    "tagline": "Every Apple Health exporter wants a monthly fee to hand back numbers your own heart made. This one hands them back for free.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Every exporter wanted a subscription to hand me back my own heart rate.",
+      "source": "https://github.com/elijahmurray/actually-free-health-data"
+    },
+    "builder": {
+      "name": "Elijah Murray",
+      "handle": "elijahmurray",
+      "url": "https://github.com/elijahmurray"
+    },
+    "tags": [
+      "ios",
+      "privacy",
+      "health"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "elijahmurray/actually-free-health-data",
+    "spite_score": 5,
+    "added": "2026-12-16"
   }
 ]
