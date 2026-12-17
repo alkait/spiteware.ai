@@ -1,0 +1,23 @@
+{
+  "run": "2026-12-17",
+  "swept": "hn (48h), github; reddit failed (404/429)",
+  "raw_hits": 456,
+  "triaged": 19,
+  "candidates": [],
+  "dropped": [
+    "NEXT HMI: separate proprietary build for regulated plants (open-core)",
+    "Kiri: Docker Desktop grudge is speed and weight, not price (gate 1)",
+    "MeetInk: 14-day trial, then $29 (gate 2)",
+    "Faux Pause: 5 free minutes a day, Pro unlock (gate 2)",
+    "Kept PDF: pricing page with Pro and Practice plans (gate 2)",
+    "coil-reader: one-time lifetime unlock (gate 2)",
+    "Relay: built against bloat, not a price (gate 1)",
+    "Ardia Browser: Arc is free, no price grudge (gate 1)",
+    "Personal DICOM Viewer, Voxloom, guflix, text-to-voice, StackBill: 'no subscription' taglines, no stated reason (gate 1)",
+    "interview-assistant, OpenClick, VoxClick: 'free alternative' in the repo description only, no grudge in the builder's words (gate 1)",
+    "LinkStudio: Insta360 Link Controller is free, no price grudge (gate 1)",
+    "BudgetBuddy: class final project, no app to use",
+    "Terno, ExifMate, Counted Time, Preflight, Kagelin, MacPeek, Tantool, overdrive: no grudge against a price (gate 1)",
+    "DeskDive, OpenDive, Horavell, Epotli, Hubnx Video, Nutriterm, OpenTodoFamily, Cenno: already dropped on an earlier run"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-17",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 1,
+  "post": {
+    "title": "GitHub bills CI by the minute. Mini Runner uses your old phone.",
+    "caption": "Four fresh grudges: CI minutes moved onto a phone from a drawer, pronunciation scoring without an Azure bill, iPad notes without a subscription, and a Mac agent without a harness fee.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "githubactions", "opensource"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 17th.", "say": "December seventeenth.", "step": "date"},
+      {"cap": "Four new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "mini-runner",
+     "quote": "Hosted CI minutes cost money, and private repos burn through free tiers fast.",
+     "cues": [
+      {"cap": "GitHub Actions bills by the minute.", "step": "badge"},
+      {"cap": "Every test. Every lint.", "step": "badge"},
+      {"cap": "dadado:", "say": "[matter-of-fact] Dah-dah-doh:", "step": "quote"},
+      {"cap": "“Hosted CI minutes cost money,", "say": "[sarcastic] Hosted C I minutes cost money,", "step": "quote"},
+      {"cap": "and private repos burn through free tiers fast.”", "say": "and private repos burn through free tiers fast.", "step": "quote"},
+      {"cap": "So: Mini Runner. CI on your old phone.", "say": "[quick] So: Mini Runner. C I on your old phone.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "pronunciada",
+     "gripe": "Azure grades your accent by the hour.",
+     "quote": "I thought it was relatively expensive and slow", "cut": true,
+     "cues": [
+      {"cap": "Azure grades your accent.", "say": "Azure grades your accent.", "step": "gripe"},
+      {"cap": "For a fee.", "step": "gripe"},
+      {"cap": "Bill Sun:", "say": "[matter-of-fact] Bill Sun:", "step": "quote"},
+      {"cap": "“I thought it was relatively expensive and slow…”", "say": "[sarcastic] I thought it was relatively expensive and slow.", "step": "quote"},
+      {"cap": "So: Pronunciada. 52 MB, offline.", "say": "[quick] So: Pro-noon-see-AH-dah. Fifty-two megabytes, offline.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "opennotes", "score": false,
+     "gripe": "iPad note apps want a subscription for your handwriting.",
+     "quote": "most iPad note apps require subscriptions, accounts, and significant bloat", "cut": true,
+     "cues": [
+      {"cap": "Your handwriting. Their subscription.", "step": "gripe"},
+      {"cap": "Mark Miller:", "say": "[matter-of-fact] Mark Miller:", "step": "quote"},
+      {"cap": "“most iPad note apps require subscriptions,", "say": "[sarcastic] most iPad note apps require subscriptions,", "step": "quote"},
+      {"cap": "accounts, and significant bloat…”", "say": "accounts, and significant bloat.", "step": "quote"},
+      {"cap": "So: OpenNotes.", "say": "[quick] So: Open Notes.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "Plus one more", "say": "[upbeat] Plus one more,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

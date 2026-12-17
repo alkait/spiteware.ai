@@ -10769,5 +10769,131 @@
     "repo": "elijahmurray/actually-free-health-data",
     "spite_score": 5,
     "added": "2026-12-16"
+  },
+  {
+    "slug": "mini-runner",
+    "name": "Mini Runner",
+    "url": "https://github.com/mission-kit/mini-runner",
+    "icon": "📱",
+    "tagline": "GitHub bills CI by the minute. Mini Runner bills it to the phone in your drawer, which has been free since you stopped using it.",
+    "replaces": {
+      "name": "GitHub Actions (Linux 2-core)",
+      "product": "GitHub Actions",
+      "price": "$0.006/min",
+      "source": "https://docs.github.com/en/billing/reference/actions-runner-pricing"
+    },
+    "grudge": {
+      "quote": "Hosted CI minutes cost money, and private repos burn through free tiers fast.",
+      "source": "https://github.com/mission-kit/mini-runner"
+    },
+    "builder": {
+      "name": "dadado",
+      "handle": "agent-kit-startup",
+      "url": "https://github.com/agent-kit-startup"
+    },
+    "tags": [
+      "self-hosted",
+      "dev-tools"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "mission-kit/mini-runner",
+    "spite_score": 10,
+    "added": "2026-12-17"
+  },
+  {
+    "slug": "pronunciada",
+    "name": "Pronunciada",
+    "url": "https://pronunciada.dev",
+    "icon": "🗣️",
+    "tagline": "Asked for an Azure key to grade pronunciation, said no, built a 52 MB model that grades it offline for free. And beat Azure at it.",
+    "replaces": {
+      "name": "Azure Pronunciation Assessment",
+      "product": "Azure Speech",
+      "price": "",
+      "source": "https://azure.microsoft.com/en-us/pricing/details/speech/"
+    },
+    "grudge": {
+      "quote": "I thought it was relatively expensive and slow, and honestly had no idea how accurate it was.",
+      "source": "https://news.ycombinator.com/item?id=50907190"
+    },
+    "builder": {
+      "name": "Bill Sun",
+      "handle": "kimitonatsu",
+      "url": "https://github.com/kimitonatsu"
+    },
+    "tags": [
+      "local-first",
+      "learning"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "moglearn/pronunciada",
+    "spite_score": 7,
+    "added": "2026-12-17"
+  },
+  {
+    "slug": "opennotes",
+    "name": "OpenNotes",
+    "url": "https://github.com/mathnotes-app/OpenNotes",
+    "icon": "✏️",
+    "tagline": "Handwritten notes and PDF markup for iPad with no subscription, no account and no upsell. Your Apple Pencil was the expensive part.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "The mission with OpenNotes is that most iPad note apps require subscriptions, accounts, and significant bloat that almost no one uses, so it seems clear there should be a free, simple, open-source version.",
+      "source": "https://news.ycombinator.com/item?id=50920818"
+    },
+    "builder": {
+      "name": "Mark Miller",
+      "handle": "markm39",
+      "url": "https://github.com/markm39"
+    },
+    "tags": [
+      "ios",
+      "local-first",
+      "productivity"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "mathnotes-app/OpenNotes",
+    "spite_score": 5,
+    "added": "2026-12-17"
+  },
+  {
+    "slug": "arden",
+    "name": "Arden",
+    "url": "https://fromarden.com",
+    "icon": "🤖",
+    "tagline": "A personal agent for your Mac that does the errands without a monthly fee for the harness. You already pay for the model.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "i also don't think an agent harness alone is something i should be paying a subscription for.",
+      "source": "https://news.ycombinator.com/item?id=50927116"
+    },
+    "builder": {
+      "name": "Tim Ganiev",
+      "handle": "esceptico",
+      "url": "https://github.com/esceptico"
+    },
+    "tags": [
+      "macos",
+      "local-first",
+      "ai"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "arden-hq/arden",
+    "spite_score": 5,
+    "added": "2026-12-17"
   }
 ]
