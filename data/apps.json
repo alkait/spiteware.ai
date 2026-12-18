@@ -10895,5 +10895,99 @@
     "repo": "arden-hq/arden",
     "spite_score": 5,
     "added": "2026-12-17"
+  },
+  {
+    "slug": "kycle",
+    "name": "Kycle",
+    "url": "https://kycle.app/",
+    "icon": "🪟",
+    "tagline": "AltTab moved window search behind a Pro key. Kycle forked the free version and threw the key away.",
+    "replaces": {
+      "name": "AltTab Pro",
+      "product": "AltTab",
+      "price": "$9.99 one-time",
+      "source": "https://alt-tab.app/pricing"
+    },
+    "grudge": {
+      "quote": "When AltTab added a paid Pro tier, Kycle forked 11.10.2 and removed the licence checks, trial, and upgrade prompts.",
+      "source": "https://github.com/amanthanvi/kycle#where-kycle-comes-from"
+    },
+    "builder": {
+      "name": "Aman Thanvi",
+      "handle": "amanthanvi",
+      "url": "https://amanthanvi.com"
+    },
+    "tags": [
+      "macos",
+      "productivity"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "amanthanvi/kycle",
+    "spite_score": 8,
+    "added": "2026-12-18"
+  },
+  {
+    "slug": "simmerly",
+    "name": "Simmerly",
+    "url": "https://github.com/rafixbo/simmerly",
+    "icon": "🍲",
+    "tagline": "Recipe apps went yearly-subscription with a cap on your cookbook. Simmerly keeps every recipe on your phone, free and offline.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "The market leader recently moved to a yearly subscription with a recipe cap on the free tier, and most new launches are cloud/AI freemium with the same caps.",
+      "source": "https://github.com/rafixbo/simmerly#why-simmerly"
+    },
+    "builder": {
+      "name": "Nohin Tafsir Rafi",
+      "handle": "rafixbo",
+      "url": ""
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "rafixbo/simmerly",
+    "spite_score": 5,
+    "added": "2026-12-18"
+  },
+  {
+    "slug": "steadyshorts",
+    "name": "steadyshorts",
+    "url": "https://github.com/nextammy/steadyshorts",
+    "icon": "🎬",
+    "tagline": "OpusClip bills by the minute and still cuts you off mid-sentence. steadyshorts makes the clips on your own machine for nothing.",
+    "replaces": {
+      "name": "OpusClip Starter",
+      "product": "OpusClip",
+      "price": "$15/mo",
+      "source": "https://www.opus.pro/pricing"
+    },
+    "grudge": {
+      "quote": "Clippers usually charge per minute of upload, so a few long podcasts can use a month's allowance, and free plans add a watermark.",
+      "source": "https://github.com/nextammy/steadyshorts#why"
+    },
+    "builder": {
+      "name": "Aman Aulakh",
+      "handle": "nextammy",
+      "url": "https://amanaulakh.lol/"
+    },
+    "tags": [
+      "local-first",
+      "video"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "nextammy/steadyshorts",
+    "spite_score": 8,
+    "added": "2026-12-18"
   }
 ]

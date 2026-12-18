@@ -1,0 +1,25 @@
+{
+  "run": "2026-12-18",
+  "swept": "hn (48h), github; reddit failed (404 on r/webdev, r/macapps, r/ClaudeAI; 429 on r/vibecoding, r/indiehackers)",
+  "raw_hits": 471,
+  "triaged": 17,
+  "candidates": [],
+  "dropped": [
+    "Gem Alarm: sells for $0.99 on the app stores, not free",
+    "Maidenhead map: the what3words grudge is a quoted tweet by someone else, not the builder's own words",
+    "Rebrab: free and open source, but no grudge in the builder's words (only a Bartender switching guide)",
+    "HireTruth: site has a pricing page with paid employer-side diagnostics",
+    "watchdog.io: charges by concurrent visitors",
+    "Arden: already listed 2026-12-17",
+    "MuseAi-Mail: grudge is about bloat first; 'subscription begging' at unnamed Microsoft Store apps too thin to call",
+    "WebUtil: 'built to replace paywalled cloud tools' is a marketing line with no victim; site runs ads",
+    "Étude (etude-chess): no grudge in the builder's words",
+    "vPresenting: 'free alternative to the camera bubble in Loom', no grudge stated",
+    "Kiri / Smol Studio: Docker Desktop replacements on speed and memory, not price",
+    "Tachyhand, Relay, Git Graph Plus, Mediarr: alternatives with no price grudge",
+    "MeetInk, Real Notes, ScreenAct, CloudDisk, Mailkin, Tap AAC, NomadsPanda, PubRescue, Fanzen, Gardlok, Recovo, Chela, Zipt, IntactQR, KeptPDF, Better Humanizer, Cryzo, Pearlin, The Next Line, Sudoer, Dockazor, Dotplane, Colour Picker, WealthQube: paid tier, trial or price on the site",
+    "Easy Clipboard Manager (Laoluuu): sells a paid edition",
+    "omarchy-noop, FreeCut911, Folio, OpenRetroPlay, freewave, TrueSize Studio, ss-download-manager: 'no subscription' claims, no grudge in the builder's words",
+    "Wisdom Table, Pokekid, Goodbuild, CaratRank, ParfumTracker: not built against a paid tool"
+  ]
+}
