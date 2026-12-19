@@ -10989,5 +10989,131 @@
     "repo": "nextammy/steadyshorts",
     "spite_score": 8,
     "added": "2026-12-18"
+  },
+  {
+    "slug": "lektor",
+    "name": "Lektor",
+    "url": "https://lektor.foldnine.dev",
+    "icon": "🔊",
+    "tagline": "Speechify wants $139 a year to read your PDFs out loud. Lektor reads them on your own machine for nothing, Wi-Fi optional.",
+    "replaces": {
+      "name": "Speechify Premium",
+      "product": "Speechify",
+      "price": "$139/yr",
+      "source": "https://speechify.com/pricing/"
+    },
+    "grudge": {
+      "quote": "But the good ones cost $139 a year, want an account, and send every document you open to their servers.",
+      "source": "https://github.com/foldnine/lektor#why"
+    },
+    "builder": {
+      "name": "FoldNine",
+      "handle": "foldnine",
+      "url": "https://foldnine.dev"
+    },
+    "tags": [
+      "desktop",
+      "local-first",
+      "learning"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "foldnine/lektor",
+    "spite_score": 8,
+    "added": "2026-12-19"
+  },
+  {
+    "slug": "psyflow",
+    "name": "Psyflow",
+    "url": "https://sai-vmax.github.io/Psyflow/",
+    "icon": "🎙️",
+    "tagline": "Wispr Flow gives you a taste, then sends the $15 bill. Psyflow skips the taste and the bill: dictation on your Mac, every feature, free.",
+    "replaces": {
+      "name": "Wispr Flow Pro",
+      "product": "Wispr Flow",
+      "price": "$15/mo",
+      "source": "https://wisprflow.ai/pricing"
+    },
+    "grudge": {
+      "quote": "Most dictation and speech-to-text apps run on a freemium model: a free tier gives you a taste, then word caps and locked features push you toward $10–15 a month or a pricey \"lifetime\" license.",
+      "source": "https://github.com/sai-vmax/Psyflow#psyflow"
+    },
+    "builder": {
+      "name": "Sai Veeravalli",
+      "handle": "sai-vmax",
+      "url": ""
+    },
+    "tags": [
+      "macos",
+      "local-first",
+      "dictation"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "sai-vmax/Psyflow",
+    "spite_score": 8,
+    "added": "2026-12-19"
+  },
+  {
+    "slug": "virast",
+    "name": "VIRAST",
+    "url": "https://github.com/Vesperloom/virast",
+    "icon": "✂️",
+    "tagline": "OpusClip charges by the month and still can't read right to left. VIRAST cuts Persian and Arabic videos into shorts on your machine, no watermark, no bill.",
+    "replaces": {
+      "name": "OpusClip Starter",
+      "product": "OpusClip",
+      "price": "$15/mo",
+      "source": "https://www.opus.pro/pricing"
+    },
+    "grudge": {
+      "quote": "Popular AI clippers charge $15–29/month and still don't support right-to-left languages at all.",
+      "source": "https://github.com/Vesperloom/virast"
+    },
+    "builder": {
+      "name": "Vesperloom",
+      "handle": "Vesperloom",
+      "url": ""
+    },
+    "tags": [
+      "local-first",
+      "video"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Vesperloom/virast",
+    "spite_score": 8,
+    "added": "2026-12-19"
+  },
+  {
+    "slug": "clackinator",
+    "name": "Clackinator",
+    "url": "https://clackinator.explosion.fun/",
+    "icon": "⌨️",
+    "tagline": "One keyboard-noise app wanted money, the free one weighed 300 MB. Clackinator clacks for free and fits in your menu bar.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "There was another keyboard noise tool, but it was paid.",
+      "source": "https://news.ycombinator.com/item?id=50946942"
+    },
+    "builder": {
+      "name": "Reuben Roy",
+      "handle": "reuben-roy",
+      "url": "https://explosion.fun"
+    },
+    "tags": [
+      "macos",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "reuben-roy/Clackinator",
+    "spite_score": 7,
+    "added": "2026-12-19"
   }
 ]

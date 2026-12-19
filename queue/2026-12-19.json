@@ -1,0 +1,16 @@
+{
+  "run": "2026-12-19",
+  "swept": "hn (48h), github; reddit failed (404 and 429 on every sub); first hn fetch timed out, second sweep succeeded",
+  "raw_hits": 452,
+  "triaged": 24,
+  "candidates": [],
+  "dropped": [
+    "AgentSplit: needs a Google or Apple sign-in before you can use it (automatic reject), despite a clean Splitwise grudge",
+    "claude-multi-desktop: 'websites charge $10 or $20' names no paid tool it replaces; unclear what the grudge is against",
+    "Teleprompter for Vlog Creators: free with ads, Premium from $0.99/mo (gate 2)",
+    "QuoteKit: sells QuoteKit Pro for $9 (gate 2)",
+    "Patzer, Luna, Curio (heycurio), Duckparq, WinkHat, Mosaic, Undertone: alternatives with no price grudge in the builder's words (gate 1)",
+    "ColdOutbox, FileVeya, networld-qr, tablet-display: 'no subscription' repo descriptions, no stated reason (gate 1); Sidecar is free anyway",
+    "Gem Alarm, Rebrab, watchdog.io, vPresenting, Tachyhand, IntactQR, Cryzo: already dropped on an earlier run"
+  ]
+}

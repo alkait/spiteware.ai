@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-19",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 1,
+  "post": {
+    "title": "Speechify wants $139 a year. Lektor reads aloud for free.",
+    "caption": "Four fresh grudges: a reader that speaks your PDFs without a yearly bill, Mac dictation with no word caps, an RTL video clipper with no watermark, and free keyboard clacks.",
+    "tags": [
+      "freesoftware",
+      "indiedev",
+      "subscriptions",
+      "opensource",
+      "macapps"
+    ]
+  },
+  "segments": [
+    {
+      "scene": "hook",
+      "cues": [
+        {
+          "cap": "Fresh spite.",
+          "step": "stamp"
+        },
+        {
+          "cap": "December 19th.",
+          "say": "December nineteenth.",
+          "step": "date"
+        },
+        {
+          "cap": "Four new grudges.",
+          "step": "count"
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "lektor",
+      "quote": "But the good ones cost $139 a year, want an account",
+      "cues": [
+        {
+          "cap": "Speechify wants $139 a year",
+          "say": "Speechify wants a hundred and thirty-nine dollars a year",
+          "step": "badge"
+        },
+        {
+          "cap": "to read your PDFs out loud.",
+          "step": "badge"
+        },
+        {
+          "cap": "FoldNine:",
+          "say": "[matter-of-fact] Fold Nine:",
+          "step": "quote"
+        },
+        {
+          "cap": "“But the good ones cost $139 a year,",
+          "say": "[sarcastic] But the good ones cost a hundred and thirty-nine dollars a year,",
+          "step": "quote"
+        },
+        {
+          "cap": "want an account…”",
+          "step": "quote",
+          "say": "want an account."
+        },
+        {
+          "cap": "So: Lektor.",
+          "say": "[quick] So: Lector.",
+          "step": "app"
+        },
+        {
+          "cap": "Free.",
+          "say": "[smug] Free.",
+          "step": "free"
+        }
+      ],
+      "cut": true
+    },
+    {
+      "scene": "app",
+      "slug": "psyflow",
+      "quote": "Most dictation and speech-to-text apps run on a freemium model: a free tier gives you a taste",
+      "cut": true,
+      "cues": [
+        {
+          "cap": "Wispr Flow Pro: $15 a month",
+          "say": "Whisper Flow Pro: fifteen dollars a month",
+          "step": "badge"
+        },
+        {
+          "cap": "to type with your mouth.",
+          "step": "badge"
+        },
+        {
+          "cap": "Sai Veeravalli:",
+          "say": "[matter-of-fact] Sigh Veera-vah-lee:",
+          "step": "quote"
+        },
+        {
+          "cap": "“Most dictation and speech-to-text apps",
+          "say": "[sarcastic] Most dictation and speech-to-text apps",
+          "step": "quote"
+        },
+        {
+          "cap": "run on a freemium model:",
+          "step": "quote"
+        },
+        {
+          "cap": "a free tier gives you a taste…”",
+          "say": "a free tier gives you a taste.",
+          "step": "quote"
+        },
+        {
+          "cap": "So: Psyflow.",
+          "say": "[quick] So: Sigh-flow.",
+          "step": "app"
+        },
+        {
+          "cap": "Free.",
+          "say": "[smug] Free.",
+          "step": "free"
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "virast",
+      "quote": "Popular AI clippers charge $15–29/month and still don't support right-to-left languages at all.",
+      "cues": [
+        {
+          "cap": "OpusClip wants $15 a month",
+          "say": "Opus Clip wants fifteen dollars a month",
+          "step": "badge"
+        },
+        {
+          "cap": "and still can't read right to left.",
+          "step": "badge"
+        },
+        {
+          "cap": "Vesperloom:",
+          "say": "[matter-of-fact] Vesper-loom:",
+          "step": "quote"
+        },
+        {
+          "cap": "“Popular AI clippers charge $15–29/month",
+          "say": "[sarcastic] Popular A I clippers charge fifteen to twenty-nine dollars a month",
+          "step": "quote"
+        },
+        {
+          "cap": "and still don't support right-to-left languages at all.”",
+          "step": "quote"
+        },
+        {
+          "cap": "So: VIRAST.",
+          "say": "[quick] So: Vee-rast.",
+          "step": "app"
+        },
+        {
+          "cap": "Free.",
+          "say": "[smug] Free.",
+          "step": "free"
+        }
+      ]
+    },
+    {
+      "scene": "outro",
+      "cues": [
+        {
+          "cap": "All free.",
+          "step": "free"
+        },
+        {
+          "cap": "All built out of pure spite.",
+          "step": "spite"
+        },
+        {
+          "cap": "Plus one more",
+          "say": "[upbeat] Plus one more,",
+          "step": "url"
+        },
+        {
+          "cap": "at spiteware.ai",
+          "say": "at spiteware dot A I.",
+          "step": "url"
+        }
+      ]
+    }
+  ]
+}
