@@ -1,0 +1,20 @@
+{
+  "run": "2026-12-20",
+  "swept": "hn (48h), github; reddit failed (404/429 on every sub)",
+  "raw_hits": 367,
+  "triaged": 24,
+  "candidates": [],
+  "dropped": [
+    "AgentSplit, Patzer, Luna, Undertone, Teleprompter for Vlog Creators: already dropped on an earlier run",
+    "ResearchBook: 'one subscription, one price' is a bullet, no sentence on why it was built instead of paying; NotebookLM is free (gate 1)",
+    "Nery: landing page has pricing and a trial (gate 2)",
+    "Terra Forms: from a company selling professional installation alongside it (gate 2)",
+    "Slashtype: $39 once (gate 2)",
+    "wilderwoods-alttext: sells credits (gate 2)",
+    "Guestroll, ClipKit, ClarkeCheckBook, Orato, PaperMind, TAEL AI, Ember, Ankur, Lazarus, linkrr: 'no subscription' or a comparison table, no grudge in the builder's words (gate 1)",
+    "airsync: 'free alternative to Airfoil', no grudge in the builder's words (gate 1)",
+    "Pairs, Inscribe, Mosaic, Kanso, Rudder, Mac Disk Guardian, Idle Tidy, BytesPDF, Ergaton, Dropem, Memory Mix, PicTempo, Squaresphere: no price grudge in the builder's words (gate 1)",
+    "GT-Offline-Maps, linkrr: no README to verify",
+    "MiniFL, wondershare-filmora-crack, katalist-ai-pricing: not apps built against a paid tool (spam, crack, or SEO page)"
+  ]
+}

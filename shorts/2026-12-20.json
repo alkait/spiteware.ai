@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-20",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 2,
+  "post": {
+    "title": "Burp Suite Pro wants $499 a year. Sluice is free.",
+    "caption": "Five fresh grudges: a security testing suite with every Pro tool unlocked, a rescue for Snapchat's free memories export, public-domain art for any screen, a self-hosted project board and an eye-gaze voice for iPad.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "opensource", "infosec"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 20th.", "say": "December twentieth.", "step": "date"},
+      {"cap": "Five new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "sluice",
+     "quote": "The goal is a tool that security professionals can use in production engagements without a $449/year subscription.",
+     "cues": [
+      {"cap": "Burp Suite Pro: $499 a year", "say": "Burp Suite Pro: four hundred and ninety-nine dollars a year", "step": "badge"},
+      {"cap": "to poke holes in websites.", "step": "badge"},
+      {"cap": "Sanket Taware:", "say": "[matter-of-fact] Sun-ket Ta-wah-ray:", "step": "quote"},
+      {"cap": "“The goal is a tool that security professionals", "say": "[sarcastic] The goal is a tool that security professionals", "step": "quote"},
+      {"cap": "can use in production engagements", "step": "quote"},
+      {"cap": "without a $449/year subscription.”", "say": "without a four hundred and forty-nine dollar a year subscription.", "step": "quote"},
+      {"cap": "So: Sluice.", "say": "[quick] So: Sluice.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "memories-rescue",
+     "gripe": "Snapchat caps free Memories at 5GB.",
+     "quote": "Snapchat gives you your data back in the most useless format possible, probably so paying feels easier.",
+     "cues": [
+      {"cap": "Snapchat caps free Memories,", "say": "Snapchat caps free Memories,", "step": "gripe"},
+      {"cap": "then charges for more.", "step": "gripe"},
+      {"cap": "aman:", "say": "[matter-of-fact] Ah-mun:", "step": "quote"},
+      {"cap": "“Snapchat gives you your data back", "say": "[sarcastic] Snapchat gives you your data back", "step": "quote"},
+      {"cap": "in the most useless format possible,", "step": "quote"},
+      {"cap": "probably so paying feels easier.”", "step": "quote"},
+      {"cap": "So: Memories Rescue.", "say": "[quick] So: Memories Rescue.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "pieria",
+     "gripe": "Art frames charge monthly for public domain paintings.",
+     "quote": "I found a lot of paywalled proprietary junk,",
+     "cut": true,
+     "cues": [
+      {"cap": "Art frames charge by the month", "step": "gripe"},
+      {"cap": "for paintings nobody owns.", "step": "gripe"},
+      {"cap": "Aiwendil:", "say": "[matter-of-fact] Eye-wen-dill:", "step": "quote"},
+      {"cap": "“I found a lot of paywalled proprietary junk…”", "say": "[sarcastic] I found a lot of paywalled proprietary junk.", "step": "quote"},
+      {"cap": "So: Pieria.", "say": "[quick] So: Pee-air-ia.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "Plus two more", "say": "[upbeat] Plus two more,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

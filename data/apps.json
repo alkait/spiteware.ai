@@ -11115,5 +11115,163 @@
     "repo": "reuben-roy/Clackinator",
     "spite_score": 7,
     "added": "2026-12-19"
+  },
+  {
+    "slug": "pieria",
+    "name": "Pieria",
+    "url": "https://github.com/pieria-art/Pieria",
+    "icon": "🖼️",
+    "tagline": "Digital art frames want a monthly fee to show paintings that went public domain a century ago. Pieria hangs 2,800 of them on any screen for nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "I found a lot of paywalled proprietary junk, often expecting a monthly fee to display what was basically public domain artwork.",
+      "source": "https://news.ycombinator.com/item?id=50966836"
+    },
+    "builder": {
+      "name": "Aiwendil",
+      "handle": "AiwendilInTheWoods",
+      "url": "https://github.com/AiwendilInTheWoods"
+    },
+    "tags": [
+      "self-hosted",
+      "images"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "pieria-art/Pieria",
+    "spite_score": 7,
+    "added": "2026-12-20"
+  },
+  {
+    "slug": "wednesday",
+    "name": "Wednesday",
+    "url": "https://github.com/InaGavazova/wednesday",
+    "icon": "📋",
+    "tagline": "The big project board raised its price every year, then billed $200 for AI agents nobody kept. Wednesday is the board you host yourself, free every day of the week.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "When I got an extra $200 charge for AI agents I'd tried once, and spent a month emailing support about it, I decided to build my own.",
+      "source": "https://github.com/InaGavazova/wednesday#why-i-built-this"
+    },
+    "builder": {
+      "name": "Ina",
+      "handle": "InaGavazova",
+      "url": "https://github.com/InaGavazova"
+    },
+    "tags": [
+      "web",
+      "self-hosted",
+      "productivity"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "InaGavazova/wednesday",
+    "spite_score": 5,
+    "added": "2026-12-20"
+  },
+  {
+    "slug": "nunmal",
+    "name": "Nunmal",
+    "url": "https://github.com/octxxiii/nunmal",
+    "icon": "👁️",
+    "tagline": "Eye-gaze talkers cost about $10,500 and some AAC apps are subscription-only. Nunmal turns the iPad's built-in eye tracking into a voice, free.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Korean communication aids run from roughly ₩550,000 to ₩6,000,000, and some AAC apps are subscription-only.",
+      "source": "https://github.com/octxxiii/nunmal"
+    },
+    "builder": {
+      "name": "MinJun Kim",
+      "handle": "octxxiii",
+      "url": "https://github.com/octxxiii"
+    },
+    "tags": [
+      "ios",
+      "privacy",
+      "health"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "octxxiii/nunmal",
+    "spite_score": 5,
+    "added": "2026-12-20"
+  },
+  {
+    "slug": "sluice",
+    "name": "Sluice",
+    "url": "https://github.com/sankettaware16/sluice",
+    "icon": "🛡️",
+    "tagline": "Burp Suite keeps its best tools behind a $499-a-year Pro licence. Sluice unlocks every one of them and charges exactly zero.",
+    "replaces": {
+      "name": "Burp Suite Professional",
+      "product": "Burp Suite",
+      "price": "$499/yr",
+      "source": "https://portswigger.net/burp/pro"
+    },
+    "grudge": {
+      "quote": "The goal is a tool that security professionals can use in production engagements without a $449/year subscription.",
+      "source": "https://github.com/sankettaware16/sluice"
+    },
+    "builder": {
+      "name": "Sanket Taware",
+      "handle": "sankettaware16",
+      "url": "https://github.com/sankettaware16"
+    },
+    "tags": [
+      "desktop",
+      "dev-tools"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "sankettaware16/sluice",
+    "spite_score": 10,
+    "added": "2026-12-20"
+  },
+  {
+    "slug": "memories-rescue",
+    "name": "Memories Rescue",
+    "url": "https://github.com/qbaman/memories-rescue",
+    "icon": "👻",
+    "tagline": "Snapchat caps free Memories at 5GB and hands back the rest as ZIP soup. Memories Rescue turns the free export into a real photo library.",
+    "replaces": {
+      "name": "Snapchat Memories storage plan",
+      "product": "Snapchat",
+      "price": "",
+      "source": "https://newsroom.snap.com/snap-memory-storage"
+    },
+    "grudge": {
+      "quote": "Snapchat gives you your data back in the most useless format possible, probably so paying feels easier.",
+      "source": "https://github.com/qbaman/memories-rescue#why-use-this"
+    },
+    "builder": {
+      "name": "aman",
+      "handle": "qbaman",
+      "url": "https://qbaman.xyz/"
+    },
+    "tags": [
+      "local-first",
+      "privacy",
+      "images"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "qbaman/memories-rescue",
+    "spite_score": 7,
+    "added": "2026-12-20"
   }
 ]
