@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-21",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "PosePal wants $8.99 a month. PoseWala is free.",
+    "caption": "Two fresh grudges: an iPhone pose guide camera with 500 poses and no paywall, and a CV builder that lets you download your own CV without paying for it.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "opensource", "iphone"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 21st.", "say": "December twenty-first.", "step": "date"},
+      {"cap": "Two new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "posewala",
+     "quote": "only ~5–10 poses free, the rest behind a $8.99/mo or $29.99/yr subscription",
+     "cut": true,
+     "cues": [
+      {"cap": "PosePal Pro: $8.99 a month", "say": "PosePal Pro: eight ninety-nine a month", "step": "badge"},
+      {"cap": "to tell you how to stand.", "step": "badge"},
+      {"cap": "Karthikeya Nerella:", "say": "[matter-of-fact] Kar-tee-kay-ya Neh-rel-la:", "step": "quote"},
+      {"cap": "“only ~5–10 poses free,", "say": "[sarcastic] only five to ten poses free,", "step": "quote"},
+      {"cap": "the rest behind a $8.99/mo", "say": "the rest behind an eight ninety-nine a month", "step": "quote"},
+      {"cap": "or $29.99/yr subscription…”", "say": "or twenty-nine ninety-nine a year subscription.", "step": "quote"},
+      {"cap": "So: PoseWala. 500 poses.", "say": "[quick] So: Pose-Wah-la. Five hundred poses.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "cvburst", "score": false,
+     "gripe": "CV builders charge you to download your own CV.",
+     "quote": "I built it because I got tired of paying to download my own CV.",
+     "cues": [
+      {"cap": "CV builders let you type for an hour,", "step": "gripe"},
+      {"cap": "then charge to download it.", "step": "gripe"},
+      {"cap": "Leart Shabani:", "say": "[matter-of-fact] Leh-art Sha-bah-nee:", "step": "quote"},
+      {"cap": "“I built it because I got tired", "say": "[sarcastic] I built it because I got tired", "step": "quote"},
+      {"cap": "of paying to download my own CV.”", "say": "of paying to download my own C V.", "step": "quote"},
+      {"cap": "So: CVBurst.", "say": "[quick] So: C V Burst.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

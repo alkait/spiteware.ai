@@ -11273,5 +11273,69 @@
     "repo": "qbaman/memories-rescue",
     "spite_score": 7,
     "added": "2026-12-20"
+  },
+  {
+    "slug": "posewala",
+    "name": "PoseWala",
+    "url": "https://github.com/karthikeya-Nerella/posewala-ios",
+    "icon": "🧍",
+    "tagline": "PosePal shows you five poses, then wants $8.99 a month for the rest. PoseWala hands over 500 and never learns your card number.",
+    "replaces": {
+      "name": "PosePal Pro",
+      "product": "PosePal",
+      "price": "$8.99/mo",
+      "source": "https://apps.apple.com/us/app/posepal-ai-photo-pose-guide/id6793224184"
+    },
+    "grudge": {
+      "quote": "It was built after a Telugu tech reel demoed PosePal (only ~5–10 poses free, the rest behind a $8.99/mo or $29.99/yr subscription) and asked vibe coders to build a free alternative.",
+      "source": "https://github.com/karthikeya-Nerella/posewala-ios#readme"
+    },
+    "builder": {
+      "name": "karthikeya-Nerella",
+      "handle": "karthikeya-Nerella",
+      "url": "https://github.com/karthikeya-Nerella"
+    },
+    "tags": [
+      "ios",
+      "privacy",
+      "images"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "karthikeya-Nerella/posewala-ios",
+    "spite_score": 8,
+    "added": "2026-12-21"
+  },
+  {
+    "slug": "cvburst",
+    "name": "CVBurst",
+    "url": "https://cvburst.com/",
+    "icon": "📄",
+    "tagline": "CV builders let you type for an hour, then charge you to download your own words. CVBurst skips the ransom note at the end.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "I built it because I got tired of paying to download my own CV.",
+      "source": "https://cvburst.com/about/"
+    },
+    "builder": {
+      "name": "Leart Shabani",
+      "handle": "leartshabani77",
+      "url": "https://news.ycombinator.com/user?id=leartshabani77"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "career"
+    ],
+    "open_source": false,
+    "vibe_coded": false,
+    "repo": "",
+    "spite_score": 3,
+    "added": "2026-12-21"
   }
 ]

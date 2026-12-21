@@ -1,0 +1,20 @@
+{
+  "run": "2026-12-21",
+  "swept": "hn (48h), github; reddit failed (404 on r/SideProject, r/opensource, r/macapps, r/ClaudeAI; 429 on r/selfhosted, r/webdev, r/vibecoding, r/indiehackers)",
+  "raw_hits": 306,
+  "triaged": 14,
+  "candidates": [],
+  "dropped": [
+    "Lilt, ResearchBook, Guestroll, BytesPDF, Memory Mix, PicTempo, Mac Disk Guardian, Idle Tidy, Rudder: already dropped on an earlier run",
+    "Shotline, File-Organizer: 'a free alternative to paid apps like X' is a comparison, no reason in the builder's words (gate 1)",
+    "SD Photo Frame, Zora Studio, keybolo, H! Apps, open-bag-coach, Open ADB Manager, Granea, OpenSaver, MailClean, Some: 'no subscription' lines or a comparison table, no grudge in the builder's words (gate 1)",
+    "RedactLocal: Pro is $9 once (gate 2)",
+    "Sky Dip: members tier and sign-in (gate 2)",
+    "Frame.io replacement: pay-by-use (gate 2)",
+    "cancel-without-pain: a markdown list feeding a commercial site, not an app",
+    "service-cloud-v1: an internal company app shipped as a code-review demo, not usable",
+    "LED-Cap: hardware, no README beyond one line",
+    "Aleph, GoCounter, unkvm, Colleaf, Perch, StepYear, medical-bill explainer: no price grudge anywhere the builder wrote (gate 1)",
+    "ai-headshot-trials-pricing, AltBase, pay-to-view-lite: SEO page, directory, or a paywall plugin"
+  ]
+}
