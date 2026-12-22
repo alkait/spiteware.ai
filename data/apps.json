@@ -11337,5 +11337,162 @@
     "repo": "",
     "spite_score": 3,
     "added": "2026-12-21"
+  },
+  {
+    "slug": "openleads",
+    "name": "OpenLeads",
+    "url": "https://github.com/Samyrrrrrr990/openleads",
+    "icon": "📇",
+    "tagline": "Apollo wants $49 a seat to hand over some emails. OpenLeads finds them from your own computer and admits which ones are a guess.",
+    "replaces": {
+      "name": "Apollo Basic",
+      "product": "Apollo",
+      "price": "$49/mo",
+      "source": "https://www.apollo.io/pricing"
+    },
+    "grudge": {
+      "quote": "Are you tired of paying $70 a month just to get some emails, and then none of the leads convert? Well, I was too.",
+      "source": "https://news.ycombinator.com/item?id=50998757"
+    },
+    "builder": {
+      "name": "Samyar Shafiee",
+      "handle": "Samyrrrrrr990",
+      "url": ""
+    },
+    "tags": [
+      "local-first",
+      "marketing"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Samyrrrrrr990/openleads",
+    "spite_score": 8,
+    "added": "2026-12-22"
+  },
+  {
+    "slug": "gciwog",
+    "name": "gciwog",
+    "url": "https://github.com/cl8dep/gciwog",
+    "icon": "🦊",
+    "tagline": "The GitHub Actions bill kept climbing, so the CI moved out. Your GitLab pipelines, your own runner, your code still on GitHub.",
+    "replaces": {
+      "name": "GitHub Actions (Linux 2-core)",
+      "product": "GitHub Actions",
+      "price": "$0.006/min",
+      "source": "https://docs.github.com/en/billing/reference/actions-runner-pricing"
+    },
+    "grudge": {
+      "quote": "My GitHub Actions bill kept climbing.",
+      "source": "https://www.araelespinosa.dev/blog/gciwog-gitlab-ci-without-gitlab"
+    },
+    "builder": {
+      "name": "Arael Espinosa",
+      "handle": "cl8dep",
+      "url": "https://www.araelespinosa.dev"
+    },
+    "tags": [
+      "self-hosted",
+      "dev-tools"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "cl8dep/gciwog",
+    "spite_score": 8,
+    "added": "2026-12-22"
+  },
+  {
+    "slug": "chef-driver",
+    "name": "Chef Driver",
+    "url": "https://github.com/abdullahbalabel/chef-driver",
+    "icon": "👨‍🍳",
+    "tagline": "Letting an AI drive your Mac is the expensive trick of the year. Chef Driver does it for free, with whatever model you already have.",
+    "replaces": {
+      "name": "Skydive",
+      "product": "Skydive",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "It is also, right now, one of the most expensive: the big companies charge a lot for it, and expensive is not the same as better.",
+      "source": "https://github.com/abdullahbalabel/chef-driver#why-this-exists"
+    },
+    "builder": {
+      "name": "abdullah Mohamed",
+      "handle": "abdullahbalabel",
+      "url": ""
+    },
+    "tags": [
+      "macos",
+      "byo-key",
+      "ai"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "abdullahbalabel/chef-driver",
+    "spite_score": 7,
+    "added": "2026-12-22"
+  },
+  {
+    "slug": "type-play",
+    "name": "Type Play",
+    "url": "https://inemesit-charlie.github.io/type-play/",
+    "icon": "🔤",
+    "tagline": "Font software costs like a font foundry. Type Play turns your SVG letters into real fonts in a browser tab, for nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "It's made for type designers who are starting out and can't pay for expensive font software.",
+      "source": "https://github.com/inemesit-charlie/type-play#readme"
+    },
+    "builder": {
+      "name": "inemesit-charlie",
+      "handle": "inemesit-charlie",
+      "url": ""
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "inemesit-charlie/type-play",
+    "spite_score": 5,
+    "added": "2026-12-22"
+  },
+  {
+    "slug": "tiniglabs",
+    "name": "TinigLabs",
+    "url": "https://github.com/mlester999/tiniglabs",
+    "icon": "🎙️",
+    "tagline": "AI voice tools charge monthly and still butcher Tagalog. TinigLabs runs on your own machine and gets the accent right for free.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Most AI voice tools either charge expensive monthly fees, pronounce Tagalog awkwardly, or read long scripts in one flat, robotic breath with piercing \"S\" sounds.",
+      "source": "https://github.com/mlester999/tiniglabs#readme"
+    },
+    "builder": {
+      "name": "marky",
+      "handle": "mlester999",
+      "url": ""
+    },
+    "tags": [
+      "local-first",
+      "ai"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "mlester999/tiniglabs",
+    "spite_score": 5,
+    "added": "2026-12-22"
   }
 ]

@@ -1,0 +1,21 @@
+{
+  "run": "2026-12-22",
+  "swept": "hn (48h), github; reddit failed (404 on r/SideProject, r/opensource, r/macapps, r/ClaudeAI; 429 on r/selfhosted, r/webdev, r/vibecoding, r/indiehackers)",
+  "raw_hits": 368,
+  "triaged": 40,
+  "candidates": [],
+  "dropped": [
+    "TalkScribe: free tier plus a $14 Pro Lifetime from the same maker (open-core, gate 2)",
+    "PDForge, HushWise, DiskIT, Greypaint, SplitFile, Macly: paid licence or trial on their own sites (gate 2)",
+    "Soundloom: builder says a one-time charge is coming (gate 2)",
+    "FosterStack Cache: 'paid tier features ... are on the way' on its own site (open-core)",
+    "Frame.io replacement (somid3): pay-by-use, a paid product (gate 2)",
+    "compunity meeting notes: pricing page on its own site (gate 2)",
+    "Planlay: sells a Pass on its own site (gate 2)",
+    "MailClean: already turned down 2026-12-21, still no grudge in the builder's words (gate 1)",
+    "iniCat, SOVRN, tikk, Spoke, Basalt, Minutes, FrameKeep, eevee, Memory.Vault, jackalope-text-motion, Phase Five Podcast Studio, TerraDraft: 'no subscription' or 'free alternative' lines only, no grudge in the builder's words (gate 1)",
+    "Navidog, Colleaf, Aleph, balgyeon PDF tools, free-online-tools.org, NewsNest, GoCounter, DuoInput, vlc-live-subs, Shoji, Local Arc: free, but no grudge about a price anywhere (gate 1)",
+    "service-cloud-v1: grudge is there ('too expensive to implement') but the repo is a code-review demo of an internal tool, not an app anyone can use",
+    "BudgetBuddy (INST-377): class project with an empty README, nothing to try"
+  ]
+}

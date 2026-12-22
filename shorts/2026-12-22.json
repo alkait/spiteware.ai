@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-22",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 2,
+  "post": {
+    "title": "Apollo wants $49 a month. OpenLeads is free.",
+    "caption": "Five fresh grudges: finding leads without Apollo's bill, running CI without the GitHub Actions meter, and an AI that drives your Mac without what Skydive costs.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "opensource", "selfhosted"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 22nd.", "say": "December twenty-second.", "step": "date"},
+      {"cap": "Five new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "openleads",
+     "quote": "Are you tired of paying $70 a month just to get some emails",
+     "cut": true,
+     "cues": [
+      {"cap": "Apollo Basic: $49 a month", "say": "Apollo Basic: forty-nine dollars a month", "step": "badge"},
+      {"cap": "to find some email addresses.", "step": "badge"},
+      {"cap": "Samyar Shafiee:", "say": "[matter-of-fact] Sam-yar Sha-fee-ee:", "step": "quote"},
+      {"cap": "“Are you tired of paying $70 a month", "say": "[sarcastic] Are you tired of paying seventy dollars a month", "step": "quote"},
+      {"cap": "just to get some emails…”", "say": "just to get some emails?", "step": "quote"},
+      {"cap": "So: OpenLeads. On your own computer.", "say": "[quick] So: Open Leads. On your own computer.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "gciwog",
+     "quote": "My GitHub Actions bill kept climbing.",
+     "cues": [
+      {"cap": "GitHub Actions: $0.006 a minute,", "say": "GitHub Actions: six tenths of a cent a minute,", "step": "badge"},
+      {"cap": "and the minutes add up.", "step": "badge"},
+      {"cap": "Arael Espinosa:", "say": "[matter-of-fact] Ah-rah-el Espinosa:", "step": "quote"},
+      {"cap": "“My GitHub Actions bill kept climbing.”", "say": "[sarcastic] My GitHub Actions bill kept climbing.", "step": "quote"},
+      {"cap": "So: gciwog. Your own runner.", "say": "[quick] So: G C I wog. Your own runner.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "chef-driver",
+     "gripe": "Skydive will drive your Mac for you. It isn't cheap.",
+     "quote": "the big companies charge a lot for it, and expensive is not the same as better.",
+     "cues": [
+      {"cap": "Skydive will drive your Mac for you.", "step": "gripe"},
+      {"cap": "abdullah Mohamed:", "say": "[matter-of-fact] Abdullah Mohamed:", "step": "quote"},
+      {"cap": "“the big companies charge a lot for it,", "say": "[sarcastic] the big companies charge a lot for it,", "step": "quote"},
+      {"cap": "and expensive is not the same as better.”", "say": "and expensive is not the same as better.", "step": "quote"},
+      {"cap": "So: Chef Driver. Any model you like.", "say": "[quick] So: Chef Driver. Any model you like.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "Plus two more", "say": "[upbeat] Plus two more,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}
