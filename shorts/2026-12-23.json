@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-23",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 1,
+  "post": {
+    "title": "Wispr Flow wants $15 a month. This keyboard is free.",
+    "caption": "Four fresh grudges: iPhone dictation without the Wispr Flow bill, cloud drives in Finder without Mountain Duck, and every side of the news without the Ground News subscription.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "opensource", "dictation"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 23rd.", "say": "December twenty-third.", "step": "date"},
+      {"cap": "Four new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "freephonewisprflow",
+     "quote": "I wanted something like Wispr Flow without paying for it, and Apple's dictation is bad.",
+     "cues": [
+      {"cap": "Wispr Flow Pro: $15 a month", "say": "Whisper Flow Pro: fifteen dollars a month", "step": "badge"},
+      {"cap": "to type what you say.", "step": "badge"},
+      {"cap": "Aniketh Malipeddi:", "say": "[matter-of-fact] Ah-nee-keth Mali-peddy:", "step": "quote"},
+      {"cap": "“I wanted something like Wispr Flow", "say": "[sarcastic] I wanted something like Whisper Flow", "step": "quote"},
+      {"cap": "without paying for it,", "step": "quote"},
+      {"cap": "and Apple's dictation is bad.”", "say": "and Apple's dictation is bad.", "step": "quote"},
+      {"cap": "So: FreePhoneWisprFlow. An iPhone keyboard.", "say": "[quick] So: Free Phone Whisper Flow. An iPhone keyboard.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "idrive",
+     "gripe": "Mountain Duck puts your cloud in Finder. For a fee.",
+     "quote": "Apps like Mountain Duck, CloudMounter or ExpanDrive are handy, but they cost a subscription",
+     "cut": true,
+     "cues": [
+      {"cap": "Mountain Duck puts your cloud in Finder.", "step": "gripe"},
+      {"cap": "truongnpx:", "say": "[matter-of-fact] Truong N P X:", "step": "quote"},
+      {"cap": "“Apps like Mountain Duck, CloudMounter", "say": "[sarcastic] Apps like Mountain Duck, Cloud Mounter", "step": "quote"},
+      {"cap": "or ExpanDrive are handy,", "say": "or Expan Drive are handy,", "step": "quote"},
+      {"cap": "but they cost a subscription…”", "say": "but they cost a subscription.", "step": "quote"},
+      {"cap": "So: iDrive. Real disks in Finder.", "say": "[quick] So: eye Drive. Real disks in Finder.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "fpc-news",
+     "quote": "didn't want it behind a subscription.",
+     "cues": [
+      {"cap": "Ground News Vantage: $8.33 a month", "say": "Ground News Vantage: eight thirty-three a month", "step": "badge"},
+      {"cap": "to see every side of a story.", "step": "badge"},
+      {"cap": "cool1n:", "say": "[matter-of-fact] Coolin:", "step": "quote"},
+      {"cap": "“didn't want it behind a subscription.”", "say": "[sarcastic] didn't want it behind a subscription.", "step": "quote"},
+      {"cap": "So: FPC News. Left, centre and right.", "say": "[quick] So: F P C News. Left, centre and right.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "Plus one more", "say": "[upbeat] Plus one more,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

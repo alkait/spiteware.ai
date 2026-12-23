@@ -1,0 +1,17 @@
+{
+  "run": "2026-12-23",
+  "swept": "hn (48h), github; reddit failed (404 on r/SideProject, r/opensource, r/macapps, r/ClaudeAI; 429 on r/selfhosted, r/webdev, r/vibecoding, r/indiehackers); inboxes: nothing new",
+  "raw_hits": 437,
+  "triaged": 28,
+  "candidates": [],
+  "dropped": [
+    "ReelForge: real grudge in the README, but it only runs from your own GitHub account's Actions, so there is nothing to try without an account",
+    "Ursa Agent: free, but the same maker sells Ursa Central on top of it (open-core)",
+    "MPPView, CutListKit, MohammadJournal apps: paid tier or one-time unlock on their own sites (gate 2)",
+    "Show Tracker Web: needs an account before you can try it, and no grudge in the post",
+    "Quillfold, crux, SafeSlot, StoreScore, Dawnstitch, MyMiniCNC SSH, local-job-bot, free-ai-video, notion-to-pdf, Plain Open Source Humanizer, Weekly-traker: 'no subscription' in the description, but no sentence from the builder about why they built it instead of paying (gate 1)",
+    "Snowy: needs a paid Claude plan to do anything, and no grudge",
+    "Semblense, DrawingPro, Briff Markdown, SoundBaton, Rorotify, deoido, Learnsubs, Slideshow Reader, Cyrano: free, but no grudge about a price anywhere (gate 1)",
+    "PDForge, HushWise, DiskIT, Greypaint, SplitFile, Macly, NewsNest, DuoInput, vlc-live-subs, Shoji, Local Arc, Navidog, balgyeon PDF tools, Overheard, Curve: turned down or listed on earlier runs, nothing changed"
+  ]
+}
