@@ -1,0 +1,17 @@
+{
+  "run": "2026-12-24",
+  "swept": "hn (48h), github; reddit failed (404 on r/SideProject, r/opensource, r/macapps, r/ClaudeAI, r/indiehackers; 429 on r/selfhosted, r/webdev, r/vibecoding); inboxes: nothing new, X not readable",
+  "raw_hits": 460,
+  "triaged": 27,
+  "candidates": [],
+  "dropped": [
+    "PastePlus: free under GPL and annoyed at paid apps, but the maker also sells a commercial licence for it (too close to a paid tier)",
+    "FrunkVoice: real grudge about Tessie, but it needs a Tesla developer account with a payment method",
+    "Nyanko Voice Changer, MiniBeach, mi-whoop, Lichee Panels, Perecix Home, Bindmark, gulo link in bio, Our Table, Acorn24, local-ai, flamou, Inkrail, Sokha: 'no subscription' in the description, but no sentence about why the builder built it instead of paying (gate 1)",
+    "LearnIt: needs an account, and no grudge",
+    "yxrybs, mffvci, fqouym, iifrvn, usyscq: spam copies of other people's repos with a trading-signals link; the original of the first, Quant Drill, is listed instead",
+    "CeDesk, Meetify, Quando, VaultNote, MintFP, Net Fourteen, Scholio, Offdays, AnimCut, WhyMove, Just Dashboard, Omacloud, Mergeclause, Memro, tomern-seo, DemoScope: a paid tier or price on their own site (gate 2)",
+    "Dardo: a free Skydive clone, but it needs a paid Claude plan",
+    "libredub, ProjectPortable, secret-santa, Free speech-to-text, Tummy, AegisCreativeSuite, Quiet Layouts: free, but no grudge about a price (gate 1)"
+  ]
+}

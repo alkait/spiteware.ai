@@ -11619,5 +11619,260 @@
     "repo": "Abhimanyuraj8252/CreatorStudio",
     "spite_score": 5,
     "added": "2026-12-23"
+  },
+  {
+    "slug": "skyglide",
+    "name": "Skyglide",
+    "url": "https://github.com/krishbuilds01/skyglide",
+    "icon": "🪂",
+    "tagline": "Talk to your computer and it clicks for you. Skydive wants a $100 plan and rations the hours. This wants a free Gemini key.",
+    "replaces": {
+      "name": "ChatGPT Pro 100",
+      "product": "Skydive",
+      "price": "$100/mo",
+      "source": "https://www.digitalapplied.com/blog/openai-skydive-mac-computer-control-plans-limits"
+    },
+    "grudge": {
+      "quote": "OpenAI's Skydive is locked behind paid plans with limited weekly hours — Skyglide gives you the same idea, hands-free voice control of your computer, completely free and open source.",
+      "source": "https://github.com/krishbuilds01/skyglide"
+    },
+    "builder": {
+      "name": "Krishna",
+      "handle": "krishbuilds01",
+      "url": "https://github.com/krishbuilds01"
+    },
+    "tags": [
+      "desktop",
+      "byo-key",
+      "ai"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "krishbuilds01/skyglide",
+    "spite_score": 8,
+    "added": "2026-12-24"
+  },
+  {
+    "slug": "quant-drill",
+    "name": "Quant Drill",
+    "url": "https://github.com/QuantBilla13/quant-drill",
+    "icon": "🧮",
+    "tagline": "Mental maths drills for aspiring quants. First problem: what is a monthly fee for arithmetic worth? Correct answer: zero.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "I got tired of websites charging a subscription for basic mental maths drills, so I vibe-coded my own",
+      "source": "https://github.com/QuantBilla13/quant-drill"
+    },
+    "builder": {
+      "name": "Apoorva Shastri",
+      "handle": "QuantBilla13",
+      "url": "https://github.com/QuantBilla13"
+    },
+    "tags": [
+      "windows",
+      "local-first",
+      "learning"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "QuantBilla13/quant-drill",
+    "spite_score": 7,
+    "added": "2026-12-24"
+  },
+  {
+    "slug": "cv-editor",
+    "name": "CV Editor",
+    "url": "https://github.com/iliangithub/resume-generator-spanish-and-english",
+    "icon": "📄",
+    "tagline": "One HTML file that edits your CV and exports PDF and Word. Cheaper than renting an AI to move a bullet point.",
+    "replaces": {
+      "name": "Claude Pro",
+      "product": "Claude",
+      "price": "$20/mo",
+      "source": "https://claude.com/pricing"
+    },
+    "grudge": {
+      "quote": "I was using Claude every time I had to change something in my CV, and I didn't want to keep paying for a subscription just for that.",
+      "source": "https://github.com/iliangithub/resume-generator-spanish-and-english/blob/main/README.en.md"
+    },
+    "builder": {
+      "name": "Ilian",
+      "handle": "iliangithub",
+      "url": "https://github.com/iliangithub"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "career"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "iliangithub/resume-generator-spanish-and-english",
+    "spite_score": 8,
+    "added": "2026-12-24"
+  },
+  {
+    "slug": "scenarist",
+    "name": "Scenarist",
+    "url": "https://fredyibbi.github.io/scenarist/",
+    "icon": "🎬",
+    "tagline": "Script, storyboard, shot list and schedule in one desktop app. The plot twist is there's no monthly bill in act three.",
+    "replaces": {
+      "name": "Final Draft Suite",
+      "product": "Final Draft",
+      "price": "$16.99/mo",
+      "source": "https://www.finaldraft.com/products/final-draft/"
+    },
+    "grudge": {
+      "quote": "a free alternative to Final Draft, for filmmakers who shouldn't have to pay to write.",
+      "source": "https://github.com/FredyIBBI/scenarist"
+    },
+    "builder": {
+      "name": "Frederik Alexandru",
+      "handle": "FredyIBBI",
+      "url": "https://github.com/FredyIBBI"
+    },
+    "tags": [
+      "desktop",
+      "local-first",
+      "writing"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "FredyIBBI/scenarist",
+    "spite_score": 10,
+    "added": "2026-12-24"
+  },
+  {
+    "slug": "ai-content-studio",
+    "name": "AI Content Studio",
+    "url": "https://github.com/naqashafzal/AI-Content-Studio",
+    "icon": "🎞️",
+    "tagline": "Scripts, voices, clips and dubbing on your own machine. Five video subscriptions walk into a repo. None walk out.",
+    "replaces": {
+      "name": "OpusClip Starter",
+      "product": "OpusClip",
+      "price": "$15/mo",
+      "source": "https://www.opus.pro/pricing"
+    },
+    "grudge": {
+      "quote": "Most AI video tools lock creators into expensive monthly subscriptions, watermarked exports, rigid templates, and black-box scripts that hallucinate facts and ignore what actually performs on your channel.",
+      "source": "https://github.com/naqashafzal/AI-Content-Studio"
+    },
+    "builder": {
+      "name": "Naqash Afzal",
+      "handle": "naqashafzal",
+      "url": "https://github.com/naqashafzal"
+    },
+    "tags": [
+      "self-hosted",
+      "byo-key",
+      "video"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "naqashafzal/AI-Content-Studio",
+    "spite_score": 8,
+    "added": "2026-12-24"
+  },
+  {
+    "slug": "fluxdesk",
+    "name": "FluxDesk",
+    "url": "https://fluxdeskk.github.io/",
+    "icon": "🖥️",
+    "tagline": "Remote desktop with a 12-digit code and no account. The paid plan is missing because nobody made one.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "there were lot of issues with existing remote desktop softwares - paid plans , lack of features , no options for virtual screens , slow and laggy",
+      "source": "https://news.ycombinator.com/item?id=51024123"
+    },
+    "builder": {
+      "name": "FluxDesk",
+      "handle": "Fluxdeskk",
+      "url": "https://github.com/Fluxdeskk"
+    },
+    "tags": [
+      "desktop",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Fluxdeskk/FluxDesk",
+    "spite_score": 5,
+    "added": "2026-12-24"
+  },
+  {
+    "slug": "shine-video-engine",
+    "name": "SHINE Video Engine",
+    "url": "https://github.com/Kenvuk/shine-video-engine",
+    "icon": "🍓",
+    "tagline": "Send JSON, get a captioned vertical video. Runs on a Raspberry Pi, which has never once billed anyone by the minute.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Built for creators and automators who'd rather run a 2-vCPU box / Raspberry Pi than pay per-minute video APIs.",
+      "source": "https://github.com/Kenvuk/shine-video-engine"
+    },
+    "builder": {
+      "name": "kenvuk",
+      "handle": "Kenvuk",
+      "url": "https://github.com/Kenvuk"
+    },
+    "tags": [
+      "self-hosted",
+      "video"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Kenvuk/shine-video-engine",
+    "spite_score": 5,
+    "added": "2026-12-24"
+  },
+  {
+    "slug": "localleaf",
+    "name": "LocalLeaf",
+    "url": "https://localleaf.online/",
+    "icon": "🍃",
+    "tagline": "PDF, resume and image tools that run in your browser. You do the work, press download, and the download just happens.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "to handle everyday PDF, image, resume, and short video tasks directly in the browser without uploading files to a server or hitting a paywall at download time.",
+      "source": "https://news.ycombinator.com/item?id=51022686"
+    },
+    "builder": {
+      "name": "doradlaharikris",
+      "handle": "doradlaharikris",
+      "url": "https://news.ycombinator.com/user?id=doradlaharikris"
+    },
+    "tags": [
+      "web",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": false,
+    "vibe_coded": false,
+    "repo": "",
+    "spite_score": 3,
+    "added": "2026-12-24"
   }
 ]

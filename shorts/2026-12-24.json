@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-24",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 5,
+  "post": {
+    "title": "Final Draft wants $16.99 a month. Scenarist is free.",
+    "caption": "Eight fresh grudges: a screenplay app without the Final Draft bill, voice control for your computer without the $100 Skydive plan, and a video studio that never asks for a subscription.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "opensource", "screenwriting"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 24th.", "say": "December twenty-fourth.", "step": "date"},
+      {"cap": "Eight new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "scenarist",
+     "quote": "for filmmakers who shouldn't have to pay to write.",
+     "cues": [
+      {"cap": "Final Draft Suite: $16.99 a month", "say": "Final Draft Suite: sixteen ninety-nine a month", "step": "badge"},
+      {"cap": "to type FADE IN.", "say": "to type: fade in.", "step": "badge"},
+      {"cap": "Frederik Alexandru:", "say": "[matter-of-fact] Frederik Alexandru:", "step": "quote"},
+      {"cap": "“for filmmakers who shouldn't have to pay to write.”", "say": "[sarcastic] for filmmakers who shouldn't have to pay to write.", "step": "quote"},
+      {"cap": "So: Scenarist. Script, storyboard, shot list.", "say": "[quick] So: Sen-a-rist. Script, storyboard, shot list.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "skyglide",
+     "quote": "OpenAI's Skydive is locked behind paid plans with limited weekly hours",
+     "cut": true,
+     "cues": [
+      {"cap": "Skydive needs a $100 a month plan", "say": "Skydive needs a hundred dollar a month plan", "step": "badge"},
+      {"cap": "to click things for you.", "step": "badge"},
+      {"cap": "Krishna:", "say": "[matter-of-fact] Krishna:", "step": "quote"},
+      {"cap": "“OpenAI's Skydive is locked behind paid plans", "say": "[sarcastic] Open A I's Skydive is locked behind paid plans", "step": "quote"},
+      {"cap": "with limited weekly hours…”", "say": "with limited weekly hours.", "step": "quote"},
+      {"cap": "So: Skyglide. Talk, and it clicks.", "say": "[quick] So: Sky-glide. Talk, and it clicks.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "ai-content-studio",
+     "quote": "Most AI video tools lock creators into expensive monthly subscriptions",
+     "cut": true,
+     "cues": [
+      {"cap": "OpusClip: $15 a month", "say": "Opus Clip: fifteen dollars a month", "step": "badge"},
+      {"cap": "to make long videos short.", "step": "badge"},
+      {"cap": "Naqash Afzal:", "say": "[matter-of-fact] Nah-kash Af-zal:", "step": "quote"},
+      {"cap": "“Most AI video tools lock creators", "say": "[sarcastic] Most A I video tools lock creators", "step": "quote"},
+      {"cap": "into expensive monthly subscriptions…”", "say": "into expensive monthly subscriptions.", "step": "quote"},
+      {"cap": "So: AI Content Studio. On your machine.", "say": "[quick] So: A I Content Studio. On your machine.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "Plus five more", "say": "[upbeat] Plus five more,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}
