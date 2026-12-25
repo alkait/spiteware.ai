@@ -11874,5 +11874,131 @@
     "repo": "",
     "spite_score": 3,
     "added": "2026-12-24"
+  },
+  {
+    "slug": "pasteplus",
+    "name": "PastePlus",
+    "url": "https://github.com/k7airos/PastePlus",
+    "icon": "📋",
+    "tagline": "Clipboard history, screenshots and an auto-zoom screen recorder in one app. Three paid apps walk into a menu bar. One free one walks out.",
+    "replaces": {
+      "name": "Screen Studio Monthly",
+      "product": "Screen Studio",
+      "price": "$29/mo",
+      "source": "https://screen.studio"
+    },
+    "grudge": {
+      "quote": "Most desktop workflows piece together 3–4 separate paid apps",
+      "source": "https://github.com/k7airos/PastePlus#why-pasteplus"
+    },
+    "builder": {
+      "name": "kairos",
+      "handle": "k7airos",
+      "url": "https://github.com/k7airos"
+    },
+    "tags": [
+      "desktop",
+      "local-first",
+      "productivity"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "k7airos/PastePlus",
+    "spite_score": 8,
+    "added": "2026-12-25"
+  },
+  {
+    "slug": "hosthive",
+    "name": "HostHive",
+    "url": "https://github.com/GINGERDOOM/hosthive",
+    "icon": "🐝",
+    "tagline": "Hosts your Minecraft or Valheim server on the PC you already own. The monthly fee has been kicked from the server.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Game server panels are either locked behind a monthly fee, buried in YAML, or assume you already know what +sv_setsteamaccount means.",
+      "source": "https://github.com/GINGERDOOM/hosthive#why-hosthive"
+    },
+    "builder": {
+      "name": "GINGERDOOM",
+      "handle": "GINGERDOOM",
+      "url": "https://github.com/GINGERDOOM"
+    },
+    "tags": [
+      "desktop",
+      "local-first",
+      "games"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "GINGERDOOM/hosthive",
+    "spite_score": 5,
+    "added": "2026-12-25"
+  },
+  {
+    "slug": "shortcaption",
+    "name": "ShortCaption",
+    "url": "https://github.com/madarauchiha72/shortcaption",
+    "icon": "💬",
+    "tagline": "Turns word timings into those bouncy captions every Short has. The subscription did not make the final cut.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "the best caption tools are locked behind subscriptions.",
+      "source": "https://github.com/madarauchiha72/shortcaption"
+    },
+    "builder": {
+      "name": "madarauchiha72",
+      "handle": "madarauchiha72",
+      "url": "https://github.com/madarauchiha72"
+    },
+    "tags": [
+      "desktop",
+      "video"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "madarauchiha72/shortcaption",
+    "spite_score": 5,
+    "added": "2026-12-25"
+  },
+  {
+    "slug": "postermaker",
+    "name": "Postermaker",
+    "url": "https://postermaker.savrum.com/",
+    "icon": "🪧",
+    "tagline": "Splits a big poster across the A4 pages your printer can manage. The print shop can keep its quote.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "the print shop was expensive, so I quickly hacked together a simple HTML page",
+      "source": "https://news.ycombinator.com/item?id=51038174"
+    },
+    "builder": {
+      "name": "alpsavrum",
+      "handle": "alpsavrum",
+      "url": "https://news.ycombinator.com/user?id=alpsavrum"
+    },
+    "tags": [
+      "web",
+      "utilities"
+    ],
+    "open_source": false,
+    "vibe_coded": false,
+    "repo": "",
+    "spite_score": 3,
+    "added": "2026-12-25"
   }
 ]

@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-25",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 1,
+  "post": {
+    "title": "Screen Studio wants $29 a month. PastePlus is free.",
+    "caption": "Four fresh grudges for Christmas: a screen recorder without the Screen Studio bill, game servers without the monthly fee, and captions that aren't locked behind a subscription.",
+    "tags": [
+      "freesoftware",
+      "indiedev",
+      "subscriptions",
+      "opensource",
+      "selfhosted"
+    ]
+  },
+  "segments": [
+    {
+      "scene": "hook",
+      "cues": [
+        {
+          "cap": "Fresh spite.",
+          "step": "stamp"
+        },
+        {
+          "cap": "December 25th.",
+          "say": "December twenty-fifth.",
+          "step": "date"
+        },
+        {
+          "cap": "Four new grudges.",
+          "step": "count"
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "pasteplus",
+      "quote": "Most desktop workflows piece together 3–4 separate paid apps",
+      "cut": true,
+      "cues": [
+        {
+          "cap": "Screen Studio: $29 a month",
+          "say": "Screen Studio: twenty-nine dollars a month",
+          "step": "badge"
+        },
+        {
+          "cap": "to record your screen.",
+          "step": "badge"
+        },
+        {
+          "cap": "kairos:",
+          "say": "[matter-of-fact] Kye-ross:",
+          "step": "quote"
+        },
+        {
+          "cap": "“Most desktop workflows piece together",
+          "say": "[sarcastic] Most desktop workflows piece together",
+          "step": "quote"
+        },
+        {
+          "cap": "3–4 separate paid apps…”",
+          "say": "three to four separate paid apps.",
+          "step": "quote"
+        },
+        {
+          "cap": "So: PastePlus. Clipboard, screenshots, recorder.",
+          "say": "[quick] So: Paste Plus. Clipboard, screenshots, recorder.",
+          "step": "app"
+        },
+        {
+          "cap": "Free.",
+          "say": "[smug] Free.",
+          "step": "free"
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "hosthive",
+      "score": false,
+      "gripe": "Your game server. Their monthly fee.",
+      "quote": "Game server panels are either locked behind a monthly fee, buried in YAML",
+      "cut": true,
+      "cues": [
+        {
+          "cap": "Your game server. Their monthly fee.",
+          "step": "gripe"
+        },
+        {
+          "cap": "GINGERDOOM:",
+          "say": "[matter-of-fact] Ginger Doom:",
+          "step": "quote"
+        },
+        {
+          "cap": "“Game server panels are either locked",
+          "say": "[sarcastic] Game server panels are either locked",
+          "step": "quote"
+        },
+        {
+          "cap": "behind a monthly fee,",
+          "step": "quote"
+        },
+        {
+          "cap": "buried in YAML…”",
+          "say": "buried in yammel.",
+          "step": "quote"
+        },
+        {
+          "cap": "So: HostHive. Hosted on your own PC.",
+          "say": "[quick] So: Host Hive. Hosted on your own P C.",
+          "step": "app"
+        },
+        {
+          "cap": "Free.",
+          "say": "[smug] Free.",
+          "step": "free"
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "shortcaption",
+      "score": false,
+      "gripe": "Bouncy captions, billed monthly.",
+      "quote": "the best caption tools are locked behind subscriptions.",
+      "cues": [
+        {
+          "cap": "Bouncy captions, billed monthly.",
+          "step": "gripe"
+        },
+        {
+          "cap": "madarauchiha72:",
+          "say": "[matter-of-fact] Madara Oo-chee-ha seventy-two:",
+          "step": "quote"
+        },
+        {
+          "cap": "“the best caption tools",
+          "say": "[sarcastic] the best caption tools",
+          "step": "quote"
+        },
+        {
+          "cap": "are locked behind subscriptions.”",
+          "say": "are locked behind subscriptions.",
+          "step": "quote"
+        },
+        {
+          "cap": "So: ShortCaption. Word by word.",
+          "say": "[quick] So: Short Caption. Word by word.",
+          "step": "app"
+        },
+        {
+          "cap": "Free.",
+          "say": "[smug] Free.",
+          "step": "free"
+        }
+      ]
+    },
+    {
+      "scene": "outro",
+      "cues": [
+        {
+          "cap": "All free.",
+          "step": "free"
+        },
+        {
+          "cap": "All built out of pure spite.",
+          "step": "spite"
+        },
+        {
+          "cap": "Plus one more",
+          "say": "[upbeat] Plus one more,",
+          "step": "url"
+        },
+        {
+          "cap": "at spiteware.ai",
+          "say": "at spiteware dot A I.",
+          "step": "url"
+        }
+      ]
+    }
+  ]
+}

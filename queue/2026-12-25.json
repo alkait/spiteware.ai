@@ -1,0 +1,30 @@
+{
+  "run": "2026-12-25",
+  "swept": "hn (48h), github; reddit failed (404/429 on all 8 subs)",
+  "raw_hits": 414,
+  "triaged": 25,
+  "candidates": [],
+  "dropped": [
+    "FrameForge: free CapCut alternative, but it only lists features and never says why it was built instead of paying",
+    "calllens: real grudge ($199/mo dump readers), but the analyzer only works on sample data so far; worth another look once it parses real dumps",
+    "Nyanko Voice: says no subscription, but gives no reason it was built; a two-day-old account shipping an exe",
+    "LibreDub: names ElevenLabs as the thing it replaces, but no grudge in the builder's words",
+    "Home Gym (home-gym-trainer): no subscription, but no stated grudge, and mostly untested on real hardware",
+    "Gulo Link in Bio: free with no paid tier, but no stated grudge",
+    "IUX Voice Studio: no subscription, but no stated grudge",
+    "KirraNVR and KirraDisk: no subscription, but no stated grudge",
+    "Arjun Assistant: no subscription, but no stated grudge",
+    "coding-editor: no subscription, but no stated grudge",
+    "Knotlog: explains why it is free, but it is a design argument, not a grudge about paying",
+    "Secret Santa (ysebie.be): the grudge is about email harvesting, not price",
+    "MacLock: built because other timers were too complex, not because of a price",
+    "Inkrail: a tribute to typewriters, no grudge",
+    "Patchinko: built because other editors did not work, not because of a price",
+    "CeDesk: open core, the same maker sells a cloud plan from $39/mo",
+    "Meetify.sh: a real Meetup grudge, but free only up to 10 members",
+    "HitTab: paid plans on its own site",
+    "Kedo: Pro plan at $9.90 a year",
+    "Freefall for Windows: community build of another project, no stated grudge",
+    "FluxDesk: already listed"
+  ]
+}
