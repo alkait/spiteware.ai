@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-26",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "post": {
+    "title": "Incogni wants $7.99 a month. unlist does it for free.",
+    "caption": "Two fresh grudges for Boxing Day: data broker removal without the Incogni bill, and a smart ring you can read without a subscription.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "privacy", "selfhosted"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 26th.", "say": "December twenty-sixth.", "step": "date"},
+      {"cap": "Two new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "unlist",
+     "quote": "Incogni, DeleteMe and Optery charge $100+/year to do this.",
+     "cues": [
+      {"cap": "Incogni: $7.99 a month", "say": "In-cog-nee: seven ninety-nine a month", "step": "badge"},
+      {"cap": "to get you off data broker lists.", "step": "badge"},
+      {"cap": "Nicholas Gerard:", "say": "[matter-of-fact] Nicholas Gerard:", "step": "quote"},
+      {"cap": "“Incogni, DeleteMe and Optery", "say": "[sarcastic] In-cog-nee, Delete Me and Op-ter-ee", "step": "quote"},
+      {"cap": "charge $100+/year to do this.”", "say": "charge a hundred plus dollars a year to do this.", "step": "quote"},
+      {"cap": "So: unlist. Runs on your own machine.", "say": "[quick] So: Un-list. Runs on your own machine.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "ring-connect",
+     "gripe": "Your ring. Your pulse. Their subscription.",
+     "quote": "I didn't want to pay for a subscription to get basic health data out of it",
+     "cues": [
+      {"cap": "Your ring. Your pulse. Their subscription.", "step": "gripe"},
+      {"cap": "marcuspee, on a Christmas present:", "say": "[matter-of-fact] Marcus Pee, on a Christmas present:", "step": "quote"},
+      {"cap": "“I didn't want to pay for a subscription", "say": "[sarcastic] I didn't want to pay for a subscription", "step": "quote"},
+      {"cap": "to get basic health data out of it”", "say": "to get basic health data out of it.", "step": "quote"},
+      {"cap": "So: Ring Connect. No account, no internet.", "say": "[quick] So: Ring Connect. No account, no internet.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "Both free.", "step": "free"},
+      {"cap": "Both built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "say": "[upbeat] More grudges daily,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}

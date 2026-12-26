@@ -1,0 +1,26 @@
+{
+  "run": "2026-12-26",
+  "swept": "hn (48h), github; reddit failed (404/429 on all 8 subs)",
+  "raw_hits": 313,
+  "triaged": 17,
+  "candidates": [],
+  "dropped": [
+    "Drafting Table (STL to SVG): real grudge about Fusion's price, but the Mac app it was built for costs $34.99",
+    "Weal: free YNAB alternative, but only says it has no subscription, never why it was built",
+    "Vchat: wanted chat without monthly fees, which is a wish rather than a grudge; an untested alpha exe",
+    "skydive-opensource: the grudge is in the description, but the repo is empty",
+    "my-hiit-trainer: doesn't want to buy something expensive, but the repo is only a README, no app yet",
+    "localfirst-lab: 'no subscription traps', but the repo is empty",
+    "Quarry: no paywalls, but no stated grudge",
+    "EnviousWispr for iPhone: no subscription, but no stated grudge and still pre-release",
+    "Vima: its AI generation is pay-per-second, and no stated grudge",
+    "zcyour: Bloomberg-style terminal, no stated grudge",
+    "KirraRescue and KirraPlay: no subscription, but no stated grudge",
+    "Switchback: no subscription, but no stated grudge",
+    "Marelle: no subscription, but no stated grudge",
+    "Selah: free forever, but no stated grudge",
+    "Kiri: built to be lightweight, not because of a price",
+    "MailIsle: no stated grudge, and its hosted version needs an account",
+    "Headbop Maker: sells watermark-free exports"
+  ]
+}

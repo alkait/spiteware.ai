@@ -12000,5 +12000,69 @@
     "repo": "",
     "spite_score": 3,
     "added": "2026-12-25"
+  },
+  {
+    "slug": "ring-connect",
+    "name": "Ring Connect",
+    "url": "https://github.com/marcuspee/ring-connect",
+    "icon": "💍",
+    "tagline": "The smart ring was a Christmas present. The subscription to read it was not. This reads it anyway, with no internet permission at all.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "I got this nice, affordable Brookstone Smart Ring for Christmas and I didn't want to pay for a subscription to get basic health data out of it",
+      "source": "https://github.com/marcuspee/ring-connect#why-this-exists"
+    },
+    "builder": {
+      "name": "marcuspee",
+      "handle": "marcuspee",
+      "url": "https://github.com/marcuspee"
+    },
+    "tags": [
+      "local-first",
+      "privacy",
+      "health"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "marcuspee/ring-connect",
+    "spite_score": 7,
+    "added": "2026-12-26"
+  },
+  {
+    "slug": "unlist",
+    "name": "unlist",
+    "url": "https://github.com/sirdich/unlist",
+    "icon": "🧹",
+    "tagline": "Data brokers sell your address. Incogni sells you the cleanup, monthly. unlist sends the legal letters from your own machine for nothing.",
+    "replaces": {
+      "name": "Incogni Standard",
+      "product": "Incogni",
+      "price": "$7.99/mo",
+      "source": "https://incogni.com/pricing"
+    },
+    "grudge": {
+      "quote": "Incogni, DeleteMe and Optery charge $100+/year to do this.",
+      "source": "https://github.com/sirdich/unlist"
+    },
+    "builder": {
+      "name": "Nicholas Gerard",
+      "handle": "sirdich",
+      "url": "https://github.com/sirdich"
+    },
+    "tags": [
+      "self-hosted",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "sirdich/unlist",
+    "spite_score": 8,
+    "added": "2026-12-26"
   }
 ]
