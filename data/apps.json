@@ -12064,5 +12064,133 @@
     "repo": "sirdich/unlist",
     "spite_score": 8,
     "added": "2026-12-26"
+  },
+  {
+    "slug": "hookecho",
+    "name": "HookEcho",
+    "url": "https://github.com/wtf155/hookecho",
+    "icon": "🌪️",
+    "tagline": "The tornado is free. The radar is public. RadarScope Pro still wants a subscription, so HookEcho shows you the storm in 3D for nothing.",
+    "replaces": {
+      "name": "RadarScope Pro Tier One",
+      "product": "RadarScope",
+      "price": "$9.99/yr",
+      "source": "https://apps.apple.com/us/app/radarscope/id288419283"
+    },
+    "grudge": {
+      "quote": "It exists because basic radar features shouldn't cost a monthly subscription.",
+      "source": "https://github.com/wtf155/hookecho"
+    },
+    "builder": {
+      "name": "wtf155",
+      "handle": "wtf155",
+      "url": "https://github.com/wtf155"
+    },
+    "tags": [
+      "desktop",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "wtf155/hookecho",
+    "spite_score": 10,
+    "added": "2026-12-27"
+  },
+  {
+    "slug": "chronicle-tracker",
+    "name": "Chronicle",
+    "url": "https://github.com/Zendin110206/chronicle-productivity-tracker",
+    "icon": "🟩",
+    "tagline": "Forest wants $5.99 a month to grow you a cartoon tree. Chronicle counts your hours, colors a square green and asks for nothing.",
+    "replaces": {
+      "name": "Forest Plus",
+      "product": "Forest",
+      "price": "$5.99/mo",
+      "source": "https://apps.apple.com/us/app/forest-focus-for-productivity/id866450515"
+    },
+    "grudge": {
+      "quote": "Too much going on, usually on the phone only, and sooner or later it's \"subscribe to get this\" and \"upgrade to unlock that\".",
+      "source": "https://github.com/Zendin110206/chronicle-productivity-tracker#why-i-built-this"
+    },
+    "builder": {
+      "name": "Muhammad Zaenal Abidin Abdurrahman",
+      "handle": "Zendin110206",
+      "url": "https://github.com/Zendin110206"
+    },
+    "tags": [
+      "web",
+      "self-hosted",
+      "productivity"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Zendin110206/chronicle-productivity-tracker",
+    "spite_score": 8,
+    "added": "2026-12-27"
+  },
+  {
+    "slug": "novamind",
+    "name": "NovaMind",
+    "url": "https://github.com/GINGERDOOM/NovaMind",
+    "icon": "🧠",
+    "tagline": "An AI assistant that lives on your own machine and reads your documents there. The monthly privilege fee has been revoked.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Most assistants send your documents to someone else's server and charge monthly for the privilege.",
+      "source": "https://github.com/GINGERDOOM/NovaMind#why-this-exists"
+    },
+    "builder": {
+      "name": "GINGERDOOM",
+      "handle": "GINGERDOOM",
+      "url": "https://github.com/GINGERDOOM"
+    },
+    "tags": [
+      "desktop",
+      "local-first",
+      "ai"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "GINGERDOOM/NovaMind",
+    "spite_score": 5,
+    "added": "2026-12-27"
+  },
+  {
+    "slug": "rupeeradar",
+    "name": "RupeeRadar",
+    "url": "https://github.com/CrazymeQ/RupeeRadar",
+    "icon": "💸",
+    "tagline": "Tracking your spending shouldn't be one of your expenses. RupeeRadar reads the bank texts you already get and never touches the internet.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Every expense tracker on the Play Store either (a) requires manual entry for every transaction, (b) syncs your financial data to a cloud service, or (c) is locked behind a subscription.",
+      "source": "https://github.com/CrazymeQ/RupeeRadar#why-this-exists"
+    },
+    "builder": {
+      "name": "CrazymeQ",
+      "handle": "CrazymeQ",
+      "url": "https://github.com/CrazymeQ"
+    },
+    "tags": [
+      "local-first",
+      "privacy",
+      "finance"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "CrazymeQ/RupeeRadar",
+    "spite_score": 5,
+    "added": "2026-12-27"
   }
 ]

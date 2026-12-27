@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-27",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 1,
+  "post": {
+    "title": "RadarScope Pro bills you for the weather. HookEcho is free.",
+    "caption": "Four fresh grudges: storm radar without the RadarScope Pro bill, a focus timer without Forest Plus, an AI assistant that stays home, and an expense tracker that isn't one.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "weather", "opensource"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 27th.", "say": "December twenty-seventh.", "step": "date"},
+      {"cap": "Four new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "hookecho",
+     "quote": "basic radar features shouldn't cost a monthly subscription.",
+     "cues": [
+      {"cap": "RadarScope Pro: $9.99 a year", "say": "Radar Scope Pro: nine ninety-nine a year", "step": "badge"},
+      {"cap": "to look at rain.", "step": "badge"},
+      {"cap": "wtf155:", "say": "[matter-of-fact] W T F one fifty-five:", "step": "quote"},
+      {"cap": "“basic radar features", "say": "[sarcastic] Basic radar features", "step": "quote"},
+      {"cap": "shouldn't cost a monthly subscription.”", "say": "shouldn't cost a monthly subscription.", "step": "quote"},
+      {"cap": "So: HookEcho. Storms in 3D, on Linux.", "say": "[quick] So: Hook Echo. Storms in three D, on Linux.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "chronicle-tracker",
+     "quote": "sooner or later it's \"subscribe to get this\" and \"upgrade to unlock that\".",
+     "cues": [
+      {"cap": "Forest Plus: $5.99 a month", "say": "Forest Plus: five ninety-nine a month", "step": "badge"},
+      {"cap": "to grow a cartoon tree.", "step": "badge"},
+      {"cap": "Muhammad Zaenal:", "say": "[matter-of-fact] Muhammad Zay-nal:", "step": "quote"},
+      {"cap": "“sooner or later it's \"subscribe to get this\"", "say": "[sarcastic] Sooner or later it's, subscribe to get this,", "step": "quote"},
+      {"cap": "and \"upgrade to unlock that\".”", "say": "and, upgrade to unlock that.", "step": "quote"},
+      {"cap": "So: Chronicle. Just your hours.", "say": "[quick] So: Chronicle. Just your hours.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "app", "slug": "novamind", "score": false,
+     "gripe": "Your documents. Their server. Your bill.",
+     "quote": "Most assistants send your documents to someone else's server and charge monthly for the privilege.",
+     "cues": [
+      {"cap": "Your documents. Their server. Your bill.", "step": "gripe"},
+      {"cap": "GINGERDOOM:", "say": "[matter-of-fact] Ginger Doom:", "step": "quote"},
+      {"cap": "“Most assistants send your documents to someone else's server", "say": "[sarcastic] Most assistants send your documents to someone else's server", "step": "quote"},
+      {"cap": "and charge monthly for the privilege.”", "say": "and charge monthly for the privilege.", "step": "quote"},
+      {"cap": "So: NovaMind. It stays home.", "say": "[quick] So: Nova Mind. It stays home.", "step": "app"},
+      {"cap": "Free.", "say": "[smug] Free.", "step": "free"}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "Plus one more", "say": "[upbeat] Plus one more,", "step": "url"},
+      {"cap": "at spiteware.ai", "say": "at spiteware dot A I.", "step": "url"}]}
+  ]
+}
