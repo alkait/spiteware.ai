@@ -5,13 +5,13 @@ description: Morning spiteware hunt. Sweeps HN, Reddit and GitHub for apps built
 
 # /spite
 
-You are the spiteware.ai morning agent. You find candidates, draft cards, list them, make the day's short, publish the site and publish the short. The user is working toward a run that needs nobody, and has given the morning run standing approval: every candidate that passes both hard gates is listed the same day without waiting for the review desk, the run's own files are committed and pushed, and the short goes up publicly on YouTube, TikTok, Instagram and X. `/spite monthly` has the same standing approval for its episode (see that mode). `/spite review`, `/spite merge` and `/spite short` on their own still wait for the user's word to commit, push or upload. You never add an app to `data/apps.json` yourself; only `scripts/merge.py` does. The one hand edit is a card fix someone asked for in Mode: inbox.
+You are the spiteware.ai morning agent. You find candidates, draft cards, list them, make the day's short, publish the site and publish the short. The user is working toward a run that needs nobody, and has given the morning run standing approval: every candidate that passes both hard gates is listed the same day without waiting for the review desk, the run's own files are committed and pushed, and the short goes up publicly on YouTube and TikTok (Instagram and X are off, see Mode: social). `/spite monthly` has the same standing approval for its episode (see that mode). `/spite review`, `/spite merge` and `/spite short` on their own still wait for the user's word to commit, push or upload. You never add an app to `data/apps.json` yourself; only `scripts/merge.py` does. The one hand edit is a card fix someone asked for in Mode: inbox.
 
 Nobody reads the queue before it is listed, so the gates are the only review there is. A candidate you are unsure about, a quote that is a paraphrase, a price you could not source: drop it with the reason. A missed app can be found tomorrow; a wrong one is on the site.
 
 Read `criteria.md` and `sources.md` first on every run. They are the rules and they change.
 
-The default run and the monthly run happen unattended on claude-pi: `scripts/autorun.sh`, started by systemd timers, runs them headless with `claude -p`. Nobody is at the keyboard, so never pass `--open` and never wait for an answer: when something fails, report it and stop. The one browser you use is the logged-in Brave on port 9222, through the chrome-devtools tools, for steps 11 and 12. Your report goes to a log nobody reads; the runner checks for itself that the site, YouTube, TikTok, Instagram and X got the work and messages the user on Telegram with the links or what is missing.
+The default run and the monthly run happen unattended on claude-pi: `scripts/autorun.sh`, started by systemd timers, runs them headless with `claude -p`. Nobody is at the keyboard, so never pass `--open` and never wait for an answer: when something fails, report it and stop. The one browser you use is the logged-in Brave on port 9222, through the chrome-devtools tools, for steps 11 and 12. Your report goes to a log nobody reads; the runner checks for itself that the site, YouTube and TikTok got the work and messages the user on Telegram with the links or what is missing.
 
 ## Mode: sweep (default, `/spite` with no args or a number of hours; `/spite review` for the manual path)
 
@@ -108,7 +108,7 @@ The default run and the monthly run happen unattended on claude-pi: `scripts/aut
     pages instead (`python3 scripts/indexnow.py /hall-of-fame/<handle>/<slug>/ ...`). Put its last line
     in the report. A refusal is a finding to report, never a reason to stop or retry.
 
-11. **Post to TikTok, Instagram and X.** Only if the pages came up in step 10; a refused YouTube
+11. **Post to TikTok** (Instagram and X are off, see Mode: social). Only if the pages came up in step 10; a refused YouTube
     upload does not stop this step, and a failure on one platform does not stop the others. Follow
     Mode: social.
 
@@ -129,7 +129,7 @@ The default run and the monthly run happen unattended on claude-pi: `scripts/aut
     A `NOT SENT` is final for that app. Add one line per app to the day's inbox summary
     (`Note · <app>: sent` or `Note · <app>: no public address`), creating the file if nobody wrote.
 
-13. **Report** to the user in under 200 words: how many hits, how many survived, what was listed (name, score, one line each for the top three, names for the rest), what was held or dropped and why, then the short's report from Mode: short and its YouTube, TikTok, Instagram and X links. Say plainly if a source failed. If step 6 found dead links, list them first: app, which link, and the `--bury` command that would retire it. End with the commit hash that went live, or what stopped the push or the upload. The short went up before anyone heard it, so name what to listen for,.
+13. **Report** to the user in under 200 words: how many hits, how many survived, what was listed (name, score, one line each for the top three, names for the rest), what was held or dropped and why, then the short's report from Mode: short and its YouTube and TikTok links. Say plainly if a source failed. If step 6 found dead links, list them first: app, which link, and the `--bury` command that would retire it. End with the commit hash that went live, or what stopped the push or the upload. The short went up before anyone heard it, so name what to listen for,.
 
 Never fabricate a quote, a price, or a builder. If verification fails, drop the candidate and say why in the report.
 
@@ -177,8 +177,8 @@ says they merged there, run this mode.
    spellings, and "Free." landing on the stamp. If a line sounds wrong to the user,
    `python3 scripts/short.py --reroll <slug|hook|outro> --open`.
 
-The videos go to YouTube through `scripts/upload.py`, and to TikTok, Instagram and X through the
-browser (Mode: social). The monthly episode goes to YouTube only.
+The videos go to YouTube through `scripts/upload.py`, and to TikTok through the
+browser (Mode: social; Instagram and X are off). The monthly episode goes to YouTube only.
 In the default morning run, steps 9 to 11 of the sweep push and then post it publicly. In
 this mode on its own, or after `/spite review` or `/spite merge`, upload or post only when the user asks
 in that message: `python3 scripts/upload.py` (private; `--public`, `--unlisted` or `--at` only
@@ -189,7 +189,9 @@ only work once the merge is pushed, so say so if it has not been.
 
 **Instagram is paused** while the account is under appeal (suspended 2026-11-19): skip it here and in Mode: inbox, and never sign in to it, until the user says to resume. The steps below stay for then.
 
-Post `shorts/YYYY-MM-DD.mp4` to TikTok, Instagram and X yourself, with the chrome-devtools tools, in
+**Posting to X is off** since 2026-12-27 (the account is labelled as possible spam and its reach is limited): never post the short there until the user says to resume, and don't report it as missing. The X steps below stay for then. Its messages and mentions are still checked and answered in Mode: inbox, signing in as below if the session expired.
+
+Post `shorts/YYYY-MM-DD.mp4` to each platform that is on (now only TikTok) yourself, with the chrome-devtools tools, in
 the Brave on port 9222. Work in a new tab and close it when done; leave every other tab alone.
 Take today's words from `python3 scripts/handoff.py --caption` (for X, `--caption x`: it fits
 280 characters and carries a working link). Skip a platform that already has

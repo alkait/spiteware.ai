@@ -2,13 +2,13 @@
 # The unattended runs on claude-pi, started by the timers in scripts/systemd/:
 #
 #   autorun.sh daily     07:00 every day: /spite, then checks that every app it listed is on
-#                        GitHub, on the live site and in a short on YouTube, TikTok, Instagram and X.
+#                        GitHub, on the live site and in a short on YouTube and TikTok.
 #   autorun.sh monthly   the 1st at 09:00: /spite monthly for last month, then checks that the
 #                        episode is on YouTube and its script and Published line are on GitHub.
 #
 # Each run sends the user one Telegram message either way. Daily: a ✅ or ❌ line for each of
-# GitHub, the site, YouTube, TikTok, Instagram and X, with its link, so a failure still shows what
-# landed. Monthly: the episode link, or what is missing. When the daily run's inbox check
+# GitHub, the site, YouTube and TikTok, with its link, so a failure still shows what landed.
+# (Instagram and X posting are off: see daily().) Monthly: the episode link, or what is missing. When the daily run's inbox check
 # (/spite inbox) answered anyone, the daily message ends with its short summary.
 # (TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID in .env.)
 # Logs go to ~/logs/spite/YYYY-MM-DD[-monthly].log, failures also to ~/logs/spite/FAILED. The
@@ -98,12 +98,13 @@ $(cat "$inbox")"
     check TikTok "$(posted "$DAY" tiktok)" "not posted"
     # Instagram is paused while the account is under appeal (2026-11-19); put this line back to resume
     # check Instagram "$(posted "$DAY" instagram)" "not posted"
-    check X "$(posted "$DAY" x)" "not posted"
+    # X posting is off since 2026-12-27 (the account is spam-labelled); put this line back to resume
+    # check X "$(posted "$DAY" x)" "not posted"
 
     local body
     body=$(printf '%s\n' "${lines[@]}")
     if [ ${#failed[@]} -eq 0 ]; then
-        echo "=== all live: $listed apps, site, YouTube, TikTok and X"
+        echo "=== all live: $listed apps, site, YouTube and TikTok"
         telegram "spiteware daily run $DAY: $listed new apps, all live.
 $body"
         return 0
