@@ -12192,5 +12192,131 @@
     "repo": "CrazymeQ/RupeeRadar",
     "spite_score": 5,
     "added": "2026-12-27"
+  },
+  {
+    "slug": "spillpoint",
+    "name": "Spillpoint",
+    "url": "https://spillpoint.io/",
+    "icon": "🥂",
+    "tagline": "Carta keeps exit modeling on its top plan, price available after a sales call. Spillpoint shows who gets what when the company sells, in your browser, for nothing.",
+    "replaces": {
+      "name": "Carta Scale",
+      "product": "Carta",
+      "price": "",
+      "source": "https://carta.com/pricing/"
+    },
+    "grudge": {
+      "quote": "Carta gatekeeps their exit modeling on their highest pricing tier which makes it difficult to figure out how terms play out for founders evaluating an offer in real life.",
+      "source": "https://news.ycombinator.com/item?id=51076606"
+    },
+    "builder": {
+      "name": "Jordan Roga",
+      "handle": "jordanroga",
+      "url": "https://github.com/jordanroga"
+    },
+    "tags": [
+      "web",
+      "privacy",
+      "finance"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "spillpoint/spillpoint",
+    "spite_score": 9,
+    "added": "2026-12-28"
+  },
+  {
+    "slug": "velvet",
+    "name": "Velvet",
+    "url": "https://github.com/velutinous/iphone-webcam",
+    "icon": "📷",
+    "tagline": "You already paid for the camera. Velvet turns your iPhone into a 4K Windows webcam without billing you for it again every month.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Using it as a webcam shouldn't need a monthly subscription, and neither should 4K, filters or a blurred background.",
+      "source": "https://github.com/velutinous/iphone-webcam#why-velvet-exists"
+    },
+    "builder": {
+      "name": "Luca",
+      "handle": "velutinous",
+      "url": "https://github.com/velutinous"
+    },
+    "tags": [
+      "windows",
+      "video"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "velutinous/iphone-webcam",
+    "spite_score": 5,
+    "added": "2026-12-28"
+  },
+  {
+    "slug": "pc-bridge",
+    "name": "PC Bridge",
+    "url": "https://github.com/PlayzAe/pc-bridge",
+    "icon": "🌉",
+    "tagline": "AI agents want $200 a month to click the wrong button. PC Bridge lets the free chat tab you already have open click it for you.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Meanwhile AI companies are out here charging $200 a month for an \"agent\" that opens a browser, clicks the wrong button, and calls it the future of work.",
+      "source": "https://github.com/PlayzAe/pc-bridge#what-is-this"
+    },
+    "builder": {
+      "name": "George",
+      "handle": "PlayzAe",
+      "url": "https://github.com/PlayzAe"
+    },
+    "tags": [
+      "windows",
+      "ai"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "PlayzAe/pc-bridge",
+    "spite_score": 5,
+    "added": "2026-12-28"
+  },
+  {
+    "slug": "filebort",
+    "name": "Filebort",
+    "url": "https://github.com/harryprayiv/filebort",
+    "icon": "🎞️",
+    "tagline": "Renaming files should not cost $80. Filebort sorts your movies, music and TV shows for the price of typing a command.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Rename your movies, music, and TV shows without paying $80 to some random dude in 2026.",
+      "source": "https://github.com/harryprayiv/filebort"
+    },
+    "builder": {
+      "name": "Harry Pray IV",
+      "handle": "harryprayiv",
+      "url": "https://github.com/harryprayiv"
+    },
+    "tags": [
+      "desktop",
+      "self-hosted",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "harryprayiv/filebort",
+    "spite_score": 5,
+    "added": "2026-12-28"
   }
 ]

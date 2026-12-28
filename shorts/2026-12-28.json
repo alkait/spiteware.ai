@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-28",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 1,
+  "thumb": "spillpoint",
+  "post": {
+    "title": "Carta keeps exit math on its top plan. Spillpoint is free.",
+    "caption": "Four fresh grudges: exit modeling without Carta's top plan, a phone webcam without the monthly bill, an AI agent without the $200, and a file renamer.",
+    "tags": [
+      "freesoftware",
+      "indiedev",
+      "subscriptions",
+      "startups",
+      "opensource"
+    ]
+  },
+  "segments": [
+    {
+      "scene": "hook",
+      "cues": [
+        {
+          "cap": "Fresh spite.",
+          "step": "stamp"
+        },
+        {
+          "cap": "December 28th.",
+          "step": "date",
+          "say": "December twenty-eighth."
+        },
+        {
+          "cap": "Four new grudges.",
+          "step": "count"
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "spillpoint",
+      "quote": "Carta gatekeeps their exit modeling on their highest pricing tier",
+      "cut": true,
+      "cues": [
+        {
+          "cap": "Exit math, on the top plan only.",
+          "step": "gripe"
+        },
+        {
+          "cap": "Jordan Roga:",
+          "step": "quote",
+          "say": "[matter-of-fact] Jordan Roga:"
+        },
+        {
+          "cap": "“Carta gatekeeps their exit modeling",
+          "step": "quote",
+          "say": "[sarcastic] Carta gatekeeps their exit modeling"
+        },
+        {
+          "cap": "on their highest pricing tier”",
+          "step": "quote",
+          "say": "on their highest pricing tier."
+        },
+        {
+          "cap": "So: Spillpoint. Who gets what, in your browser.",
+          "step": "app",
+          "say": "[quick] So: Spill Point. Who gets what, in your browser."
+        },
+        {
+          "cap": "Free.",
+          "step": "free",
+          "say": "[smug] Free."
+        }
+      ],
+      "gripe": "Exit math, on the top plan only."
+    },
+    {
+      "scene": "app",
+      "slug": "velvet",
+      "score": false,
+      "gripe": "Your own phone. A monthly bill.",
+      "quote": "Using it as a webcam shouldn't need a monthly subscription",
+      "cut": true,
+      "cues": [
+        {
+          "cap": "Your own phone. A monthly bill.",
+          "step": "gripe"
+        },
+        {
+          "cap": "Luca:",
+          "step": "quote",
+          "say": "[matter-of-fact] Luca:"
+        },
+        {
+          "cap": "“Using it as a webcam",
+          "step": "quote",
+          "say": "[sarcastic] Using it as a webcam"
+        },
+        {
+          "cap": "shouldn't need a monthly subscription”",
+          "step": "quote",
+          "say": "shouldn't need a monthly subscription."
+        },
+        {
+          "cap": "So: Velvet. 4K, on Windows.",
+          "step": "app",
+          "say": "[quick] So: Velvet. Four K, on Windows."
+        },
+        {
+          "cap": "Free.",
+          "step": "free",
+          "say": "[smug] Free."
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "pc-bridge",
+      "score": false,
+      "gripe": "A robot intern, billed monthly.",
+      "quote": "AI companies are out here charging $200 a month for an \"agent\" that opens a browser, clicks the wrong button",
+      "cut": true,
+      "cues": [
+        {
+          "cap": "A robot intern, billed monthly.",
+          "step": "gripe"
+        },
+        {
+          "cap": "George:",
+          "step": "quote",
+          "say": "[matter-of-fact] George:"
+        },
+        {
+          "cap": "“AI companies are out here charging $200 a month",
+          "step": "quote",
+          "say": "[sarcastic] A I companies are out here charging two hundred dollars a month"
+        },
+        {
+          "cap": "for an \"agent\" that opens a browser,",
+          "step": "quote",
+          "say": "for an agent that opens a browser,"
+        },
+        {
+          "cap": "clicks the wrong button”",
+          "step": "quote",
+          "say": "clicks the wrong button."
+        },
+        {
+          "cap": "So: PC Bridge. Same clicks.",
+          "step": "app",
+          "say": "[quick] So: P C Bridge. Same clicks."
+        },
+        {
+          "cap": "Free.",
+          "step": "free",
+          "say": "[smug] Free."
+        }
+      ]
+    },
+    {
+      "scene": "outro",
+      "cues": [
+        {
+          "cap": "All free.",
+          "step": "free"
+        },
+        {
+          "cap": "All built out of pure spite.",
+          "step": "spite"
+        },
+        {
+          "cap": "Plus one more",
+          "step": "url",
+          "say": "[upbeat] Plus one more,"
+        },
+        {
+          "cap": "at spiteware.ai",
+          "step": "url",
+          "say": "at spiteware dot A I."
+        }
+      ]
+    }
+  ]
+}
