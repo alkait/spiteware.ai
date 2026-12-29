@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-29",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 4,
+  "thumb": "free-website-skill",
+  "post": {
+    "title": "Squarespace wants $19 a month. This website costs $0.",
+    "caption": "Seven fresh grudges, including a website without the Squarespace bill, 33 PDF tools without iLovePDF Premium, and chess reviews without the paywall.",
+    "tags": [
+      "freesoftware",
+      "indiedev",
+      "subscriptions",
+      "squarespace",
+      "chess"
+    ]
+  },
+  "segments": [
+    {
+      "scene": "hook",
+      "cues": [
+        {
+          "cap": "Fresh spite.",
+          "step": "stamp"
+        },
+        {
+          "cap": "December 29th.",
+          "step": "date",
+          "say": "December twenty-ninth."
+        },
+        {
+          "cap": "Seven new grudges.",
+          "step": "count"
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "free-website-skill",
+      "quote": "Stop overpaying for your website. Squarespace can kick rocks.",
+      "cues": [
+        {
+          "cap": "Squarespace wants $19 a month",
+          "step": "badge",
+          "say": "Squarespace wants nineteen dollars a month"
+        },
+        {
+          "cap": "for a page about your cat.",
+          "step": "badge"
+        },
+        {
+          "cap": "Ben Sterne:",
+          "step": "quote",
+          "say": "[matter-of-fact] Ben Stern:"
+        },
+        {
+          "cap": "“Stop overpaying for your website.",
+          "step": "quote",
+          "say": "[sarcastic] Stop overpaying for your website."
+        },
+        {
+          "cap": "Squarespace can kick rocks.”",
+          "step": "quote",
+          "say": "Squarespace can kick rocks."
+        },
+        {
+          "cap": "So: Free Website Skill. An AI builds it.",
+          "step": "app",
+          "say": "[quick] So: Free Website Skill. An A I builds it."
+        },
+        {
+          "cap": "Free.",
+          "step": "free",
+          "say": "[smug] Free."
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "move-check",
+      "gripe": "Paying to hear how badly you blundered.",
+      "quote": "Tired of paying for chess.com review feature?",
+      "cut": true,
+      "cues": [
+        {
+          "cap": "Paying to hear how badly you blundered.",
+          "step": "gripe"
+        },
+        {
+          "cap": "Amir:",
+          "step": "quote",
+          "say": "[matter-of-fact] Ah-meer:"
+        },
+        {
+          "cap": "“Tired of paying",
+          "step": "quote",
+          "say": "[sarcastic] Tired of paying"
+        },
+        {
+          "cap": "for chess.com review feature?”",
+          "step": "quote",
+          "say": "for chess dot com review feature?"
+        },
+        {
+          "cap": "So: Move Check. Same shame, in your browser.",
+          "step": "app",
+          "say": "[quick] So: Move Check. Same shame, in your browser."
+        },
+        {
+          "cap": "Free.",
+          "step": "free",
+          "say": "[smug] Free."
+        }
+      ]
+    },
+    {
+      "scene": "app",
+      "slug": "powertools",
+      "quote": "Free alternatives to tools that lock you behind task limits & paywalls.",
+      "cues": [
+        {
+          "cap": "iLovePDF wants $7 a month",
+          "step": "badge",
+          "say": "I Love P D F wants seven dollars a month"
+        },
+        {
+          "cap": "to love more PDFs.",
+          "step": "badge",
+          "say": "to love more P D Fs."
+        },
+        {
+          "cap": "Ice:",
+          "step": "quote",
+          "say": "[matter-of-fact] Ice:"
+        },
+        {
+          "cap": "“Free alternatives to tools",
+          "step": "quote",
+          "say": "[sarcastic] Free alternatives to tools"
+        },
+        {
+          "cap": "that lock you behind task limits & paywalls.”",
+          "step": "quote",
+          "say": "that lock you behind task limits and paywalls."
+        },
+        {
+          "cap": "So: PowerTools. 33 of them.",
+          "step": "app",
+          "say": "[quick] So: Power Tools. Thirty-three of them."
+        },
+        {
+          "cap": "Free.",
+          "step": "free",
+          "say": "[smug] Free."
+        }
+      ]
+    },
+    {
+      "scene": "outro",
+      "cues": [
+        {
+          "cap": "All free.",
+          "step": "free"
+        },
+        {
+          "cap": "All built out of pure spite.",
+          "step": "spite"
+        },
+        {
+          "cap": "Plus four more",
+          "step": "url",
+          "say": "[upbeat] Plus four more,"
+        },
+        {
+          "cap": "at spiteware.ai",
+          "step": "url",
+          "say": "at spiteware dot A I."
+        }
+      ]
+    }
+  ]
+}

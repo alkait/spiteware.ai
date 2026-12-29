@@ -12318,5 +12318,226 @@
     "repo": "harryprayiv/filebort",
     "spite_score": 5,
     "added": "2026-12-28"
+  },
+  {
+    "slug": "move-check",
+    "name": "Move Check",
+    "url": "https://github.com/amirorfali/chess-review",
+    "icon": "♟️",
+    "tagline": "Chess.com charges you to hear how badly you blundered. Move Check insults your moves for free, with Stockfish, in your browser.",
+    "replaces": {
+      "name": "Chess.com",
+      "product": "Chess.com",
+      "price": "",
+      "source": "https://www.chess.com/membership"
+    },
+    "grudge": {
+      "quote": "Tired of paying for chess.com review feature? Use this instead, a review tool that mimics the exact features using a large database of moves. No more pay walls!",
+      "source": "https://github.com/amirorfali/chess-review"
+    },
+    "builder": {
+      "name": "Amir",
+      "handle": "amirorfali",
+      "url": "https://github.com/amirorfali"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "games"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "amirorfali/chess-review",
+    "spite_score": 9,
+    "added": "2026-12-29"
+  },
+  {
+    "slug": "free-website-skill",
+    "name": "Free Website Skill",
+    "url": "https://free-website-skill.bensterne.com/",
+    "icon": "🪨",
+    "tagline": "Squarespace wants rent on a page about your cat. This skill has a free AI model build the site and Cloudflare host it for nothing.",
+    "replaces": {
+      "name": "Squarespace Basic",
+      "product": "Squarespace",
+      "price": "$19/mo",
+      "source": "https://www.squarespace.com/pricing"
+    },
+    "grudge": {
+      "quote": "Stop overpaying for your website. Squarespace can kick rocks.",
+      "source": "https://free-website-skill.bensterne.com/"
+    },
+    "builder": {
+      "name": "Ben Sterne",
+      "handle": "bensterne",
+      "url": "https://github.com/bensterne"
+    },
+    "tags": [
+      "web",
+      "dev-tools"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "bensterne/free-website-skill",
+    "spite_score": 8,
+    "added": "2026-12-29"
+  },
+  {
+    "slug": "powertools",
+    "name": "PowerTools",
+    "url": "https://ice54.github.io/PowerTools/",
+    "icon": "🧰",
+    "tagline": "iLovePDF loves your PDFs until you hit the limit. PowerTools has 33 PDF tools, no daily cap, and no feelings about upgrading.",
+    "replaces": {
+      "name": "iLovePDF Premium",
+      "product": "iLovePDF",
+      "price": "$7/mo",
+      "source": "https://www.ilovepdf.com/pricing"
+    },
+    "grudge": {
+      "quote": "Free alternatives to tools that lock you behind task limits & paywalls.",
+      "source": "https://ice54.github.io/PowerTools/"
+    },
+    "builder": {
+      "name": "Ice",
+      "handle": "Ice54",
+      "url": "https://github.com/Ice54"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Ice54/PowerTools",
+    "spite_score": 8,
+    "added": "2026-12-29"
+  },
+  {
+    "slug": "rustcord",
+    "name": "RustCord",
+    "url": "https://github.com/GINGERDOOM/RustCord",
+    "icon": "🦀",
+    "tagline": "Discord rents you the good emoji. RustCord is a chat server you run yourself, with 4K screen sharing and nobody selling you a boost.",
+    "replaces": {
+      "name": "Discord Nitro",
+      "product": "Discord",
+      "price": "$9.99/mo",
+      "source": "https://discord.com/nitro"
+    },
+    "grudge": {
+      "quote": "Nitro, boosts, cosmetics, promotions, and advertising. The roadmap follows revenue, not the needs of a 200-person hobby server.",
+      "source": "https://github.com/GINGERDOOM/RustCord/blob/master/design/docs/src/content_vision.py"
+    },
+    "builder": {
+      "name": "GINGERDOOM",
+      "handle": "GINGERDOOM",
+      "url": "https://github.com/GINGERDOOM"
+    },
+    "tags": [
+      "desktop",
+      "self-hosted",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "GINGERDOOM/RustCord",
+    "spite_score": 8,
+    "added": "2026-12-29"
+  },
+  {
+    "slug": "kalino",
+    "name": "Kalino",
+    "url": "https://github.com/anycua/kalino",
+    "icon": "🪂",
+    "tagline": "Skydive is a voice agent with a steep price of admission. Kalino clicks around your computer for you, runs on your own model, and is 10 MB.",
+    "replaces": {
+      "name": "Skydive",
+      "product": "Skydive",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "But it's also expensive. Even people like my friends with a 500 USD plan cannot use it freely.",
+      "source": "https://news.ycombinator.com/item?id=51093831"
+    },
+    "builder": {
+      "name": "unikcc",
+      "handle": "unikcc",
+      "url": "https://github.com/unikcc"
+    },
+    "tags": [
+      "desktop",
+      "byo-key",
+      "ai"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "anycua/kalino",
+    "spite_score": 7,
+    "added": "2026-12-29"
+  },
+  {
+    "slug": "lyricist",
+    "name": "Lyricist",
+    "url": "https://saarthurr.github.io/lyricist/",
+    "icon": "🎤",
+    "tagline": "Somebody was charging for a glow around the edge of your screen. Lyricist glows, sings along with Spotify, and costs nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "I built this because what I found on the internet tended to be paid, especially applications that had edge glow for the music.",
+      "source": "https://news.ycombinator.com/item?id=51097815"
+    },
+    "builder": {
+      "name": "Saarth Ranka",
+      "handle": "SaarthurR",
+      "url": "https://github.com/SaarthurR"
+    },
+    "tags": [
+      "macos",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "SaarthurR/lyricist",
+    "spite_score": 5,
+    "added": "2026-12-29"
+  },
+  {
+    "slug": "brighttimer",
+    "name": "BrightTimer",
+    "url": "https://github.com/not-cr4ck3d/bright-timer",
+    "icon": "🔆",
+    "tagline": "Turning down a monitor should not come with an invoice. BrightTimer dims all your external screens on a schedule, for free.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "most external monitor brightness solutions were either built for windows or paid",
+      "source": "https://news.ycombinator.com/item?id=51094020"
+    },
+    "builder": {
+      "name": "not-cr4ck3d",
+      "handle": "not-cr4ck3d",
+      "url": "https://github.com/not-cr4ck3d"
+    },
+    "tags": [
+      "macos",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "not-cr4ck3d/bright-timer",
+    "spite_score": 5,
+    "added": "2026-12-29"
   }
 ]
