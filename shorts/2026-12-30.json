@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-30",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "thumb": "sonora",
+  "post": {
+    "title": "Roon wants $14.99 a month. Sonora costs $0.",
+    "caption": "Three fresh grudges: a music player without the Roon bill, a camera recorder without Synology's licences, and a screen recorder without the watermark.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "roon", "synology"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 30th.", "step": "date", "say": "December thirtieth."},
+      {"cap": "Three new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "sonora",
+     "quote": "Your music, your hardware, with no subscriptions or $830 lifetime licenses.",
+     "cues": [
+      {"cap": "Roon wants $14.99 a month", "step": "badge", "say": "Roon wants fourteen ninety-nine a month"},
+      {"cap": "to play music you already own.", "step": "badge"},
+      {"cap": "fbarberis:", "step": "quote", "say": "[matter-of-fact] F Barberis:"},
+      {"cap": "“Your music, your hardware,", "step": "quote", "say": "[sarcastic] Your music, your hardware,"},
+      {"cap": "with no subscriptions or $830 lifetime licenses.”", "step": "quote", "say": "with no subscriptions or eight hundred thirty dollar lifetime licenses."},
+      {"cap": "So: Sonora. Same files, no rent.", "step": "app", "say": "[quick] So: Sonora. Same files, no rent."},
+      {"cap": "Free.", "step": "free", "say": "[smug] Free."}]},
+    {"scene": "app", "slug": "nextsurveillance",
+     "gripe": "Buying a licence for a camera you already bought.",
+     "quote": "every further camera needs one you buy",
+     "cut": true,
+     "cues": [
+      {"cap": "Buying a licence", "step": "gripe", "say": "Buying a license"},
+      {"cap": "for a camera you already bought.", "step": "gripe"},
+      {"cap": "Tien Nguyen on Synology:", "step": "quote", "say": "[matter-of-fact] Tee-en Win, on Sin-ology:"},
+      {"cap": "“every further camera needs one you buy”", "step": "quote", "say": "[sarcastic] Every further camera needs one you buy."},
+      {"cap": "So: NextSurveillance. Same NAS, no licences.", "step": "app", "say": "[quick] So: Next Surveillance. Same nazz, no licenses."},
+      {"cap": "Free.", "step": "free", "say": "[smug] Free."}]},
+    {"scene": "app", "slug": "reelmint",
+     "gripe": "Paying to get a logo off your own screen.",
+     "quote": "Other recorders add watermarks, cap your exports, or charge a subscription",
+     "cut": true,
+     "cues": [
+      {"cap": "Paying to get a logo off your own screen.", "step": "gripe"},
+      {"cap": "Moustafa Haidar:", "step": "quote", "say": "[matter-of-fact] Moo-stafa High-dar:"},
+      {"cap": "“Other recorders add watermarks,", "step": "quote", "say": "[sarcastic] Other recorders add watermarks,"},
+      {"cap": "cap your exports, or charge a subscription”", "step": "quote", "say": "cap your exports, or charge a subscription."},
+      {"cap": "So: ReelMint. Record, trim, done.", "step": "app", "say": "[quick] So: Reel Mint. Record, trim, done."},
+      {"cap": "Free.", "step": "free", "say": "[smug] Free."}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "step": "url", "say": "[upbeat] More grudges daily,"},
+      {"cap": "at spiteware.ai", "step": "url", "say": "at spiteware dot A I."}]}
+  ]
+}

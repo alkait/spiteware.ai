@@ -12539,5 +12539,101 @@
     "repo": "not-cr4ck3d/bright-timer",
     "spite_score": 5,
     "added": "2026-12-29"
+  },
+  {
+    "slug": "nextsurveillance",
+    "name": "NextSurveillance",
+    "url": "https://github.com/tiennguyenanh/NextSurveillance",
+    "icon": "📹",
+    "tagline": "You bought the NAS. You bought the cameras. Then Synology wanted a licence to introduce them. NextSurveillance skips the paperwork, for free.",
+    "replaces": {
+      "name": "Synology Surveillance Device License",
+      "product": "Synology Surveillance Station",
+      "price": "",
+      "source": "https://www.synology.com/en-global/products/Device_License_Pack"
+    },
+    "grudge": {
+      "quote": "Two licences on most NAS models, every further camera needs one you buy",
+      "source": "https://github.com/tiennguyenanh/NextSurveillance"
+    },
+    "builder": {
+      "name": "Tien Nguyen",
+      "handle": "tiennguyenanh",
+      "url": "https://github.com/tiennguyenanh"
+    },
+    "tags": [
+      "self-hosted",
+      "privacy",
+      "video"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "tiennguyenanh/NextSurveillance",
+    "spite_score": 9,
+    "added": "2026-12-30"
+  },
+  {
+    "slug": "sonora",
+    "name": "Sonora",
+    "url": "https://fbarberis.github.io/sonora/",
+    "icon": "🎼",
+    "tagline": "Roon will rent you your own record collection for $14.99 a month. Sonora plays the same files, bit-perfect, for nothing.",
+    "replaces": {
+      "name": "Roon",
+      "product": "Roon",
+      "price": "$14.99/mo",
+      "source": "https://roon.app/en/pricing"
+    },
+    "grudge": {
+      "quote": "Your music, your hardware, with no subscriptions or $830 lifetime licenses.",
+      "source": "https://github.com/fbarberis/sonora"
+    },
+    "builder": {
+      "name": "fbarberis",
+      "handle": "fbarberis",
+      "url": "https://github.com/fbarberis"
+    },
+    "tags": [
+      "desktop",
+      "local-first",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "fbarberis/sonora",
+    "spite_score": 8,
+    "added": "2026-12-30"
+  },
+  {
+    "slug": "reelmint",
+    "name": "ReelMint",
+    "url": "https://github.com/Makerxm800/ReelMint",
+    "icon": "🎬",
+    "tagline": "Recording your own screen should not come with someone else's logo and a monthly bill. ReelMint records, trims and exports, and wants nothing for it.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Other recorders add watermarks, cap your exports, or charge a subscription just to record a clip and trim the ends.",
+      "source": "https://github.com/Makerxm800/ReelMint"
+    },
+    "builder": {
+      "name": "Moustafa Haidar",
+      "handle": "Makerxm800",
+      "url": "https://github.com/Makerxm800"
+    },
+    "tags": [
+      "desktop",
+      "local-first",
+      "video"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "Makerxm800/ReelMint",
+    "spite_score": 7,
+    "added": "2026-12-30"
   }
 ]
