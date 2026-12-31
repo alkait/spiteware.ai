@@ -12635,5 +12635,132 @@
     "repo": "Makerxm800/ReelMint",
     "spite_score": 7,
     "added": "2026-12-30"
+  },
+  {
+    "slug": "lethean",
+    "name": "Lethean",
+    "url": "https://github.com/mydarkthawts/Lethean",
+    "icon": "🌊",
+    "tagline": "Privacy companies will gladly protect your data, for a monthly fee, forever. Lethean wipes your old posts and opts you out of data brokers from your own computer, for nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "A lot of people are profiting off privacy efforts these days — charging a ridiculous amount of money, and locking platforms and data brokers behind subscription tiers.",
+      "source": "https://github.com/mydarkthawts/Lethean"
+    },
+    "builder": {
+      "name": "mydarkthawts",
+      "handle": "mydarkthawts",
+      "url": "https://github.com/mydarkthawts"
+    },
+    "tags": [
+      "desktop",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "mydarkthawts/Lethean",
+    "spite_score": 7,
+    "added": "2026-12-31"
+  },
+  {
+    "slug": "buttonmap",
+    "name": "ButtonMap",
+    "url": "https://github.com/Kuberwastaken/buttonmap",
+    "icon": "🖱️",
+    "tagline": "Your mouse came with five buttons. Using them on a Mac came with a subscription. ButtonMap remaps every one of them, app by app, for free.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Most of the rest are subscriptions.",
+      "source": "https://github.com/Kuberwastaken/buttonmap"
+    },
+    "builder": {
+      "name": "Kuber Mehta",
+      "handle": "Kuberwastaken",
+      "url": "https://github.com/Kuberwastaken"
+    },
+    "tags": [
+      "macos",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Kuberwastaken/buttonmap",
+    "spite_score": 5,
+    "added": "2026-12-31"
+  },
+  {
+    "slug": "billkhaata",
+    "name": "BillKhaata",
+    "url": "https://saifmodan2006.github.io/billkhaata/",
+    "icon": "🧾",
+    "tagline": "Paying a monthly bill to send a bill is a special kind of insult. BillKhaata makes GST invoices in your browser, as many as you like, for ₹0.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Invoice tools charge ₹300–₹1,250/month forever to print a document you could make in a spreadsheet.",
+      "source": "https://github.com/saifmodan2006/billkhaata"
+    },
+    "builder": {
+      "name": "Saif Modan",
+      "handle": "saifmodan2006",
+      "url": "https://github.com/saifmodan2006"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "finance"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "saifmodan2006/billkhaata",
+    "spite_score": 5,
+    "added": "2026-12-31"
+  },
+  {
+    "slug": "ironforge",
+    "name": "IronForge",
+    "url": "https://mglgulyash.github.io/ironforge/",
+    "icon": "⚒️",
+    "tagline": "The bar is heavy enough without a monthly fee on it. IronForge logs your lifts, your PRs and your streak in one free page, no account.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Most gym apps want an account, a subscription, and your data on their cloud.",
+      "source": "https://github.com/mglgulyash/ironforge"
+    },
+    "builder": {
+      "name": "mglgulyash",
+      "handle": "mglgulyash",
+      "url": "https://github.com/mglgulyash"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "health"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "mglgulyash/ironforge",
+    "spite_score": 5,
+    "added": "2026-12-31"
   }
 ]

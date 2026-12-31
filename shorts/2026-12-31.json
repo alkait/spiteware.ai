@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-31",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 1,
+  "thumb": "lethean",
+  "post": {
+    "title": "Privacy costs a ridiculous amount. Lethean costs $0.",
+    "caption": "Four fresh grudges: a privacy cleanup without the subscription, invoices without the monthly rent, a Mac mouse remapper, and a gym log.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "privacy", "opensource"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "December 31st.", "step": "date", "say": "December thirty-first."},
+      {"cap": "Four new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "lethean",
+     "gripe": "Paying monthly to be left alone.",
+     "quote": "A lot of people are profiting off privacy efforts these days — charging a ridiculous amount of money",
+     "cut": true,
+     "cues": [
+      {"cap": "Paying monthly to be left alone.", "step": "gripe"},
+      {"cap": "mydarkthawts:", "step": "quote", "say": "[matter-of-fact] My dark thoughts:"},
+      {"cap": "“A lot of people are profiting", "step": "quote", "say": "[sarcastic] A lot of people are profiting"},
+      {"cap": "off privacy efforts these days —", "step": "quote", "say": "off privacy efforts these days,"},
+      {"cap": "charging a ridiculous amount of money”", "step": "quote", "say": "charging a ridiculous amount of money."},
+      {"cap": "So: Lethean. It deletes your old posts.", "step": "app", "say": "[quick] So: Lee-thee-an. It deletes your old posts."},
+      {"cap": "Free.", "step": "free", "say": "[smug] Free."}]},
+    {"scene": "app", "slug": "billkhaata",
+     "score": false,
+     "gripe": "A monthly bill for sending bills.",
+     "quote": "Invoice tools charge ₹300–₹1,250/month forever to print a document you could make in a spreadsheet.",
+     "cues": [
+      {"cap": "A monthly bill for sending bills.", "step": "gripe"},
+      {"cap": "Saif Modan:", "step": "quote", "say": "[matter-of-fact] Sayf Mo-dan:"},
+      {"cap": "“Invoice tools charge ₹300–₹1,250/month forever", "step": "quote", "say": "[sarcastic] Invoice tools charge three hundred to twelve hundred fifty rupees a month, forever,"},
+      {"cap": "to print a document", "step": "quote"},
+      {"cap": "you could make in a spreadsheet.”", "step": "quote", "say": "you could make in a spreadsheet."},
+      {"cap": "So: BillKhaata. Unlimited invoices.", "step": "app", "say": "[quick] So: Bill Khaa-ta. Unlimited invoices."},
+      {"cap": "Free.", "step": "free", "say": "[smug] Free."}]},
+    {"scene": "app", "slug": "buttonmap",
+     "score": false,
+     "gripe": "Renting the buttons on your own mouse.",
+     "quote": "Most of the rest are subscriptions.",
+     "cues": [
+      {"cap": "Renting the buttons on your own mouse.", "step": "gripe"},
+      {"cap": "Kuber Mehta, on Mac mouse apps:", "step": "quote", "say": "[matter-of-fact] Koo-bair Meh-ta, on Mac mouse apps:"},
+      {"cap": "“Most of the rest are subscriptions.”", "step": "quote", "say": "[sarcastic] Most of the rest are subscriptions."},
+      {"cap": "So: ButtonMap. Every button, every app.", "step": "app", "say": "[quick] So: Button Map. Every button, every app."},
+      {"cap": "Free.", "step": "free", "say": "[smug] Free."}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "Plus one more", "step": "url", "say": "[upbeat] Plus one more,"},
+      {"cap": "at spiteware.ai", "step": "url", "say": "at spiteware dot A I."}]}
+  ]
+}
