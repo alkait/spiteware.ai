@@ -32,6 +32,7 @@ she presents the apps. Never swears.
 - Is a freelancer and sends her own invoices. *(2026-11)*
 - Sami started a weekend project, three weekends in: a to-do list that doesn't work yet and
   already has a Pro tier. He asked if he could pay to be on the site. *(2026-11)*
+- Sami used the site's submit page and pasted a link to his own pricing page. *(2026-12)*
 
 **Background**
 - Freelance graphic designer, some video and illustration. Six years at an agency, four on her
@@ -69,6 +70,11 @@ sounded that way; keep him the calm one.
 - Sent cold email in his sales years. Asked what a boosted spot on the site would cost. *(2026-10)*
 - His bike has no screen ("It has weather"). The shop's time tracking would be two seats over a
   five-user free plan. Likes Sami. *(2026-11)*
+- Cancelled the shop's team chat, seven seats, in the week it renewed. December had four messages:
+  three from his head mechanic asking who took the pump, one from Gus, who had it. The shop now has
+  a $12 whiteboard. *(2026-12)*
+- Has a son, Leo, fourteen, who points out his chess mistakes. *(2026-12)*
+- Says he "used to be that phone call": the sales call behind a hidden price. *(2026-12)*
 
 **Background**
 - The shop is a neighbourhood one, Second Gear. Pays per seat for the till, the rota, bookings,
@@ -94,9 +100,9 @@ Each episode moves one or two of these a step. The state after the latest episod
 |---|---|
 | Gus's count | Eleven subscriptions, still, as of 2026-10. Reported now and then; it goes down, sometimes up. |
 | The meditation app | He tried it and took the annual plan. Does he ever open it again? When does it renew? |
-| The shop's bill | Seven seats on everything; the team chat renews in January. Principle against invoice. |
+| The shop's bill | The team chat is cancelled, replaced by a whiteboard (2026-12). Still seven seats on the till, the rota, bookings and payroll. Principle against invoice. |
 | What Dani owes | A total that changes. One day Dani pays. |
-| Sami's weekend | Started a to-do list (2026-11): doesn't work, already has a Pro tier. Months later it works. Does it belong on the site? |
+| Sami's weekend | Started a to-do list (2026-11): doesn't work, already has a Pro tier. Submitted his pricing page to the site (2026-12). Months later it works. Does it belong on the site? |
 | Leo's channel | Every paywall he hits is a segment. |
 | Vera's laptop | Each month something drops support for it. |
 | Kerning | Interrupts. Has opinions. |

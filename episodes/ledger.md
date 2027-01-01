@@ -15,7 +15,7 @@ One per episode, never repeated. The name goes in the script's `"site_tips"`.
 | `rules` | Nobody pays to be listed; two gates; how the spite score is added up. | 2026-10 |
 | `wall-of-shame` | A leaderboard of paid products by how often they have been replaced. | |
 | `hall-of-fame` | Every builder gets a page, with the grudge in their own words. | |
-| `submit` | One box, one link: send in what you built. | |
+| `submit` | One box, one link: send in what you built. | 2026-12 |
 | `contact` | Fixes, takedowns, feedback: there is a form, and a person reads it. | |
 | `tags` | Filter the catalog by where it runs, how it's free, what it does. | |
 | `sort-price` | Sort the catalog by the price of what was replaced: most expensive grudge first. | 2026-11 |
@@ -101,3 +101,28 @@ One per episode, never repeated. The name goes in the script's `"site_tips"`.
 - **Left out for time:** HealthSync, Grammable, Purple Flow, Unsubbed Script (cut to land near 5:00).
   Screenshot X, Lumen Care, Avoxado and Instability Control were left out
   for DEAD links.
+
+## 2026-12
+
+- **Published:** 2027-01-01, https://youtube.com/watch?v=4HyHY18q90U
+- **Length:** 5:23, 805 words, 15 apps named, tempo 1.06.
+- **Segments:** here we go · a Pro tier appeared · the meter is running · wall of shame · nature,
+  billed monthly · fun, itemized · on the site · the expensive end · spite of the month.
+- **Wall of shame:** Wispr Flow, replaced four times in December (seventeen on the site).
+- **Spite of the month:** Crewtavo (Gus's pick: a crew and a per-seat bill, like his shop).
+- **Site tips:** `submit` (Sami pasted a link to his own pricing page).
+- **Running bit:** Gus's New Year's resolution: maybe cancel the shop's team chat, seven seats.
+  Paid off in the outro: four messages in all of December, cancelled, a $12 whiteboard instead.
+- **Side stories:** Leo points out Gus's chess mistakes; Gus used to be the sales call.
+- **Sign-off:** "See you in February. Count your messages." / "And give back the pump."
+- **Settle-in line:** "Happy New Year. Shoes off, sit anywhere."
+- **Welcome wish:** "I hope your only resolution is to read the renewal emails."
+- **Viewer prompts:** which app keeps asking you to upgrade; is anybody still paying for their
+  pulse; is anyone writing a screenplay; what are you cancelling this January.
+- **Subscribe line:** "…and we'll bring you January's grudges while they're fresh." / "It renews
+  monthly. At nothing."
+- **Stickers:** 🎆 🔑 ✂️ 🎯 🌱 🤐 🌪️ 💓 ♟️ 📮 🧰 📞 🚴 📌 💬 🔔
+- **Storylines after this episode:** The shop's team chat is gone; the other seats are not. Leo and
+  the head mechanic (unnamed) are on air. Gus's own count is not mentioned, still eleven.
+- **Left out for time:** Sonora, PoseWala, Skyglide, BillKhaata. Mini Runner and NextSurveillance were left
+  out because their victim names overflow the card badge, Unlist for DEAD links.

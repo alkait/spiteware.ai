@@ -1,0 +1,481 @@
+{
+ "month": "2026-12",
+ "tempo": 1.06,
+ "wall": "Wispr Flow",
+ "site_tips": [
+  "submit"
+ ],
+ "post": {
+  "title": "95 free apps from people who said no to the bill · December 2026",
+  "caption": "December's best free apps from people who read a pricing page and built the thing themselves: what each one replaces, what that costs, and how a lawn care company ended up with its own software.",
+  "tags": [
+   "freesoftware",
+   "opensource",
+   "indiedev",
+   "subscriptions",
+   "selfhosted"
+  ]
+ },
+ "shots": {},
+ "say": [
+  [
+   "$9.99",
+   "nine ninety-nine"
+  ],
+  [
+   "$16.99",
+   "sixteen ninety-nine"
+  ],
+  [
+   "$499",
+   "four hundred and ninety-nine dollars"
+  ],
+  [
+   "$199",
+   "a hundred and ninety-nine dollars"
+  ],
+  [
+   "$49",
+   "forty-nine dollars"
+  ],
+  [
+   "$15",
+   "fifteen dollars"
+  ],
+  [
+   "$12",
+   "Twelve dollars"
+  ],
+  [
+   "$10",
+   "ten dollars"
+  ],
+  [
+   "AltTab",
+   "Alt Tab"
+  ],
+  [
+   "Kycle",
+   "Cycle"
+  ],
+  [
+   "Aman Thanvi",
+   "Ah-mahn Tahn-vee"
+  ],
+  [
+   "Minimail",
+   "Mini-mail"
+  ],
+  [
+   "Nikita Kryzhanouski",
+   "Nikita Kree-zha-nov-skee"
+  ],
+  [
+   "jviars",
+   "jay vires"
+  ],
+  [
+   "Crewtavo",
+   "Crew-tah-vo"
+  ],
+  [
+   "FreePhoneWisprFlow",
+   "Free Phone Whisper Flow"
+  ],
+  [
+   "Wispr Flow",
+   "Whisper Flow"
+  ],
+  [
+   "OpenStream",
+   "Open Stream"
+  ],
+  [
+   "FxckFlow",
+   "Eff Flow"
+  ],
+  [
+   "Psyflow",
+   "Sigh-flow"
+  ],
+  [
+   "RadarScope",
+   "Radar Scope"
+  ],
+  [
+   "HookEcho",
+   "Hook Echo"
+  ],
+  [
+   "wtf155",
+   "W T F one five five"
+  ],
+  [
+   "WHOOP",
+   "Whoop"
+  ],
+  [
+   "Kayne Lee",
+   "Kane Lee"
+  ],
+  [
+   "Scenarist",
+   "Seh-nah-rist"
+  ],
+  [
+   "Frederik Alexandru",
+   "Frederik Alex-ahn-droo"
+  ],
+  [
+   "Sanket Taware",
+   "Sun-ket Tah-wah-ray"
+  ],
+  [
+   "Sluice",
+   "Sloose"
+  ],
+  [
+   "Jordan Roga",
+   "Jordan Roh-ga"
+  ],
+  [
+   "OpusClip",
+   "Opus Clip"
+  ],
+  [
+   "steadyshorts",
+   "Steady Shorts"
+  ],
+  [
+   "Aman Aulakh",
+   "Ah-mahn Oh-lock"
+  ],
+  [
+   "Samyar Shafiee",
+   "Sam-yar Sha-fee-ee"
+  ],
+  [
+   "OpenLeads",
+   "Open Leads"
+  ]
+ ],
+ "segments": [
+  {
+   "title": "here we go",
+   "turns": [
+    [
+     "V",
+     "<eq>Happy New Year. Shoes off, sit anywhere."
+    ],
+    [
+     "V",
+     "<title><sfx whoosh>This is Spiteware Monthly. Welcome, everybody. I hope your only resolution is to read the renewal emails. I'm Vera."
+    ],
+    [
+     "G",
+     "I'm Gus. I have a resolution, actually."
+    ],
+    [
+     "V",
+     "<stats>We'll get to it. In December we listed {LIVE} of those apps people build because a price made them mad. All free. These are our favorites."
+    ],
+    [
+     "V",
+     "<eq>Okay, Gus. The resolution."
+    ],
+    [
+     "G",
+     "<fx 🎆 pop>The bike shop's team chat renews this week. Seven seats. I might cancel it."
+    ],
+    [
+     "V",
+     "Seven people who stand in one room."
+    ],
+    [
+     "G",
+     "I said might."
+    ]
+   ]
+  },
+  {
+   "title": "a Pro tier appeared",
+   "turns": [
+    [
+     "V",
+     "<gap 0.6>Let's start with software that grew a Pro tier while nobody was looking."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill kycle>AltTab moved window search behind a Pro key. That's $9.99, once. <app kycle>Aman Thanvi copied the code, removed the lock, and called it Kycle."
+    ],
+    [
+     "G",
+     "<fx 🔑 pop tl>That's not a grudge. That's a locksmith."
+    ],
+    [
+     "V",
+     "<gap 0.6><eq>Your inbox has one of these too."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill minimail>Spark is $10 a month if you want the AI, and it kept bringing it up. <app minimail>Nikita Kryzhanouski built Minimail. Every Gmail account, one inbox, no pitch."
+    ],
+    [
+     "G",
+     "<fx 💬 pop br>Which app keeps asking you to upgrade? Name it. It knows what it did."
+    ]
+   ]
+  },
+  {
+   "title": "the meter is running",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><eq>Second pattern. They found something to count, and they count it."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill steadyshorts>OpusClip starts at $15 a month, and a few long podcasts can eat the minutes. <app steadyshorts>Aman Aulakh built steadyshorts. Your own computer does the cutting."
+    ],
+    [
+     "G",
+     "<fx ✂️ squeak tl>Cutting is the theme, yes."
+    ],
+    [
+     "G",
+     "<gap 0.5><eq>What else can you count?"
+    ],
+    [
+     "V",
+     "<bill openleads>Chairs. Apollo is $49 a seat to find you some email addresses. <app openleads>Samyar Shafiee built OpenLeads. It finds them for free, and tells you which ones are a guess."
+    ],
+    [
+     "G",
+     "<fx 🎯 ding br>In sales we never admitted that part."
+    ],
+    [
+     "V",
+     "<gap 0.6><eq>Gus, this one's for you. They count your crew."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill crewtavo>Jobber is $49 a month for one user, and it climbs as you hire. <app crewtavo>jviars owns a lawn care company. Now it also has its own software. Crewtavo."
+    ],
+    [
+     "G",
+     "<fx 🌱 pop br>A lawn care company did that?"
+    ],
+    [
+     "V",
+     "Quotes, schedules, invoices. Two people or fifty, same price. Nothing."
+    ]
+   ]
+  },
+  {
+   "title": "wall of shame",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><bill openstream><sfx drumroll>Wall of shame. Four replacements in one month. You know who it is."
+    ],
+    [
+     "G",
+     "Wispr Flow."
+    ],
+    [
+     "V",
+     "Wispr Flow. $15 a month to type what you say. That makes seventeen on the site."
+    ],
+    [
+     "V",
+     "<wall>OpenStream and Psyflow, for the Mac. FreePhoneWisprFlow, for the iPhone. And on Android, FxckFlow."
+    ],
+    [
+     "G",
+     "<fx 🤐 trombone br>That last one is spelled differently."
+    ],
+    [
+     "V",
+     "<wall all>It's spelled how it feels."
+    ]
+   ]
+  },
+  {
+   "title": "nature, billed monthly",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><eq>Now my favorite group. Things that were there before the app was."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill hookecho>The weather. RadarScope Pro is $9.99 a year, on top of public radar. <app hookecho>wtf155 built HookEcho. It shows you the storm in 3D."
+    ],
+    [
+     "G",
+     "<fx 🌪️ whoosh br>So the tornado is free again."
+    ],
+    [
+     "V",
+     "<gap 0.6><eq>Closer to home. Your pulse."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill offbeat>WHOOP is $199 a year, and the strap needs the membership. <app offbeat>Kayne Lee built Offbeat. It reads the strap from your Mac after the membership ends."
+    ],
+    [
+     "G",
+     "<fx 💓 boing tl>It's my heart. I assumed it was included. Is anybody still paying for theirs?"
+    ]
+   ]
+  },
+  {
+   "title": "fun, itemized",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><eq>Next. Hobbies, with a checkout page."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill move-check>Chess. Chess.com wants a membership to go over your mistakes. <app move-check>Amir built Move Check, which points them out for free."
+    ],
+    [
+     "G",
+     "<fx ♟️ buzzer>My son Leo does that. He's fourteen. Also free."
+    ],
+    [
+     "V",
+     "<gap 0.6><eq>And for anyone whose resolution is a screenplay."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill scenarist>Final Draft is $16.99 a month, whether or not you reach page two. <app scenarist>Frederik Alexandru built Scenarist. Script, storyboard, and schedule."
+    ],
+    [
+     "G",
+     "<fx 💬 pop br>Is anyone writing one right now? Tell us what page you're on."
+    ]
+   ]
+  },
+  {
+   "title": "on the site",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><site submit>Site tip. If you built one of these, there's a submit page. One box. You paste one link. That's the whole form."
+    ],
+    [
+     "G",
+     "No pitch deck?"
+    ],
+    [
+     "V",
+     "No. Leave an email and you hear back either way. My brother Sami used it."
+    ],
+    [
+     "G",
+     "How did it go?"
+    ],
+    [
+     "V",
+     "<fx 📮 gong>He pasted a link to his own pricing page."
+    ]
+   ]
+  },
+  {
+   "title": "the expensive end",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><eq>Deep breath. The big numbers."
+    ],
+    [
+     "V",
+     "<gap 0.3><bill sluice>Burp Suite Professional. Security testers pay $499 a year for it. <app sluice>Sanket Taware built Sluice, and left every tool unlocked."
+    ],
+    [
+     "G",
+     "<fx 🧰 pop tl>Five hundred dollars, and they named it Burp."
+    ],
+    [
+     "G",
+     "<gap 0.5><eq>What's worse than a big price?"
+    ],
+    [
+     "V",
+     "<bill spillpoint>No price. Carta keeps its exit math on the top plan, and you have to ask what that costs. <app spillpoint>Jordan Roga built Spillpoint. It shows who gets paid when a company sells."
+    ],
+    [
+     "G",
+     "<fx 📞 alarm br>I used to be that phone call. I'm sorry."
+    ]
+   ]
+  },
+  {
+   "title": "spite of the month",
+   "turns": [
+    [
+     "V",
+     "<gap 0.7><eq>So. The team chat. Did you cancel it?"
+    ],
+    [
+     "G",
+     "I read all of December first. There were four messages."
+    ],
+    [
+     "V",
+     "Four?"
+    ],
+    [
+     "G",
+     "<fx 🚴 squeak>Three were my head mechanic, asking who took the pump."
+    ],
+    [
+     "V",
+     "And the fourth?"
+    ],
+    [
+     "G",
+     "Me. I had the pump."
+    ],
+    [
+     "G",
+     "<fx 📌 ding>So I cancelled it. We bought a whiteboard. $12. Once."
+    ],
+    [
+     "V",
+     "I have never been this proud of you. Pick your spite of the month."
+    ],
+    [
+     "G",
+     "<spite crewtavo><sfx fanfare>Crewtavo. Somebody with a crew and a per-seat bill went home and fixed it. I only bought a whiteboard."
+    ],
+    [
+     "V",
+     "<outro>Every app we named is linked below. December had {MORE} more, and they're all at spiteware.ai."
+    ],
+    [
+     "G",
+     "What are you cancelling this January? Put it in the comments. We'll be supportive."
+    ],
+    [
+     "V",
+     "<outro sub><fx 🔔 ding br>Subscribe and hit the bell, and we'll bring you January's grudges while they're fresh."
+    ],
+    [
+     "G",
+     "It renews monthly. At nothing."
+    ],
+    [
+     "V",
+     "See you in February. Count your messages."
+    ],
+    [
+     "G",
+     "And give back the pump."
+    ]
+   ]
+  }
+ ]
+}
