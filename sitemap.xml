@@ -11,6 +11,8 @@
   <url><loc>https://spiteware.ai/submit.html</loc></url>
   <url><loc>https://spiteware.ai/contact.html</loc></url>
   <url><loc>https://spiteware.ai/privacy.html</loc></url>
+  <url><loc>https://spiteware.ai/hall-of-fame/saifmodan2006/sketchlane-studio/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://spiteware.ai/hall-of-fame/saifmodan2006/billkhaata/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/hall-of-fame/wtf155/hookecho/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://spiteware.ai/hall-of-fame/fredyibbi/scenarist/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://spiteware.ai/hall-of-fame/sankettaware16/sluice/</loc><lastmod>2026-12-20</lastmod></url>
@@ -254,7 +256,7 @@
   <url><loc>https://spiteware.ai/hall-of-fame/timleland/pxlshot/</loc><lastmod>2026-09-06</lastmod></url>
   <url><loc>https://spiteware.ai/hall-of-fame/kirillklimuk/sageling/</loc><lastmod>2026-09-06</lastmod></url>
   <url><loc>https://spiteware.ai/hall-of-fame/damienl/theseolabs/</loc><lastmod>2026-09-06</lastmod></url>
-  <url><loc>https://spiteware.ai/hall-of-fame/saifmodan2006/billkhaata/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://spiteware.ai/hall-of-fame/baficca/afino/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://spiteware.ai/hall-of-fame/kuberwastaken/buttonmap/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/hall-of-fame/mglgulyash/ironforge/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/hall-of-fame/not-cr4ck3d/brighttimer/</loc><lastmod>2026-12-29</lastmod></url>
@@ -411,6 +413,7 @@
   <url><loc>https://spiteware.ai/hall-of-fame/sundanc/deep-focus/</loc><lastmod>2026-09-07</lastmod></url>
   <url><loc>https://spiteware.ai/hall-of-fame/xthreadmaker/rank-and-run/</loc><lastmod>2026-09-07</lastmod></url>
   <url><loc>https://spiteware.ai/hall-of-fame/mattelab/sharkshimi/</loc><lastmod>2026-09-07</lastmod></url>
+  <url><loc>https://spiteware.ai/hall-of-fame/saifmodan2006/</loc></url>
   <url><loc>https://spiteware.ai/hall-of-fame/unsubbed/</loc></url>
   <url><loc>https://spiteware.ai/hall-of-fame/gingerdoom/</loc></url>
   <url><loc>https://spiteware.ai/hall-of-fame/arda-dd/</loc></url>
@@ -432,6 +435,7 @@
   <url><loc>https://spiteware.ai/wall-of-shame/cursor/</loc><lastmod>2026-10-05</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/final-draft/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/github-actions/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://spiteware.ai/wall-of-shame/mybillbook/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/obsidian/</loc><lastmod>2026-10-10</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/otter/</loc><lastmod>2026-10-01</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/slack/</loc><lastmod>2026-09-17</lastmod></url>
@@ -455,6 +459,7 @@
   <url><loc>https://spiteware.ai/wall-of-shame/capcut/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/dato/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/descript/</loc><lastmod>2026-09-07</lastmod></url>
+  <url><loc>https://spiteware.ai/wall-of-shame/figma/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/flightconnections/</loc><lastmod>2026-09-25</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/freedom/</loc><lastmod>2026-09-06</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/geolayers/</loc><lastmod>2026-09-18</lastmod></url>
@@ -518,7 +523,6 @@
   <url><loc>https://spiteware.ai/wall-of-shame/loom/</loc><lastmod>2026-10-03</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/manychat/</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/metricbridge/</loc><lastmod>2026-11-01</lastmod></url>
-  <url><loc>https://spiteware.ai/wall-of-shame/mybillbook/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/notchpixel/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/notion/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/novelcrafter/</loc><lastmod>2026-11-10</lastmod></url>
@@ -578,16 +582,24 @@
   <url><loc>https://spiteware.ai/wall-of-shame/typeform/</loc><lastmod>2026-09-06</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/ynab/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://spiteware.ai/wall-of-shame/cloudcraft/</loc><lastmod>2026-11-15</lastmod></url>
+  <url><loc>https://spiteware.ai/free/web/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://spiteware.ai/free/local-first/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://spiteware.ai/free/local-first/web/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://spiteware.ai/free/images/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://spiteware.ai/free/images/web/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://spiteware.ai/free/open-source/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://spiteware.ai/free/open-source/web/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://spiteware.ai/free/vibe-coded/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://spiteware.ai/free/vibe-coded/web/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://spiteware.ai/free/finance/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://spiteware.ai/free/finance/web/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/free/desktop/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://spiteware.ai/free/privacy/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://spiteware.ai/free/privacy/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://spiteware.ai/free/privacy/desktop/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://spiteware.ai/free/utilities/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://spiteware.ai/free/utilities/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://spiteware.ai/free/utilities/desktop/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://spiteware.ai/free/open-source/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/free/open-source/desktop/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://spiteware.ai/free/vibe-coded/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/free/vibe-coded/desktop/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://spiteware.ai/free/local-first/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/free/local-first/desktop/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://spiteware.ai/free/writing/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://spiteware.ai/free/dev-tools/</loc><lastmod>2026-12-29</lastmod></url>
@@ -598,21 +610,16 @@
   <url><loc>https://spiteware.ai/free/health/ios/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://spiteware.ai/free/open-source/ios/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://spiteware.ai/free/vibe-coded/ios/</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://spiteware.ai/free/web/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/free/self-hosted/web/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://spiteware.ai/free/marketing/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://spiteware.ai/free/marketing/web/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://spiteware.ai/free/open-source/web/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://spiteware.ai/free/vibe-coded/web/</loc><lastmod>2026-12-29</lastmod></url>
-  <url><loc>https://spiteware.ai/free/privacy/web/</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://spiteware.ai/free/utilities/web/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://spiteware.ai/free/privacy/web/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://spiteware.ai/free/utilities/web/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://spiteware.ai/free/macos/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/free/utilities/macos/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/free/open-source/macos/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/free/vibe-coded/macos/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://spiteware.ai/free/images/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://spiteware.ai/free/images/macos/</loc><lastmod>2026-11-09</lastmod></url>
-  <url><loc>https://spiteware.ai/free/local-first/web/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/free/writing/web/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://spiteware.ai/free/windows/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spiteware.ai/free/local-first/windows/</loc><lastmod>2026-12-24</lastmod></url>
@@ -635,14 +642,11 @@
   <url><loc>https://spiteware.ai/free/video/desktop/</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://spiteware.ai/free/productivity/web/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://spiteware.ai/free/byo-key/macos/</loc><lastmod>2026-12-22</lastmod></url>
-  <url><loc>https://spiteware.ai/free/images/web/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://spiteware.ai/free/dictation/desktop/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://spiteware.ai/free/productivity/macos/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spiteware.ai/free/browser-extension/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://spiteware.ai/free/productivity/browser-extension/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://spiteware.ai/free/open-source/browser-extension/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://spiteware.ai/free/finance/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://spiteware.ai/free/finance/web/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://spiteware.ai/free/games/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://spiteware.ai/free/games/web/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://spiteware.ai/free/images/ios/</loc><lastmod>2026-12-21</lastmod></url>

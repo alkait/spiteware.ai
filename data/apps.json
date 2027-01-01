@@ -12706,14 +12706,14 @@
     "icon": "🧾",
     "tagline": "Paying a monthly bill to send a bill is a special kind of insult. BillKhaata makes GST invoices in your browser, as many as you like, for ₹0.",
     "replaces": {
-      "name": "",
-      "product": "",
-      "price": "",
-      "source": ""
+      "name": "myBillBook Plus",
+      "product": "myBillBook",
+      "price": "₹3,490/yr",
+      "source": "https://mybillbook.in/pricing-plans"
     },
     "grudge": {
-      "quote": "Invoice tools charge ₹300–₹1,250/month forever to print a document you could make in a spreadsheet.",
-      "source": "https://github.com/saifmodan2006/billkhaata"
+      "quote": "I refuse to pay rent every month just to send a bill. A khaata book never charged anyone a subscription — so I built one that doesn't charge me either.",
+      "source": "https://github.com/saifmodan2006/billkhaata#why-i-built-this"
     },
     "builder": {
       "name": "Saif Modan",
@@ -12726,9 +12726,9 @@
       "finance"
     ],
     "open_source": true,
-    "vibe_coded": false,
+    "vibe_coded": true,
     "repo": "saifmodan2006/billkhaata",
-    "spite_score": 5,
+    "spite_score": 10,
     "added": "2026-12-31"
   },
   {
@@ -12762,5 +12762,69 @@
     "repo": "mglgulyash/ironforge",
     "spite_score": 5,
     "added": "2026-12-31"
+  },
+  {
+    "slug": "sketchlane-studio",
+    "name": "Sketchlane Studio",
+    "url": "https://saifmodan2006.github.io/sketchlane-studio/",
+    "icon": "📐",
+    "tagline": "Figma rents you a chair for $16 a month. Sketchlane lets you stand up, draw one screen, and walk off with the file.",
+    "replaces": {
+      "name": "Figma Professional",
+      "product": "Figma",
+      "price": "$16/mo",
+      "source": "https://www.figma.com/pricing/"
+    },
+    "grudge": {
+      "quote": "I got tired of renting my own design files back, one seat at a time. I just need one screen or one post — not a monthly subscription, not another account, and not my work locked in someone else's cloud.",
+      "source": "https://github.com/saifmodan2006/sketchlane-studio#why-this-exists--the-grudge"
+    },
+    "builder": {
+      "name": "Saif Modan",
+      "handle": "saifmodan2006",
+      "url": "https://github.com/saifmodan2006"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "images"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "saifmodan2006/sketchlane-studio",
+    "spite_score": 10,
+    "added": "2027-01-01"
+  },
+  {
+    "slug": "afino",
+    "name": "Afino",
+    "url": "https://afino.thebarba.dev",
+    "icon": "🎸",
+    "tagline": "Other tuner apps want a subscription to tell you your E is flat. Afino tells you for nothing, and shows its working.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "It was always apps, and every one of them came with ads, subscriptions, or trials.",
+      "source": "https://github.com/baficca/afino#-why"
+    },
+    "builder": {
+      "name": "Barba",
+      "handle": "baficca",
+      "url": "https://github.com/baficca"
+    },
+    "tags": [
+      "web",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "baficca/afino",
+    "spite_score": 5,
+    "added": "2027-01-01"
   }
 ]

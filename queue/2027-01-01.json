@@ -1,0 +1,26 @@
+{
+  "run": "2027-01-01",
+  "swept": "hn (48h), github; reddit failed (404/429 on every sub, retried); web search; inbox: 2 submissions",
+  "raw_hits": 383,
+  "triaged": 34,
+  "candidates": [],
+  "dropped": [
+    "YouTube Automation: has the grudge, but the code only saves a JSON draft; the uploads it advertises aren't there",
+    "Arena Desktop (submitted by its builder): free, but no sentence saying why it was built instead of paying",
+    "Sshivo: \"free alternative to Termius\", no stated grudge",
+    "Dictate: \"free alternative\" to Claude's Quick Write, no stated grudge",
+    "Waypoint: \"free alternative to other paid options\", no stated grudge",
+    "PartingClouds: about shared albums counting against iCloud storage and future risk, not a price the builder refused",
+    "Open Repair Tickets, Untangle, Voice Studio, Rahino, Meridian Programming Academy, AutoPulse, FreeDAW, Ascend: \"no subscription\" as a feature, no stated grudge",
+    "LocalDWG: also sells a $19.99 Pro",
+    "TinyTalk, sqlMate, Pilotlight, Command Remote Desktop, FreeRun, Your Planner, InsightCraft: free, no stated grudge",
+    "Linear Tabs, Jump-Kick, Tidewater: built for convenience, not about a price",
+    "Homesong: paid storage plans from £3.99/mo",
+    "Taiko: €29 past 100 sounds",
+    "Hertz Sync: sells a $69.99 Pro",
+    "SiftTray, Crossword: sold for a one-time price",
+    "UtilityPad: $2 after a 7-day trial",
+    "Muxed: $4.99 on the App Store",
+    "SoundFlick, Viewandreach Captions: jabs at other tools' paywalls in marketing copy, no builder's own reason"
+  ]
+}

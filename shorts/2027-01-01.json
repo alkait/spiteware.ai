@@ -1,0 +1,46 @@
+{
+  "date": "2027-01-01",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 0,
+  "thumb": "sketchlane-studio",
+  "post": {
+    "title": "Figma wants $16 a month. Sketchlane wants nothing.",
+    "caption": "Two fresh grudges for the new year: a design editor that doesn't charge by the seat, and an instrument tuner without the ads or the subscription.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "figma", "opensource"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "January 1st.", "step": "date", "say": "January first."},
+      {"cap": "Two new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "sketchlane-studio",
+     "quote": "I got tired of renting my own design files back, one seat at a time.",
+     "cues": [
+      {"cap": "Figma wants $16 a month", "step": "badge", "say": "Figma wants sixteen dollars a month"},
+      {"cap": "for a seat at your own desk.", "step": "badge"},
+      {"cap": "Saif Modan:", "step": "quote", "say": "[matter-of-fact] Sayf Mo-dan:"},
+      {"cap": "“I got tired of renting", "step": "quote", "say": "[sarcastic] I got tired of renting"},
+      {"cap": "my own design files back,", "step": "quote"},
+      {"cap": "one seat at a time.”", "step": "quote", "say": "one seat at a time."},
+      {"cap": "So: Sketchlane Studio.", "step": "app", "say": "[quick] So: Sketch-lane Studio."},
+      {"cap": "Draw it, export it, keep the file.", "step": "app"},
+      {"cap": "Free.", "step": "free", "say": "[smug] Free."}]},
+    {"scene": "app", "slug": "afino",
+     "score": false,
+     "gripe": "A subscription to tune a guitar.",
+     "quote": "It was always apps, and every one of them came with ads, subscriptions, or trials.",
+     "cues": [
+      {"cap": "A subscription to tune a guitar.", "step": "gripe"},
+      {"cap": "Barba, on tuner apps:", "step": "quote", "say": "[matter-of-fact] Bar-ba, on tuner apps:"},
+      {"cap": "“It was always apps,", "step": "quote", "say": "[sarcastic] It was always apps,"},
+      {"cap": "and every one of them came with", "step": "quote"},
+      {"cap": "ads, subscriptions, or trials.”", "step": "quote", "say": "ads, subscriptions, or trials."},
+      {"cap": "So: Afino. It listens, you tune.", "step": "app", "say": "[quick] So: Ah-fee-no. It listens, you tune."},
+      {"cap": "Free.", "step": "free", "say": "[smug] Free."}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "More grudges daily", "step": "url", "say": "[upbeat] More grudges daily,"},
+      {"cap": "at spiteware.ai", "step": "url", "say": "at spiteware dot A I."}]}
+  ]
+}
