@@ -12826,5 +12826,479 @@
     "repo": "baficca/afino",
     "spite_score": 5,
     "added": "2027-01-01"
+  },
+  {
+    "slug": "card-inbox",
+    "name": "Card Inbox",
+    "url": "https://github.com/Blubberings/Card-Inbox",
+    "icon": "🗂️",
+    "tagline": "Anki MCP stops at 100 online requests, then it's $5 a month. Card Inbox uses a Google Sheet, which has never once asked for money.",
+    "replaces": {
+      "name": "AnkiMCP Plus",
+      "product": "AnkiMCP",
+      "price": "$5/mo",
+      "source": "https://ankimcp.ai/pricing/"
+    },
+    "grudge": {
+      "quote": "I reached its free limit way too quickly, and I had no interest in paying for more.",
+      "source": "https://github.com/Blubberings/Card-Inbox"
+    },
+    "builder": {
+      "name": "Blubberings",
+      "handle": "Blubberings",
+      "url": "https://github.com/Blubberings"
+    },
+    "tags": [
+      "desktop",
+      "learning"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "Blubberings/Card-Inbox",
+    "spite_score": 10,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "fitness-iq",
+    "name": "FitnessIQ",
+    "url": "https://github.com/tate-ford/fitness-iq",
+    "icon": "🏋️",
+    "tagline": "WHOOP charges $199 a year to have opinions about your recovery. FitnessIQ spots the plateau, calls the deload, and sends no invoice.",
+    "replaces": {
+      "name": "WHOOP One membership",
+      "product": "WHOOP",
+      "price": "$199/yr",
+      "source": "https://trackervs.com/pricing/whoop-pricing/"
+    },
+    "grudge": {
+      "quote": "I didn't want to pay a monthly fee just to be told I'm overtraining or need to deload.",
+      "source": "https://github.com/tate-ford/fitness-iq"
+    },
+    "builder": {
+      "name": "Tate Ford",
+      "handle": "tate-ford",
+      "url": "https://github.com/tate-ford"
+    },
+    "tags": [
+      "web",
+      "self-hosted",
+      "health"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "tate-ford/fitness-iq",
+    "spite_score": 10,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "samsung-windfree-local",
+    "name": "Samsung WindFree Local Control",
+    "url": "https://github.com/riemerio/samsung-windfree-ac-esp32",
+    "icon": "❄️",
+    "tagline": "Samsung wants $4.99 a month for your smart home to talk to your own air conditioner. This little chip skips the cloud and the toll booth.",
+    "replaces": {
+      "name": "SmartThings Developer Plan",
+      "product": "SmartThings",
+      "price": "$4.99/mo",
+      "source": "https://www.digitalcitizen.life/smartthings-home-assistant-integration-paid/"
+    },
+    "grudge": {
+      "quote": "You pay to send a command from your living room, through the internet, back to your living room.",
+      "source": "https://github.com/riemerio/samsung-windfree-ac-esp32"
+    },
+    "builder": {
+      "name": "Markus",
+      "handle": "riemerio",
+      "url": "https://github.com/riemerio"
+    },
+    "tags": [
+      "self-hosted",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "riemerio/samsung-windfree-ac-esp32",
+    "spite_score": 8,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "caissa",
+    "name": "cAIssa",
+    "url": "https://github.com/edugbau/caissa",
+    "icon": "♟️",
+    "tagline": "Chess.com rations how many of your own blunders you may study. cAIssa reviews every last one on your computer, free of charge and free of mercy.",
+    "replaces": {
+      "name": "Chess.com",
+      "product": "Chess.com",
+      "price": "",
+      "source": "https://www.chess.com/membership"
+    },
+    "grudge": {
+      "quote": "Chess.com's Game Review gives clear move ratings and plain-language explanations, but it sits behind a paywall and caps how many games you can review.",
+      "source": "https://github.com/edugbau/caissa"
+    },
+    "builder": {
+      "name": "Eduardo González Bautista",
+      "handle": "edugbau",
+      "url": "https://github.com/edugbau"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "games"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "edugbau/caissa",
+    "spite_score": 7,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "reel-editor",
+    "name": "Reel Editor",
+    "url": "https://github.com/alejandrodelatorre1225-debug/reel-editor",
+    "icon": "🎬",
+    "tagline": "Cuts the silences, the filler words and the monthly payment. Captions included, subscription not.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "I didn't want to pay for a video editor, so I built one with Claude.",
+      "source": "https://github.com/alejandrodelatorre1225-debug/reel-editor"
+    },
+    "builder": {
+      "name": "Alejandro De La Torre",
+      "handle": "alejandrodelatorre1225-debug",
+      "url": "https://github.com/alejandrodelatorre1225-debug"
+    },
+    "tags": [
+      "windows",
+      "local-first",
+      "video"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "alejandrodelatorre1225-debug/reel-editor",
+    "spite_score": 7,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "statue-mode",
+    "name": "Statue Mode",
+    "url": "https://davidworkgithub.github.io/statue-mode/",
+    "icon": "🗿",
+    "tagline": "One app for lifting, one for food, one bill for each. Statue Mode does both, with a marble coach who has never asked to be paid.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "The ones I tried were over-explained, wanted a subscription, and still hid what I needed.",
+      "source": "https://github.com/DavidWorkGitHub/statue-mode"
+    },
+    "builder": {
+      "name": "David Omozokpia",
+      "handle": "DavidWorkGitHub",
+      "url": "https://github.com/DavidWorkGitHub"
+    },
+    "tags": [
+      "web",
+      "health"
+    ],
+    "open_source": true,
+    "vibe_coded": true,
+    "repo": "DavidWorkGitHub/statue-mode",
+    "spite_score": 7,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "lumeton",
+    "name": "Lumeton",
+    "url": "https://lumeton.lighting/",
+    "icon": "🎛️",
+    "tagline": "Light show software usually bills like a headliner. Lumeton lights the whole gig and doesn't even ask for a drinks ticket.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "What's out there was way too complicated, barely built around music, or an expensive subscription.",
+      "source": "https://lumeton.lighting/"
+    },
+    "builder": {
+      "name": "Björn Ebner",
+      "handle": "bjoernebner",
+      "url": "https://github.com/bjoernebner"
+    },
+    "tags": [
+      "desktop",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "bjoernebner/lumeton",
+    "spite_score": 5,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "lag-crusher",
+    "name": "Lag Crusher",
+    "url": "https://github.com/nightfall53/Lag-Crusher",
+    "icon": "📶",
+    "tagline": "The old app grew ads, a paywall and eight extra taps. Lag Crusher is the two taps, back again, for nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Then it got ads shoved in your face, the useful stuff moved behind a paywall, and something that used to take two taps started taking ten.",
+      "source": "https://github.com/nightfall53/Lag-Crusher"
+    },
+    "builder": {
+      "name": "Tharusha Adhikari",
+      "handle": "nightfall53",
+      "url": "https://github.com/nightfall53"
+    },
+    "tags": [
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "nightfall53/Lag-Crusher",
+    "spite_score": 5,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "bye-cheaters",
+    "name": "Bye Cheaters",
+    "url": "https://github.com/aitoordev/bye-cheaters",
+    "icon": "🎮",
+    "tagline": "Catching cheaters shouldn't come with a monthly fee. This scanner checks 17 games and only the cheaters lose anything.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Keeping your server clean should not depend on a subscription, so I built this one.",
+      "source": "https://github.com/aitoordev/bye-cheaters"
+    },
+    "builder": {
+      "name": "aitoor.dev",
+      "handle": "aitoordev",
+      "url": "https://github.com/aitoordev"
+    },
+    "tags": [
+      "windows",
+      "self-hosted",
+      "games"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "aitoordev/bye-cheaters",
+    "spite_score": 5,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "kai-pdf",
+    "name": "Kai PDF",
+    "url": "https://kai-pdf.siquijor.workers.dev/",
+    "icon": "🌊",
+    "tagline": "Other PDF sites let you do all the work, then hold the download for ransom. Kai PDF has 19 tools and just hands you the file.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "But most of them have limits: only so many files a day, a cap on file size, or a subscription that shows up right when you need the download.",
+      "source": "https://github.com/KyleJBonachita/kai-pdf"
+    },
+    "builder": {
+      "name": "Kyle Josef Bonachita",
+      "handle": "KyleJBonachita",
+      "url": "https://github.com/KyleJBonachita"
+    },
+    "tags": [
+      "web",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "KyleJBonachita/kai-pdf",
+    "spite_score": 5,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "markdown-editor",
+    "name": "Markdown Editor",
+    "url": "https://airidasbalkus.github.io/markdown-editor/",
+    "icon": "📝",
+    "tagline": "Somebody wanted money for bold text and a save button. Here's a whole editor instead, with PDF and Word export, for free.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Didn't want to pay for some random markdown editor so I made one.",
+      "source": "https://github.com/AiridasBalkus/markdown-editor"
+    },
+    "builder": {
+      "name": "Airidas Balkus",
+      "handle": "AiridasBalkus",
+      "url": "https://github.com/AiridasBalkus"
+    },
+    "tags": [
+      "web",
+      "writing"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "AiridasBalkus/markdown-editor",
+    "spite_score": 5,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "home-planner",
+    "name": "Home Planner",
+    "url": "https://github.com/Merligus/home-planner",
+    "icon": "🛋️",
+    "tagline": "Online planners will show you the sofa, then charge you to move it. This one lets you rearrange the whole house for nothing.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Online planners lock most features behind a paywall; this one is written for my own needs and runs entirely on my machine.",
+      "source": "https://github.com/Merligus/home-planner"
+    },
+    "builder": {
+      "name": "Gustavo de Jesus Merli",
+      "handle": "Merligus",
+      "url": "https://github.com/Merligus"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Merligus/home-planner",
+    "spite_score": 5,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "aethiris-studio",
+    "name": "Aethiris Studio",
+    "url": "https://ruthvik-v16.github.io/Aethiris-studio/",
+    "icon": "🧱",
+    "tagline": "Website builders love charging rent on the export button. Aethiris is one HTML file that builds the site and lets it leave.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Many website builders lock basic design and export features behind monthly subscriptions.",
+      "source": "https://github.com/ruthvik-v16/Aethiris-studio"
+    },
+    "builder": {
+      "name": "ruthvik-v16",
+      "handle": "ruthvik-v16",
+      "url": "https://github.com/ruthvik-v16"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "dev-tools"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "ruthvik-v16/Aethiris-studio",
+    "spite_score": 5,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "openbook",
+    "name": "OpenBook",
+    "url": "https://github.com/nMaroulis/openbook",
+    "icon": "🥨",
+    "tagline": "German has four cases and three genders. It didn't need a paywall too. OpenBook teaches the lot for free, and never guilts you over a streak.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "I created OpenBook because I wanted a language app that actually feels like learning from a great textbook, without paywalls, artificial streak guilt, or getting quizzed on random words I had never been taught yet.",
+      "source": "https://github.com/nMaroulis/openbook"
+    },
+    "builder": {
+      "name": "Nikolaos Maroulis",
+      "handle": "nMaroulis",
+      "url": "https://github.com/nMaroulis"
+    },
+    "tags": [
+      "web",
+      "local-first",
+      "learning"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "nMaroulis/openbook",
+    "spite_score": 5,
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "forever-qr",
+    "name": "Forever QR",
+    "url": "https://arielshaphir.github.io/Forever-QR/",
+    "icon": "🔳",
+    "tagline": "Marketing paid for QR codes that ended up advertising a German shoe chain. These ones are free, and they stay where you point them.",
+    "replaces": {
+      "name": "",
+      "product": "",
+      "price": "",
+      "source": ""
+    },
+    "grudge": {
+      "quote": "Knowing that static QR codes can be generated for free and last forever, I wanted to build a clean, modern, zero-friction tool anyone can use without worrying about paywalls or broken redirects.",
+      "source": "https://github.com/Arielshaphir/Forever-QR"
+    },
+    "builder": {
+      "name": "Arielshaphir",
+      "handle": "Arielshaphir",
+      "url": "https://github.com/Arielshaphir"
+    },
+    "tags": [
+      "web",
+      "privacy",
+      "utilities"
+    ],
+    "open_source": true,
+    "vibe_coded": false,
+    "repo": "Arielshaphir/Forever-QR",
+    "spite_score": 5,
+    "added": "2027-01-02"
   }
 ]

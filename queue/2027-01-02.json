@@ -1,0 +1,22 @@
+{
+  "run": "2027-01-02",
+  "swept": "hn (48h), github + readme grudge search; reddit failed (404/429 on every sub, retried); inbox: nothing new",
+  "raw_hits": 315,
+  "triaged": 31,
+  "candidates": [],
+  "dropped": [
+    "Apply Guy: has the grudge, but needs a paid Claude plan to run",
+    "PomoDoor: has the grudge, but the repo is only a README and its live link 404s",
+    "Locked In: couldn't pay for subscriptions, but it is a sideloaded phone lock its own builder tells people not to install",
+    "Flight Board: free, no stated grudge",
+    "LocalMPP: sells a $14.99 Pro",
+    "SnipDex: free up to 10 numbers a day, then paid passes",
+    "Resume Match: sells a $5 pack",
+    "PromptScrub: sells a $12.99 Pro",
+    "Writer Mode, Vyay, FilesToNAS, BYOK Chat, ProofSeal, Router, workflou, WeighMint: paid tiers",
+    "Tag Finder (Tile alternative), Davandi, Cadmium, Flightloom, KirraBoot, Mochi, PitchFlow, free-ats-resume-checker: free alternatives with no stated grudge",
+    "Cogore, Face Shape Detector, EverydaySpace: free, no stated grudge",
+    "Unshitification: all grudge, no apps shipped yet",
+    "RapidRAW AI: a fork that carries RapidRAW's $14/mo cloud plan"
+  ]
+}

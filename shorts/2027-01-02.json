@@ -1,0 +1,53 @@
+{
+  "date": "2027-01-02",
+  "style": "[fast-paced, quick delivery, dry, amused, deadpan]",
+  "more": 12,
+  "thumb": "samsung-windfree-local",
+  "post": {
+    "title": "Samsung wants $4.99 a month for your own AC. This code is free.",
+    "caption": "Fifteen fresh grudges. Up top: an air conditioner that skips SmartThings' new monthly fee for Home Assistant, flashcards without the meter, and a strength coach without the membership.",
+    "tags": ["freesoftware", "indiedev", "subscriptions", "homeassistant", "anki"]
+  },
+  "segments": [
+    {"scene": "hook", "cues": [
+      {"cap": "Fresh spite.", "step": "stamp"},
+      {"cap": "January 2nd.", "step": "date", "say": "January second."},
+      {"cap": "Fifteen new grudges.", "step": "count"}]},
+    {"scene": "app", "slug": "samsung-windfree-local",
+     "quote": "You pay to send a command from your living room, through the internet, back to your living room.",
+     "cues": [
+      {"cap": "Samsung wants $4.99 a month", "step": "badge", "say": "Samsung wants four ninety-nine a month"},
+      {"cap": "to let your smart home run your AC.", "step": "badge", "say": "to let your smart home run your A C."},
+      {"cap": "Markus:", "step": "quote", "say": "[matter-of-fact] Markus:"},
+      {"cap": "“You pay to send a command from your living room,", "step": "quote", "say": "[sarcastic] You pay to send a command from your living room,"},
+      {"cap": "through the internet,", "step": "quote"},
+      {"cap": "back to your living room.”", "step": "quote", "say": "back to your living room."},
+      {"cap": "So: local control. No cloud.", "step": "app", "say": "[quick] So: local control. No cloud."},
+      {"cap": "Free.", "step": "free", "say": "[smug] Free."}]},
+    {"scene": "app", "slug": "card-inbox",
+     "quote": "I reached its free limit way too quickly, and I had no interest in paying for more.",
+     "cues": [
+      {"cap": "AnkiMCP wants $5 a month", "step": "badge", "say": "Ahn-kee M C P wants five dollars a month"},
+      {"cap": "for unlimited flashcard requests.", "step": "badge"},
+      {"cap": "Blubberings:", "step": "quote", "say": "[matter-of-fact] Blubberings:"},
+      {"cap": "“I reached its free limit way too quickly,", "step": "quote", "say": "[sarcastic] I reached its free limit way too quickly,"},
+      {"cap": "and I had no interest in paying for more.”", "step": "quote", "say": "and I had no interest in paying for more."},
+      {"cap": "So: Card Inbox. A Google Sheet.", "step": "app", "say": "[quick] So: Card Inbox. A Google Sheet."},
+      {"cap": "Free.", "step": "free", "say": "[smug] Free."}]},
+    {"scene": "app", "slug": "fitness-iq",
+     "quote": "I didn't want to pay a monthly fee just to be told I'm overtraining",
+     "cut": true,
+     "cues": [
+      {"cap": "WHOOP wants $199 a year.", "step": "badge", "say": "Whoop wants a hundred ninety-nine dollars a year."},
+      {"cap": "Tate Ford:", "step": "quote", "say": "[matter-of-fact] Tate Ford:"},
+      {"cap": "“I didn't want to pay a monthly fee", "step": "quote", "say": "[sarcastic] I didn't want to pay a monthly fee"},
+      {"cap": "just to be told I'm overtraining…”", "step": "quote", "say": "just to be told I'm overtraining."},
+      {"cap": "So: FitnessIQ.", "step": "app", "say": "[quick] So: Fitness I Q."},
+      {"cap": "Free.", "step": "free", "say": "[smug] Free."}]},
+    {"scene": "outro", "cues": [
+      {"cap": "All free.", "step": "free"},
+      {"cap": "All built out of pure spite.", "step": "spite"},
+      {"cap": "Plus twelve more", "step": "url", "say": "[upbeat] Plus twelve more,"},
+      {"cap": "at spiteware.ai", "step": "url", "say": "at spiteware dot A I."}]}
+  ]
+}
